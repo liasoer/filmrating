@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:55+00:00",
+ "updated": "2026-11-29T13:18+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -187,8 +187,8 @@
     "History"
    ],
    "season": 6,
-   "latest": "2026-11-22",
-   "next": "2026-11-29",
+   "latest": "2026-11-29",
+   "next": "2026-12-06",
    "premiere": false,
    "isNew": false,
    "summary": "The Chosen is the first-ever-multi-season TV show about the life of Jesus. Created outside of the Hollywood system, The Chosen allows us to see Him through the eyes of those who knew him. No matter where you are at in your journey with Jesus Christ, this TV show is for you.",
@@ -215,8 +215,8 @@
     "History"
    ],
    "season": 4,
-   "latest": "2026-11-22",
-   "next": "2026-11-29",
+   "latest": "2026-11-29",
+   "next": "2026-12-06",
    "premiere": false,
    "isNew": false,
    "summary": "The American Gilded Age was a period of immense economic change, of huge fortunes made and lost, and the rise of disparity between old money and new.Against this backdrop of change, the story begins in 1882 — introducing young Marian Brook, the orphaned daughter of a Union general, who moves into the New York City home of her thoroughly old money aunts Agnes van Rhijn and Ada Brook. Accompanied by Peggy Scott, an accomplished African-American woman, Marian inadvertently becomes enmeshed in a social war between one of her aunts, a scion of the old money set, and her stupendously rich neighbors,",
@@ -292,8 +292,8 @@
    "tvmaze_id": 22390,
    "imdb_id": "tt4276618",
    "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630392.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630392.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634878.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634878.jpg",
    "genres": [
     "Drama",
     "Crime",
@@ -402,6 +402,35 @@
     "genre": "Comedy, Crime, Drama"
    },
    "votes": 30720
+  },
+  {
+   "title": "Maxton Hall",
+   "tvmaze_id": 63973,
+   "imdb_id": "tt27792190",
+   "platform": "Prime Video",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630934.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630934.jpg",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Thriller"
+   ],
+   "season": 3,
+   "latest": null,
+   "next": "2026-12-09",
+   "premiere": true,
+   "isNew": false,
+   "summary": "When Ruby unwillingly witnesses an explosive secret at Maxton Hall Private School, arrogant millionaire heir James Beaufort is forced to confront the quick-witted scholarship student, much to his chagrin: He is determined to silence Ruby. Their passionate exchange of blows surprisingly ignites a spark ...",
+   "url": "https://www.justwatch.com/ch/Suche?q=Maxton%20Hall",
+   "ext": {
+    "kind": "series",
+    "tvm": 6.3,
+    "platform": "Prime Video",
+    "imdb": "7.5",
+    "seasons": "2",
+    "genre": "Drama, Romance"
+   },
+   "votes": 26984
   },
   {
    "title": "Rivals",
@@ -884,8 +913,8 @@
     "Nature"
    ],
    "season": 38,
-   "latest": "2026-11-22",
-   "next": "2026-11-29",
+   "latest": "2026-11-29",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "The people, places and stories making news in the British countryside.",
@@ -961,8 +990,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626658.jpg",
    "genres": [],
    "season": 1,
-   "latest": "2026-11-22",
-   "next": "2026-11-29",
+   "latest": "2026-11-29",
+   "next": "2026-12-06",
    "premiere": true,
    "isNew": true,
    "summary": "Through elaborate schemes and pranks, Oobah Butler gets one over on the world's biggest industries and most powerful institutions.",
@@ -1003,57 +1032,6 @@
    "votes": 8
   },
   {
-   "title": "Sacrifice",
-   "tvmaze_id": 50786,
-   "imdb_id": null,
-   "platform": "Paramount+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/384/962318.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/384/962318.jpg",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "Legal"
-   ],
-   "season": 2,
-   "latest": "2026-11-25",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Sacrifice follows Daniella Hernandez, a highly sought-after entertainment lawyer, as she navigates the nefarious lives of her rich and famous clients.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Sacrifice",
-   "ext": {
-    "kind": "series",
-    "tvm": 5.4,
-    "platform": "Paramount+"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Vienna Game",
-   "tvmaze_id": 75517,
-   "imdb_id": "tt31844371",
-   "platform": "Disney+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1617078.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/646/1617078.jpg",
-   "genres": [
-    "Comedy",
-    "History"
-   ],
-   "season": 1,
-   "latest": "2026-11-18",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "1814. The Congress of Vienna. Europe is at stake. Love, intrigues, and power plays shuffle the deck.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Vienna%20Game",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Disney+"
-   },
-   "votes": 0
-  },
-  {
    "title": "The Altruists",
    "tvmaze_id": 85058,
    "imdb_id": "tt36786185",
@@ -1073,7 +1051,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Altruists",
    "ext": {
     "kind": "series",
-    "tvm": 2.8,
+    "tvm": 3.6,
     "platform": "Netflix",
     "imdb": null,
     "seasons": "1",
@@ -1308,8 +1286,8 @@
     "Supernatural"
    ],
    "season": 1,
-   "latest": "2026-11-22",
-   "next": "2026-11-29",
+   "latest": "2026-11-29",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "South Wales, 1989. Bill and Liz Rich leave London for Heol Fanog, a remote modern farmhouse in the foothills of the Brecon Beacons, determined to make a fresh start. At first, the isolation feels like freedom. But when, in the midst of a traumatic home birth, Liz becomes convinced she's seen a ghostly figure in the bedroom they start to feel increasingly afraid…What follows is a steady escalation of the chillingly uncanny - unexplained disturbances and an unsettling sense that they are not alone. As Bill and Liz begin to investigate, the house draws them deeper into a history that refuses to s",
@@ -1418,7 +1396,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Blade%20Runner%202099",
    "ext": {
     "kind": "series",
-    "tvm": 7.3,
+    "tvm": 5.7,
     "platform": "Prime Video",
     "imdb": null,
     "seasons": "1",
@@ -1440,7 +1418,7 @@
    "latest": "2026-11-24",
    "next": "2026-12-01",
    "premiere": false,
-   "isNew": true,
+   "isNew": false,
    "summary": "Extreme weather events examined from the inside out, including Hurricane Helene, the December Tennessee tornado outbreak and the vicious Black Summer of Australian wildfires, charting how and why they happen and the devastation left behind using first-hand survivor and witness accounts and adrenaline-fuelled footage captured on the ground.",
    "url": "https://www.justwatch.com/ch/Suche?q=Megastorm",
    "ext": {
@@ -1500,6 +1478,32 @@
     "kind": "series",
     "tvm": null,
     "platform": "Channel 4"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Sacrifice",
+   "tvmaze_id": 50786,
+   "imdb_id": null,
+   "platform": "Paramount+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/384/962318.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/384/962318.jpg",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Legal"
+   ],
+   "season": 2,
+   "latest": "2026-11-25",
+   "next": null,
+   "premiere": false,
+   "isNew": false,
+   "summary": "Sacrifice follows Daniella Hernandez, a highly sought-after entertainment lawyer, as she navigates the nefarious lives of her rich and famous clients.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Sacrifice",
+   "ext": {
+    "kind": "series",
+    "tvm": 5.4,
+    "platform": "Paramount+"
    },
    "votes": 0
   },
@@ -1635,6 +1639,28 @@
    "votes": 0
   },
   {
+   "title": "The Boy Who Stole Billions?",
+   "tvmaze_id": 94942,
+   "imdb_id": "tt48356695",
+   "platform": "Prime Video",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634911.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634911.jpg",
+   "genres": [],
+   "season": 1,
+   "latest": null,
+   "next": "2026-11-30",
+   "premiere": true,
+   "isNew": true,
+   "summary": "The series delves into one of the biggest frauds in U.S. history with unprecedented access and exclusive firsthand accounts from Sam Bankman-Fried himself from prison.",
+   "url": "https://www.justwatch.com/ch/Suche?q=The%20Boy%20Who%20Stole%20Billions%3F",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Prime Video"
+   },
+   "votes": 0
+  },
+  {
    "title": "Trinity",
    "tvmaze_id": 85583,
    "imdb_id": "tt37433759",
@@ -1693,8 +1719,8 @@
    "tvmaze_id": 84008,
    "imdb_id": "tt36475261",
    "platform": "Netflix",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/641/1604172.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604172.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634880.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634880.jpg",
    "genres": [
     "Drama",
     "Romance",
