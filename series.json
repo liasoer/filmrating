@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:18+00:00",
+ "updated": "2026-11-30T15:17+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -195,7 +195,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Chosen",
    "ext": {
     "kind": "series",
-    "tvm": 5,
+    "tvm": 4.9,
     "platform": "Prime Video",
     "imdb": "9.1",
     "seasons": "7",
@@ -481,7 +481,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Stick",
    "ext": {
     "kind": "series",
-    "tvm": 6.3,
+    "tvm": 6.4,
     "platform": "Apple TV+",
     "imdb": "7.2",
     "seasons": "2",
@@ -797,35 +797,6 @@
    "votes": 625
   },
   {
-   "title": "Batwheels",
-   "tvmaze_id": 51042,
-   "imdb_id": "tt13292830",
-   "platform": "HBO Max",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/607/1517673.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/607/1517673.jpg",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Science-Fiction"
-   ],
-   "season": 4,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": true,
-   "isNew": false,
-   "summary": "Bam, Redbird, Bibi, Batwing, and Buff are thrust into hilarious hijinks and draw-dropping action as they learn important lessons about teamwork, friendship, and so much more while helping Batman, Robin, and Batgirl defend Gotham.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Batwheels",
-   "ext": {
-    "kind": "series",
-    "tvm": 7.6,
-    "platform": "HBO Max",
-    "imdb": "5.7",
-    "seasons": "3",
-    "genre": "Animation, Action, Adventure"
-   },
-   "votes": 574
-  },
-  {
    "title": "The Dog House",
    "tvmaze_id": 43593,
    "imdb_id": "tt11076876",
@@ -938,8 +909,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/586/1467307.jpg",
    "genres": [],
    "season": 3,
-   "latest": null,
-   "next": "2026-11-30",
+   "latest": "2026-11-30",
+   "next": "2026-12-07",
    "premiere": true,
    "isNew": false,
    "summary": "At a time of increased global tension, this new series has unprecedented access to the fighter jets, war planes and service personnel at RAF Lossiemouth.",
@@ -1030,63 +1001,6 @@
     "genre": "Animation, Comedy, Family"
    },
    "votes": 8
-  },
-  {
-   "title": "The Altruists",
-   "tvmaze_id": 85058,
-   "imdb_id": "tt36786185",
-   "platform": "Netflix",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630040.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630040.jpg",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "season": 1,
-   "latest": "2026-11-19",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "Young, idealistic and suddenly worth billions, they tried to do good—but unleashed the worst in each other. A toxic love story inspired by a real fraud.",
-   "url": "https://www.justwatch.com/ch/Suche?q=The%20Altruists",
-   "ext": {
-    "kind": "series",
-    "tvm": 3.6,
-    "platform": "Netflix",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Biography, Crime, Drama"
-   },
-   "votes": 0
-  },
-  {
-   "title": "War",
-   "tvmaze_id": 86587,
-   "imdb_id": "tt37972251",
-   "platform": "HBO Max",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/645/1614048.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/645/1614048.jpg",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "Legal"
-   ],
-   "season": 1,
-   "latest": "2026-11-19",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "War follows two of London's most prestigious rival firms – Cathcarts and Taylor & Byrne – as they go head-to-head in the divorce case of the century. Each side is certain they'll win. But as the case spirals and loyalties fracture, reputations are on the line, and everyone's playing to win.",
-   "url": "https://www.justwatch.com/ch/Suche?q=War",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.3,
-    "platform": "HBO Max",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Drama, Thriller"
-   },
-   "votes": 0
   },
   {
    "title": "The Northumbria Mysteries",
@@ -1294,7 +1208,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Witch%20Farm",
    "ext": {
     "kind": "series",
-    "tvm": 5.5,
+    "tvm": 5.2,
     "platform": "BBC",
     "imdb": null,
     "seasons": null,
@@ -1363,8 +1277,8 @@
     "Romance"
    ],
    "season": 3,
-   "latest": "2026-11-23",
-   "next": "2026-11-30",
+   "latest": "2026-11-30",
+   "next": null,
    "premiere": true,
    "isNew": false,
    "summary": "Extraordinary stories of romance fraud, exposing the lies and jaw-dropping scams of heartless manipulators; and the fight to bring them to justice.",
@@ -1396,7 +1310,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Blade%20Runner%202099",
    "ext": {
     "kind": "series",
-    "tvm": 5.7,
+    "tvm": 5.4,
     "platform": "Prime Video",
     "imdb": null,
     "seasons": "1",
@@ -1647,8 +1561,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634911.jpg",
    "genres": [],
    "season": 1,
-   "latest": null,
-   "next": "2026-11-30",
+   "latest": "2026-11-30",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "The series delves into one of the biggest frauds in U.S. history with unprecedented access and exclusive firsthand accounts from Sam Bankman-Fried himself from prison.",
@@ -1702,7 +1616,7 @@
    "next": "2026-12-01",
    "premiere": true,
    "isNew": true,
-   "summary": "",
+   "summary": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
    "url": "https://www.justwatch.com/ch/Suche?q=Collect%20%26%20Praise",
    "ext": {
     "kind": "series",
@@ -1719,8 +1633,8 @@
    "tvmaze_id": 84008,
    "imdb_id": "tt36475261",
    "platform": "Netflix",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634880.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634880.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/641/1604172.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604172.jpg",
    "genres": [
     "Drama",
     "Romance",
@@ -1740,6 +1654,34 @@
     "imdb": null,
     "seasons": "1",
     "genre": "Drama, Romance"
+   },
+   "votes": 0
+  },
+  {
+   "title": "The Murder of JonBenét Ramsey",
+   "tvmaze_id": 79407,
+   "imdb_id": "tt31614143",
+   "platform": "Netflix",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMTg5NjA3ODkyMl5BMl5BanBnXkFtZTgwNTU4Mzg5NjE@._V1_QL75_UX280_CR0,0,280,280_.jpg",
+   "poster_l": "https://m.media-amazon.com/images/M/MV5BMTg5NjA3ODkyMl5BMl5BanBnXkFtZTgwNTU4Mzg5NjE@._V1_QL75_UX280_CR0,0,280,280_.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "season": 1,
+   "latest": null,
+   "next": "2026-12-10",
+   "premiere": true,
+   "isNew": true,
+   "summary": "The Murder of JonBenét Ramsey explores the tragic unsolved murder of six-year-old beauty queen JonBenét Ramsey. It follows the Ramsey family, before and after the tragedy as they go through the painful loss of a child while facing intense public scrutiny caused by a media frenzy that caused this case to captivate an entire nation. At the heart of the series, it is the story of Patsy and John Ramsey – exploring the unbreakable partnership of these two complex people – as husband and wife, as mother and father – who had committed themselves and their children to building the narrative of a perfe",
+   "url": "https://www.justwatch.com/ch/Suche?q=The%20Murder%20of%20JonBen%C3%A9t%20Ramsey",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Netflix",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Crime, Drama, Mystery"
    },
    "votes": 0
   }
