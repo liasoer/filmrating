@@ -27,6 +27,13 @@ th{color:rgba(235,235,245,.62);font-weight:600;border-top:0}
 .scroll{overflow-x:auto}
 .err{color:#ff453a;min-height:20px;margin-top:10px}
 .hide{display:none}
+.cfg{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-top:.5px solid rgba(255,255,255,.1)} .cfg:first-child{border-top:0}
+.cfg input[type=number]{width:90px;height:36px;border-radius:10px;background:rgba(118,118,128,.24);text-align:right;padding:0 10px;font-variant-numeric:tabular-nums}
+.sw{position:relative;width:51px;height:31px;flex:none} .sw input{opacity:0;width:0;height:0;position:absolute}
+.sw span{position:absolute;inset:0;border-radius:16px;background:rgba(120,120,128,.32);transition:.2s;cursor:pointer}
+.sw span:before{content:"";position:absolute;width:27px;height:27px;left:2px;top:2px;border-radius:50%;background:#fff;transition:.2s}
+.sw input:checked+span{background:#30d158} .sw input:checked+span:before{transform:translateX(20px)}
+.ok-msg{color:#30d158;min-height:20px;margin-top:10px;font-size:14px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .tile{background:rgba(44,44,50,.55);border:.6px solid rgba(255,255,255,.12);border-radius:18px;padding:12px 14px}
 .tile b{display:block;font-size:26px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}
@@ -58,6 +65,15 @@ blockquote{margin:8px 0 0;padding:8px 12px;border-left:3px solid rgba(255,255,25
 </section>
 
 <section id="app" class="hide">
+<h2>Pro</h2>
+<div class="grp">
+<div class="cfg"><div><b>Paywall</b><div class="t3">Aus: alle haben alles gratis</div></div><label class="sw"><input type="checkbox" id="cfgPaywall"><span></span></label></div>
+<div class="cfg"><div><b>Gratis-Bewertungen</b><div class="t3">Danach braucht es Pro (Bearbeiten geht immer)</div></div><input type="number" id="cfgLimit" min="0" max="1000" step="1"></div>
+<div class="cfg"><div><b>Testphase in Tagen</b><div class="t3">Gilt auch für laufende Testphasen</div></div><input type="number" id="cfgTrial" min="1" max="90" step="1"></div>
+</div>
+<button class="p" id="cfgSave">Speichern</button>
+<div class="ok-msg" id="cfgMsg"></div>
+<p class="t3">Die App liest die Werte beim nächsten Start. Preis und Codes stellst du in App Store Connect ein.</p>
 <h2>Überblick</h2>
 <div class="tiles" id="tiles"></div>
 <div class="cols">
@@ -97,8 +113,32 @@ async function show() {
   const { data: dev } = await sb.rpc("is_dev");
   if (dev !== true) { $("lerr").textContent = "Kein Zugriff mit diesem Konto."; await sb.auth.signOut(); return; }
   $("login").classList.add("hide"); $("app").classList.remove("hide"); $("out").classList.remove("hide");
-  await Promise.all([loadReports(), loadStats()]);
+  await Promise.all([loadConfig(), loadReports(), loadStats()]);
 }
+
+// Pro-Einstellungen (app_config), schreiben nur über dev_set_config
+async function loadConfig() {
+  const { data, error } = await sb.from("app_config").select("key,value").in("key", ["paywall", "free_limit", "trial_days"]);
+  if (error) { $("cfgMsg").className = "err"; $("cfgMsg").textContent = error.message; return; }
+  const v = Object.fromEntries((data || []).map(r => [r.key, r.value]));
+  $("cfgPaywall").checked = v.paywall === true;
+  $("cfgLimit").value = v.free_limit ?? 20;
+  $("cfgTrial").value = v.trial_days ?? 7;
+}
+$("cfgSave").onclick = async () => {
+  const limit = parseInt($("cfgLimit").value, 10), trial = parseInt($("cfgTrial").value, 10);
+  const msg = $("cfgMsg");
+  if (!(limit >= 0 && limit <= 1000) || !(trial >= 1 && trial <= 90)) { msg.className = "err"; msg.textContent = "Gratis-Bewertungen 0 bis 1000, Testphase 1 bis 90 Tage."; return; }
+  if (!confirm(`Speichern?\nPaywall: ${$("cfgPaywall").checked ? "an" : "aus"}\nGratis-Bewertungen: ${limit}\nTestphase: ${trial} Tage`)) return;
+  $("cfgSave").disabled = true;
+  for (const [k, val] of [["paywall", $("cfgPaywall").checked], ["free_limit", limit], ["trial_days", trial]]) {
+    const { error } = await sb.rpc("dev_set_config", { k, v: val });
+    if (error) { msg.className = "err"; msg.textContent = `${k}: ${error.message}`; $("cfgSave").disabled = false; return; }
+  }
+  $("cfgSave").disabled = false;
+  msg.className = "ok-msg"; msg.textContent = "Gespeichert.";
+  loadConfig();
+};
 
 async function loadReports() {
   const { data, error } = await sb.rpc("dev_reports");
