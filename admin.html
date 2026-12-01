@@ -33,6 +33,11 @@ th{color:rgba(235,235,245,.62);font-weight:600;border-top:0}
 .sw span{position:absolute;inset:0;border-radius:16px;background:rgba(120,120,128,.32);transition:.2s;cursor:pointer}
 .sw span:before{content:"";position:absolute;width:27px;height:27px;left:2px;top:2px;border-radius:50%;background:#fff;transition:.2s}
 .sw input:checked+span{background:#30d158} .sw input:checked+span:before{transform:translateX(20px)}
+.code{display:flex;align-items:center;gap:10px;padding:10px 16px;border-top:.5px solid rgba(255,255,255,.1)} .code:first-child{border-top:0}
+.code input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:#30d158}
+.code .c{flex:1;min-width:0;font:14px ui-monospace,SFMono-Regular,Menlo,monospace;overflow:hidden;text-overflow:ellipsis}
+.code.used .c{color:rgba(235,235,245,.32);text-decoration:line-through}
+.code button{height:30px;padding:0 12px;font-size:13px}
 .ok-msg{color:#30d158;min-height:20px;margin-top:10px;font-size:14px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .tile{background:rgba(44,44,50,.55);border:.6px solid rgba(255,255,255,.12);border-radius:18px;padding:12px 14px}
@@ -74,6 +79,12 @@ blockquote{margin:8px 0 0;padding:8px 12px;border-left:3px solid rgba(255,255,25
 <button class="p" id="cfgSave">Speichern</button>
 <div class="ok-msg" id="cfgMsg"></div>
 <p class="t3">Die App liest die Werte beim nächsten Start. Preis und Codes stellst du in App Store Connect ein.</p>
+<h2 id="codesH">Pro-Codes</h2>
+<button class="p" id="codeNext" style="margin-top:0">Nächsten Link kopieren und abhaken</button>
+<div class="ok-msg" id="codeMsg"></div>
+<div class="grp" id="codes"></div>
+<div class="acts"><button id="codeMore">Mehr zeigen</button><button id="codeUsed">Benutzte zeigen</button></div>
+<p class="t3">Jeder Link gilt nur einmal. Abgehakt heisst: weitergegeben. Nur dein Konto sieht diese Liste.</p>
 <h2>Überblick</h2>
 <div class="tiles" id="tiles"></div>
 <div class="cols">
@@ -113,8 +124,46 @@ async function show() {
   const { data: dev } = await sb.rpc("is_dev");
   if (dev !== true) { $("lerr").textContent = "Kein Zugriff mit diesem Konto."; await sb.auth.signOut(); return; }
   $("login").classList.add("hide"); $("app").classList.remove("hide"); $("out").classList.remove("hide");
-  await Promise.all([loadConfig(), loadReports(), loadStats()]);
+  await Promise.all([loadConfig(), loadCodes(), loadReports(), loadStats()]);
 }
+
+// Pro-Codes (Tabelle offer_codes, nur für is_dev lesbar)
+let codes = [], codeLimit = 15, showUsed = false;
+async function loadCodes() {
+  const { data, error } = await sb.from("offer_codes").select("code,link,used_at").order("created_at").order("code");
+  if (error) { $("codes").innerHTML = `<div class="row err">${esc(error.message)}</div>`; return; }
+  codes = data || [];
+  renderCodes();
+}
+function renderCodes() {
+  const free = codes.filter(c => !c.used_at);
+  $("codesH").textContent = `Pro-Codes (${free.length} von ${codes.length} frei)`;
+  const list = (showUsed ? codes : free).slice(0, codeLimit);
+  $("codes").innerHTML = list.length ? list.map(c => `<div class="code ${c.used_at ? "used" : ""}">
+    <input type="checkbox" data-code="${esc(c.code)}" ${c.used_at ? "checked" : ""} aria-label="Abgehakt">
+    <div class="c" title="${esc(c.link)}">${esc(c.code)}</div>
+    <button data-copy="${esc(c.code)}">Link kopieren</button></div>`).join("") : `<div class="row t2">Keine Codes.</div>`;
+  $("codeMore").classList.toggle("hide", (showUsed ? codes : free).length <= codeLimit);
+  $("codeUsed").textContent = showUsed ? "Nur freie zeigen" : "Benutzte zeigen";
+  document.querySelectorAll("[data-code]").forEach(b => b.onchange = () => setUsed(b.dataset.code, b.checked));
+  document.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => copyCode(b.dataset.copy, false));
+}
+async function setUsed(code, used) {
+  const at = used ? new Date().toISOString() : null;
+  const { error } = await sb.from("offer_codes").update({ used_at: at }).eq("code", code);
+  if (error) { alert(error.message); return loadCodes(); }
+  const c = codes.find(x => x.code === code); if (c) c.used_at = at;
+  renderCodes();
+}
+async function copyCode(code, mark) {
+  const c = codes.find(x => x.code === code); if (!c) return;
+  try { await navigator.clipboard.writeText(c.link); } catch { prompt("Link kopieren:", c.link); }
+  if (mark) await setUsed(code, true);
+  $("codeMsg").className = "ok-msg"; $("codeMsg").textContent = `Kopiert: ${code}${mark ? " (abgehakt)" : ""}`;
+}
+$("codeNext").onclick = () => { const c = codes.find(x => !x.used_at); if (c) copyCode(c.code, true); else alert("Keine freien Codes mehr."); };
+$("codeMore").onclick = () => { codeLimit += 50; renderCodes(); };
+$("codeUsed").onclick = () => { showUsed = !showUsed; codeLimit = 15; renderCodes(); };
 
 // Pro-Einstellungen (app_config), schreiben nur über dev_set_config
 async function loadConfig() {
