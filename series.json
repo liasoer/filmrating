@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:33+00:00",
+ "updated": "2026-12-03T03:44+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -260,35 +260,6 @@
    "votes": 34450
   },
   {
-   "title": "Strike",
-   "tvmaze_id": 22390,
-   "imdb_id": "tt4276618",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634878.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634878.jpg",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Mystery"
-   ],
-   "season": 7,
-   "latest": null,
-   "next": "2026-12-06",
-   "premiere": true,
-   "isNew": false,
-   "summary": "Strike is a drama series based on the novels by Robert Galbraith. Cormoran Strike, an injured war veteran turned PI, and secretary Robin Ellacott seek the truth surrounding a mysterious death.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Strike",
-   "ext": {
-    "kind": "series",
-    "tvm": 8,
-    "platform": "BBC",
-    "imdb": "7.9",
-    "seasons": "6",
-    "genre": "Crime, Drama, Mystery"
-   },
-   "votes": 33908
-  },
-  {
    "title": "Death in Paradise",
    "tvmaze_id": 1437,
    "imdb_id": "tt1888075",
@@ -330,8 +301,8 @@
     "Mystery"
    ],
    "season": 11,
-   "latest": "2026-11-26",
-   "next": "2026-12-03",
+   "latest": "2026-12-03",
+   "next": "2026-12-10",
    "premiere": false,
    "isNew": false,
    "summary": "The dark side of one of the most beautiful places on earth. Uncovering secrets and lies from the past.",
@@ -359,8 +330,8 @@
     "Crime"
    ],
    "season": 2,
-   "latest": null,
-   "next": "2026-12-02",
+   "latest": "2026-12-02",
+   "next": "2026-12-09",
    "premiere": true,
    "isNew": false,
    "summary": "Bad Monkey tells the story of Andrew Yancy, a one-time detective demoted to restaurant inspector in Southern Florida. A severed arm found by a tourist out fishing pulls Yancy into the world of greed and corruption that decimates the land and environment in both Florida and the Bahamas. And yes, there's a monkey.",
@@ -417,8 +388,8 @@
     "Romance"
    ],
    "season": 2,
-   "latest": "2026-11-25",
-   "next": "2026-12-02",
+   "latest": "2026-12-02",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "Rivals dives headfirst into the cut-throat world of independent television in 1986, where the shoulder pads are big and ambitions even bigger. In the fictional upper-class county of Rutshire, a long-standing rivalry between two powerful men is about to boil over: ex-Olympian, Member of Parliament, and notorious womaniser Rupert Campbell-Black, and his Rutshire neighbour Tony Baddingham, controller of the independent TV franchise Corinium Television. As tensions rise and rivalries deepen, there are spilled secrets, forged alliances, and snatched liaisons that draw wives, lovers, colleagues, fri",
@@ -445,8 +416,8 @@
     "Sports"
    ],
    "season": 2,
-   "latest": "2026-11-25",
-   "next": "2026-12-02",
+   "latest": "2026-12-02",
+   "next": "2026-12-09",
    "premiere": false,
    "isNew": false,
    "summary": "Pryce Cahill is an over-the-hill, ex-pro golfer whose career was derailed prematurely 20 years ago. After the collapse of his marriage and getting fired from his job at an Indiana sporting goods store, Pryce hedges his bets, and future, entirely on a troubled 17-year-old golf phenom named Santi. Stick is a heartfelt, feel-good comedy about a found family and their relationships set within the world of golf as it's never been shown before.",
@@ -529,8 +500,8 @@
     "Legal"
    ],
    "season": 2,
-   "latest": "2026-11-25",
-   "next": "2026-12-02",
+   "latest": "2026-12-02",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "A team of female divorce attorneys leave a male-dominated firm to open their own powerhouse practice. Fierce, brilliant, and emotionally complicated, they navigate high-stakes breakups, scandalous secrets, and shifting allegiances—both in the courtroom and within their own ranks. In a world where money talks and love is a battleground, these women don't just play the game—they change it.",
@@ -725,8 +696,8 @@
     "Comedy"
    ],
    "season": 2,
-   "latest": "2026-11-25",
-   "next": "2026-12-02",
+   "latest": "2026-12-02",
+   "next": "2026-12-09",
    "premiere": false,
    "isNew": false,
    "summary": "Where's Wanda? tells the story of Dedo and Carlotta Klatt, who are desperate to locate their missing 17-year-old daughter Wanda, who disappeared months ago without a trace. When the police fail to find her, the family takes matters into their own hands, obtaining surveillance devices with the help of their tech-savvy son Ole. Disguising themselves as employees of an electrical company, they bug first their neighborhood and then half their suburb, finding out that behind closed doors none of their neighbors are who they pretend to be.",
@@ -767,6 +738,34 @@
     "genre": "Crime, Drama, Romance"
    },
    "votes": 1555
+  },
+  {
+   "title": "24 Hours in Police Custody",
+   "tvmaze_id": 4156,
+   "imdb_id": "tt4116046",
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/20/50236.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/20/50236.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "season": 14,
+   "latest": null,
+   "next": "2026-12-08",
+   "premiere": false,
+   "isNew": false,
+   "summary": "Bedfordshire Police allowed more than 80 cameras to follow their work for this landmark documentary series from the makers of 24 Hours in A&E.",
+   "url": "https://www.justwatch.com/ch/Suche?q=24%20Hours%20in%20Police%20Custody",
+   "ext": {
+    "kind": "series",
+    "tvm": 6.1,
+    "platform": "Channel 4",
+    "imdb": "8.4",
+    "seasons": "13",
+    "genre": "Documentary, Crime"
+   },
+   "votes": 1028
   },
   {
    "title": "The Dog House",
@@ -829,8 +828,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/601/1504203.jpg",
    "genres": [],
    "season": 9,
-   "latest": null,
-   "next": "2026-12-02",
+   "latest": "2026-12-02",
+   "next": "2026-12-09",
    "premiere": true,
    "isNew": false,
    "summary": "Every year the Royal Institute of British Architects looks for the best new home in Britain, and this time Grand Designs is along for the ride.",
@@ -925,31 +924,6 @@
    "votes": 9
   },
   {
-   "title": "Oobah: Scams for a Better Tomorrow",
-   "tvmaze_id": 95410,
-   "imdb_id": "tt50688819",
-   "platform": "HBO Max",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1626658.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626658.jpg",
-   "genres": [],
-   "season": 1,
-   "latest": "2026-11-29",
-   "next": "2026-12-06",
-   "premiere": true,
-   "isNew": true,
-   "summary": "Through elaborate schemes and pranks, Oobah Butler gets one over on the world's biggest industries and most powerful institutions.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Oobah%3A%20Scams%20for%20a%20Better%20Tomorrow",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "HBO Max",
-    "imdb": "6.9",
-    "seasons": null,
-    "genre": "Comedy, Reality-TV"
-   },
-   "votes": 8
-  },
-  {
    "title": "Rafi the Wishing Wizard",
    "tvmaze_id": 72012,
    "imdb_id": "tt39760632",
@@ -975,110 +949,29 @@
    "votes": 8
   },
   {
-   "title": "Honey",
-   "tvmaze_id": 83585,
-   "imdb_id": "tt36329495",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628584.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628584.jpg",
-   "genres": [
-    "Romance",
-    "Thriller",
-    "Espionage"
-   ],
+   "title": "Oobah: Scams for a Better Tomorrow",
+   "tvmaze_id": 95410,
+   "imdb_id": "tt50688819",
+   "platform": "HBO Max",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1626658.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626658.jpg",
+   "genres": [],
    "season": 1,
-   "latest": "2026-11-28",
-   "next": "2026-12-05",
+   "latest": "2026-11-29",
+   "next": "2026-12-06",
    "premiere": false,
    "isNew": true,
-   "summary": "Honey goes deep undercover in 1980s East Berlin to explore a shadowy world of counter espionage and risky but irresistible relations. East Berlin, 1982. Martha, 24, is a deep cover agent for MI6. Surrounded by enemies and constantly under threat of her cover being blown, she tries her hardest to avoid detection by Friedrich Bauman, the new Head of Counter Espionage for the Stasi. Finding herself caught between Friedrich and the reckless, arrogant (and incredibly attractive…) CIA operative Aaron Neeland, she is blind-sided by desire in this Cold War menage-a-trois. The risk of being garrotted o",
-   "url": "https://www.justwatch.com/ch/Suche?q=Honey",
-   "ext": {
-    "kind": "series",
-    "tvm": 5,
-    "platform": "BBC",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Crime, Drama, Romance"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Griff Across the Alps",
-   "tvmaze_id": 95143,
-   "imdb_id": null,
-   "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/647/1618817.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/647/1618817.jpg",
-   "genres": [
-    "Adventure",
-    "Travel"
-   ],
-   "season": 1,
-   "latest": "2026-11-28",
-   "next": "2026-12-05",
-   "premiere": false,
-   "isNew": true,
-   "summary": "Griff Rhys Jones takes on one of the world's most celebrated mountain ranges by train as he explores from Slovenia to France, uncovering how the Alps have shaped Europe's history, wars, trade, and communities.From Hannibal's famous elephant crossing in 218 BC, to Napoleon's Alpine campaigns, pilgrim trails, medieval traders, and WWII Escape Routes, The Alps have played a pivotal role in some of humanities greatest historical moments and influenced the spread and survival of culture for centuries.Starting with the Alp's eastern end at the stunning Lake Bled and ending on the Mediterranean beach",
-   "url": "https://www.justwatch.com/ch/Suche?q=Griff%20Across%20the%20Alps",
+   "summary": "Through elaborate schemes and pranks, Oobah Butler gets one over on the world's biggest industries and most powerful institutions.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Oobah%3A%20Scams%20for%20a%20Better%20Tomorrow",
    "ext": {
     "kind": "series",
     "tvm": null,
-    "platform": "Channel 4"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Blue Planet III",
-   "tvmaze_id": 63814,
-   "imdb_id": null,
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/649/1623577.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/649/1623577.jpg",
-   "genres": [
-    "Nature"
-   ],
-   "season": 1,
-   "latest": "2026-11-22",
-   "next": null,
-   "premiere": false,
-   "isNew": true,
-   "summary": "Blue Planet III will build on its groundbreaking legacy, redefining the realm of possibility in underwater wildlife film-making. Taking the wonder, immersion, and discovery of the Blue Planet brand to extraordinary new depths, it will reveal brand new and untold stories from magical underwater worlds. Combining our deeper understanding of the oceans with a whole new generation of camera technology, we can now showcase stunning stories and extraordinary behaviours, previously impossible to film or only recently discovered.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Blue%20Planet%20III",
-   "ext": {
-    "kind": "series",
-    "tvm": 9.6,
-    "platform": "BBC"
-   },
-   "votes": 0
-  },
-  {
-   "title": "The Witch Farm",
-   "tvmaze_id": 91198,
-   "imdb_id": "tt41492493",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1632196.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/652/1632196.jpg",
-   "genres": [
-    "Drama",
-    "Supernatural"
-   ],
-   "season": 1,
-   "latest": "2026-11-29",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "South Wales, 1989. Bill and Liz Rich leave London for Heol Fanog, a remote modern farmhouse in the foothills of the Brecon Beacons, determined to make a fresh start. At first, the isolation feels like freedom. But when, in the midst of a traumatic home birth, Liz becomes convinced she's seen a ghostly figure in the bedroom they start to feel increasingly afraid…What follows is a steady escalation of the chillingly uncanny - unexplained disturbances and an unsettling sense that they are not alone. As Bill and Liz begin to investigate, the house draws them deeper into a history that refuses to s",
-   "url": "https://www.justwatch.com/ch/Suche?q=The%20Witch%20Farm",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.1,
-    "platform": "BBC",
-    "imdb": null,
+    "platform": "HBO Max",
+    "imdb": "6.9",
     "seasons": null,
-    "genre": "Drama, Horror, Mystery"
+    "genre": "Comedy, Reality-TV"
    },
-   "votes": 0
+   "votes": 8
   },
   {
    "title": "Lucy Worsley's Keys to the Castle",
@@ -1177,7 +1070,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Blade%20Runner%202099",
    "ext": {
     "kind": "series",
-    "tvm": 5.3,
+    "tvm": 5.5,
     "platform": "Prime Video",
     "imdb": null,
     "seasons": "1",
@@ -1229,7 +1122,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Phony",
    "ext": {
     "kind": "series",
-    "tvm": 5.5,
+    "tvm": 6.4,
     "platform": "Hulu",
     "imdb": null,
     "seasons": "1",
@@ -1309,7 +1202,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
    "ext": {
     "kind": "series",
-    "tvm": 7.4,
+    "tvm": 7.5,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -1506,6 +1399,88 @@
    "votes": 0
   },
   {
+   "title": "Honey",
+   "tvmaze_id": 83585,
+   "imdb_id": "tt36329495",
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628584.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628584.jpg",
+   "genres": [
+    "Romance",
+    "Thriller",
+    "Espionage"
+   ],
+   "season": 1,
+   "latest": "2026-11-28",
+   "next": "2026-12-05",
+   "premiere": false,
+   "isNew": true,
+   "summary": "Honey goes deep undercover in 1980s East Berlin to explore a shadowy world of counter espionage and risky but irresistible relations. East Berlin, 1982. Martha, 24, is a deep cover agent for MI6. Surrounded by enemies and constantly under threat of her cover being blown, she tries her hardest to avoid detection by Friedrich Bauman, the new Head of Counter Espionage for the Stasi. Finding herself caught between Friedrich and the reckless, arrogant (and incredibly attractive…) CIA operative Aaron Neeland, she is blind-sided by desire in this Cold War menage-a-trois. The risk of being garrotted o",
+   "url": "https://www.justwatch.com/ch/Suche?q=Honey",
+   "ext": {
+    "kind": "series",
+    "tvm": 5,
+    "platform": "BBC",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Crime, Drama, Romance"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Griff Across the Alps",
+   "tvmaze_id": 95143,
+   "imdb_id": null,
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/647/1618817.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/647/1618817.jpg",
+   "genres": [
+    "Adventure",
+    "Travel"
+   ],
+   "season": 1,
+   "latest": "2026-11-28",
+   "next": "2026-12-05",
+   "premiere": false,
+   "isNew": true,
+   "summary": "Griff Rhys Jones takes on one of the world's most celebrated mountain ranges by train as he explores from Slovenia to France, uncovering how the Alps have shaped Europe's history, wars, trade, and communities.From Hannibal's famous elephant crossing in 218 BC, to Napoleon's Alpine campaigns, pilgrim trails, medieval traders, and WWII Escape Routes, The Alps have played a pivotal role in some of humanities greatest historical moments and influenced the spread and survival of culture for centuries.Starting with the Alp's eastern end at the stunning Lake Bled and ending on the Mediterranean beach",
+   "url": "https://www.justwatch.com/ch/Suche?q=Griff%20Across%20the%20Alps",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Channel 4"
+   },
+   "votes": 0
+  },
+  {
+   "title": "The Witch Farm",
+   "tvmaze_id": 91198,
+   "imdb_id": "tt41492493",
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1632196.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/652/1632196.jpg",
+   "genres": [
+    "Drama",
+    "Supernatural"
+   ],
+   "season": 1,
+   "latest": "2026-11-29",
+   "next": null,
+   "premiere": false,
+   "isNew": true,
+   "summary": "South Wales, 1989. Bill and Liz Rich leave London for Heol Fanog, a remote modern farmhouse in the foothills of the Brecon Beacons, determined to make a fresh start. At first, the isolation feels like freedom. But when, in the midst of a traumatic home birth, Liz becomes convinced she's seen a ghostly figure in the bedroom they start to feel increasingly afraid…What follows is a steady escalation of the chillingly uncanny - unexplained disturbances and an unsettling sense that they are not alone. As Bill and Liz begin to investigate, the house draws them deeper into a history that refuses to s",
+   "url": "https://www.justwatch.com/ch/Suche?q=The%20Witch%20Farm",
+   "ext": {
+    "kind": "series",
+    "tvm": 6.1,
+    "platform": "BBC",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Drama, Horror, Mystery"
+   },
+   "votes": 0
+  },
+  {
    "title": "The Boy Who Stole Billions?",
    "tvmaze_id": 94942,
    "imdb_id": "tt48356695",
@@ -1547,7 +1522,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Trinity",
    "ext": {
     "kind": "series",
-    "tvm": 6.6,
+    "tvm": 5.2,
     "platform": "Netflix",
     "imdb": null,
     "seasons": "1",
@@ -1594,8 +1569,8 @@
     "History"
    ],
    "season": 1,
-   "latest": null,
-   "next": "2026-12-02",
+   "latest": "2026-12-02",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "Witness one US Army unit's battles, bravery and covert missions from D-Day to V-E Day in never-before-seen restored footage and rare firsthand accounts.",
@@ -1620,8 +1595,8 @@
     "History"
    ],
    "season": 1,
-   "latest": null,
-   "next": "2026-12-03",
+   "latest": "2026-12-03",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "The adaptation will hew closely to the original text, reuniting existing fans with the timeless novel, while also introducing a new generation to Austen.",
@@ -1633,6 +1608,30 @@
     "imdb": null,
     "seasons": "1",
     "genre": "Drama, Romance"
+   },
+   "votes": 0
+  },
+  {
+   "title": "My Favorite Murder",
+   "tvmaze_id": 95765,
+   "imdb_id": null,
+   "platform": "HBO Max",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635845.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635845.jpg",
+   "genres": [
+    "Crime"
+   ],
+   "season": 1,
+   "latest": "2026-12-03",
+   "next": "2026-12-10",
+   "premiere": true,
+   "isNew": true,
+   "summary": "My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.",
+   "url": "https://www.justwatch.com/ch/Suche?q=My%20Favorite%20Murder",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "HBO Max"
    },
    "votes": 0
   },
