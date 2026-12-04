@@ -17,6 +17,7 @@ input+input{border-top:.5px solid rgba(255,255,255,.12)}
 button{border:0;border-radius:20px;height:36px;padding:0 14px;font:600 14px/1 -apple-system,system-ui,sans-serif;cursor:pointer;background:rgba(118,118,128,.24);color:#fff}
 button.p{background:#0a84ff;width:100%;height:50px;border-radius:25px;font-size:17px;margin-top:14px}
 button.d{color:#ff453a} button.ok{color:#30d158}
+button.sm{height:28px;padding:0 10px;font-size:12px;white-space:nowrap}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;background:rgba(255,69,58,.2);color:#ff6961}
@@ -297,8 +298,17 @@ async function loadStats() {
   const badges = badges0 || {};
   const nPro = Object.values(badges).filter(b => b.badge || b.pro).length;
   $("uh").textContent = `Nutzer (${users.length})` + (badges0 ? ` · ${nPro} mit Pro` : "");
-  $("users").innerHTML = `<tr><th>Nutzer</th><th>E-Mail</th><th>Bewertungen</th><th>Freunde</th><th>Merkliste</th><th>Letzte Bewertung</th><th>Zuletzt angemeldet</th><th>Pro</th><th>Push</th><th>Seit</th></tr>` +
-    users.map(u => `<tr><td>@${esc(u.username)}</td><td>${esc(u.email)}</td><td>${u.ratings}</td><td>${u.friends}</td><td>${u.watchlist}</td><td>${day(u.last_rating)}</td><td>${day(u.last_sign_in_at)}</td><td>${proCell(badges[u.username])}</td><td>${u.push ? "✓" : ""}</td><td>${day(u.created_at)}</td></tr>`).join("");
+  $("users").innerHTML = `<tr><th>Nutzer</th><th>E-Mail</th><th>Bewertungen</th><th>Freunde</th><th>Merkliste</th><th>Letzte Bewertung</th><th>Zuletzt angemeldet</th><th>Pro</th><th>Push</th><th>Seit</th><th></th></tr>` +
+    users.map(u => `<tr><td>@${esc(u.username)}${badges[u.username]?.blocked ? ` <span class="pill">Sperrliste</span>` : ""}</td><td>${esc(u.email)}</td><td>${u.ratings}</td><td>${u.friends}</td><td>${u.watchlist}</td><td>${day(u.last_rating)}</td><td>${day(u.last_sign_in_at)}</td><td>${proCell(badges[u.username])}</td><td>${u.push ? "✓" : ""}</td><td>${day(u.created_at)}</td><td><button class="d sm" data-reset="${esc(u.username)}">Name zurücksetzen</button></td></tr>`).join("");
+  document.querySelectorAll("[data-reset]").forEach(b => b.onclick = async () => {
+    const name = b.dataset.reset;
+    if (!confirm(`Namen von @${name} zurücksetzen? Er bekommt einen neutralen Namen und kann im Profil einen neuen wählen.`)) return;
+    b.disabled = true;
+    const { data, error } = await sb.rpc("dev_reset_username", { p_username: name });
+    if (error) { alert(error.message); b.disabled = false; return; }
+    alert(`@${name} heisst jetzt @${data}.`);
+    loadStats();
+  });
 }
 
 $("go").onclick = async () => {
