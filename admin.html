@@ -21,6 +21,8 @@ button.d{color:#ff453a} button.ok{color:#30d158}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;background:rgba(255,69,58,.2);color:#ff6961}
 .pill.done{background:rgba(48,209,88,.16);color:#30d158}
+.pill.pro{background:rgba(10,132,255,.18);color:#409cff}
+.pill.gold{background:rgba(255,204,0,.18);color:#ffd60a}
 table{width:100%;border-collapse:collapse;font-size:14px}
 td,th{padding:10px 12px;text-align:left;border-top:.5px solid rgba(255,255,255,.1);white-space:nowrap}
 th{color:rgba(235,235,245,.62);font-weight:600;border-top:0}
@@ -245,6 +247,16 @@ function vbars(el, items, legend) {
   }).join("") + `</div><div class="blab">` + items.map(x => `<span>${esc(x.short)}</span>`).join("") + `</div>` + (legend ? `<div class="legend">${legend}</div>` : "");
 }
 
+// Spalte Pro: Founder und Elite in Gold, Pro in Blau
+function proCell(b) {
+  if (!b) return "";
+  const k = b.badge || (b.pro ? "pro" : "");
+  if (k === "founder") return `<span class="pill gold">Founder</span>`;
+  if (k === "elite") return `<span class="pill gold">Elite</span>`;
+  if (k === "pro") return `<span class="pill pro">Pro</span>`;
+  return "";
+}
+
 async function loadStats() {
   const { data: s, error } = await sb.rpc("dev_stats");
   if (error) { $("tiles").innerHTML = `<div class="err">${esc(error.message)}</div>`; return; }
@@ -281,9 +293,12 @@ async function loadStats() {
 
   // Nutzertabelle
   const users = s.users || [];
-  $("uh").textContent = `Nutzer (${users.length})`;
-  $("users").innerHTML = `<tr><th>Nutzer</th><th>E-Mail</th><th>Bewertungen</th><th>Freunde</th><th>Merkliste</th><th>Letzte Bewertung</th><th>Zuletzt angemeldet</th><th>Push</th><th>Seit</th></tr>` +
-    users.map(u => `<tr><td>@${esc(u.username)}</td><td>${esc(u.email)}</td><td>${u.ratings}</td><td>${u.friends}</td><td>${u.watchlist}</td><td>${day(u.last_rating)}</td><td>${day(u.last_sign_in_at)}</td><td>${u.push ? "✓" : ""}</td><td>${day(u.created_at)}</td></tr>`).join("");
+  const { data: badges0 } = await sb.rpc("dev_user_badges");
+  const badges = badges0 || {};
+  const nPro = Object.values(badges).filter(b => b.badge || b.pro).length;
+  $("uh").textContent = `Nutzer (${users.length})` + (badges0 ? ` · ${nPro} mit Pro` : "");
+  $("users").innerHTML = `<tr><th>Nutzer</th><th>E-Mail</th><th>Bewertungen</th><th>Freunde</th><th>Merkliste</th><th>Letzte Bewertung</th><th>Zuletzt angemeldet</th><th>Pro</th><th>Push</th><th>Seit</th></tr>` +
+    users.map(u => `<tr><td>@${esc(u.username)}</td><td>${esc(u.email)}</td><td>${u.ratings}</td><td>${u.friends}</td><td>${u.watchlist}</td><td>${day(u.last_rating)}</td><td>${day(u.last_sign_in_at)}</td><td>${proCell(badges[u.username])}</td><td>${u.push ? "✓" : ""}</td><td>${day(u.created_at)}</td></tr>`).join("");
 }
 
 $("go").onclick = async () => {
