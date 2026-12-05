@@ -1,36 +1,7 @@
 {
- "updated": "2026-12-04T05:09+00:00",
+ "updated": "2026-12-05T13:15+00:00",
  "source": "TVmaze",
  "shows": [
-  {
-   "title": "The Lord of the Rings: The Rings of Power",
-   "tvmaze_id": 33352,
-   "imdb_id": "tt7631058",
-   "platform": "Prime Video",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1627263.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/650/1627263.jpg",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "season": 3,
-   "latest": "2026-11-24",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Set thousands of years before the events of The Lord of the Rings, this epic drama follows an ensemble cast of characters, both familiar and new, as they confront the long-feared re-emergence of evil to Middle-earth.",
-   "url": "https://www.justwatch.com/ch/Suche?q=The%20Lord%20of%20the%20Rings%3A%20The%20Rings%20of%20Power",
-   "ext": {
-    "kind": "series",
-    "tvm": 7.1,
-    "platform": "Prime Video",
-    "imdb": "6.8",
-    "seasons": "4",
-    "genre": "Action, Adventure, Drama"
-   },
-   "votes": 451631
-  },
   {
    "title": "Only Murders in the Building",
    "tvmaze_id": 48830,
@@ -81,7 +52,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Dexter%3A%20Resurrection",
    "ext": {
     "kind": "series",
-    "tvm": 8.5,
+    "tvm": 8.4,
     "platform": "Paramount+",
     "imdb": "9.0",
     "seasons": "2",
@@ -195,7 +166,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Gilded%20Age",
    "ext": {
     "kind": "series",
-    "tvm": 7.6,
+    "tvm": 7.5,
     "platform": "HBO Max",
     "imdb": "8.1",
     "seasons": "4",
@@ -240,7 +211,8 @@
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1629292.jpg",
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/651/1629292.jpg",
    "genres": [
-    "Thriller"
+    "Thriller",
+    "Supernatural"
    ],
    "season": 3,
    "latest": "2026-12-04",
@@ -251,7 +223,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Devil%27s%20Hour",
    "ext": {
     "kind": "series",
-    "tvm": 6.8,
+    "tvm": 6.7,
     "platform": "Prime Video",
     "imdb": "7.6",
     "seasons": "2",
@@ -338,7 +310,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Bad%20Monkey",
    "ext": {
     "kind": "series",
-    "tvm": 7.4,
+    "tvm": 7.5,
     "platform": "Apple TV+",
     "imdb": "7.4",
     "seasons": "2",
@@ -546,34 +518,6 @@
     "genre": "Crime, Drama, Mystery"
    },
    "votes": 8498
-  },
-  {
-   "title": "Reasonable Doubt",
-   "tvmaze_id": 61704,
-   "imdb_id": "tt11231226",
-   "platform": "Hulu",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1620423.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/648/1620423.jpg",
-   "genres": [
-    "Drama",
-    "Legal"
-   ],
-   "season": 4,
-   "latest": "2026-11-24",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "In Reasonable Doubt, you'll judge Jax Stewart for her questionable ethics and wild interpretations of the law... until you're the one in trouble. Then you'll see her for what she is: the most brilliant and fearless defense attorney in Los Angeles who bucks the justice system at every chance she gets.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Reasonable%20Doubt",
-   "ext": {
-    "kind": "series",
-    "tvm": 4.2,
-    "platform": "Hulu",
-    "imdb": "6.7",
-    "seasons": "4",
-    "genre": "Crime, Drama, Thriller"
-   },
-   "votes": 4339
   },
   {
    "title": "Mandy",
@@ -974,111 +918,6 @@
    "votes": 8
   },
   {
-   "title": "Blade Runner 2099",
-   "tvmaze_id": 60458,
-   "imdb_id": "tt18224594",
-   "platform": "Prime Video",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634189.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634189.jpg",
-   "genres": [
-    "Science-Fiction",
-    "Thriller"
-   ],
-   "season": 1,
-   "latest": "2026-11-24",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Blade%20Runner%202099",
-   "ext": {
-    "kind": "series",
-    "tvm": 4.7,
-    "platform": "Prime Video",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Action, Drama, Mystery"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Megastorm",
-   "tvmaze_id": 94997,
-   "imdb_id": null,
-   "platform": "Disney+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615127.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/646/1615127.jpg",
-   "genres": [
-    "Nature"
-   ],
-   "season": 1,
-   "latest": "2026-12-01",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Extreme weather events examined from the inside out, including Hurricane Helene, the December Tennessee tornado outbreak and the vicious Black Summer of Australian wildfires, charting how and why they happen and the devastation left behind using first-hand survivor and witness accounts and adrenaline-fuelled footage captured on the ground.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Megastorm",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Disney+"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Phony",
-   "tvmaze_id": 63873,
-   "imdb_id": "tt21952924",
-   "platform": "Hulu",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1617071.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/646/1617071.jpg",
-   "genres": [
-    "Comedy",
-    "Mystery"
-   ],
-   "season": 1,
-   "latest": "2026-12-01",
-   "next": null,
-   "premiere": false,
-   "isNew": true,
-   "summary": "Phony is a coming-of-age mystery about a teenager who wakes up in the hospital after a car accident to discover his mom - his only parent and his best friend - appears to have been replaced by an imposter.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Phony",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.8,
-    "platform": "Hulu",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Comedy, Drama, Mystery"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Prue and Sandi's South African Adventure",
-   "tvmaze_id": 95768,
-   "imdb_id": "tt51672930",
-   "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1633190.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633190.jpg",
-   "genres": [
-    "Adventure",
-    "Travel"
-   ],
-   "season": 1,
-   "latest": "2026-12-01",
-   "next": "2026-12-08",
-   "premiere": true,
-   "isNew": true,
-   "summary": "Prue Leith and Sandi Toksvig take in South Africa's vibrant culture and history, as they enjoy an unforgettable adventure around the country Prue was born and brought up in.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Prue%20and%20Sandi%27s%20South%20African%20Adventure",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Channel 4"
-   },
-   "votes": 0
-  },
-  {
    "title": "Sacrifice",
    "tvmaze_id": 50786,
    "imdb_id": null,
@@ -1154,7 +993,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
    "ext": {
     "kind": "series",
-    "tvm": 4.9,
+    "tvm": 5.1,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -1334,8 +1173,8 @@
     "Espionage"
    ],
    "season": 1,
-   "latest": "2026-11-28",
-   "next": "2026-12-05",
+   "latest": "2026-12-05",
+   "next": "2026-12-12",
    "premiere": false,
    "isNew": true,
    "summary": "Honey goes deep undercover in 1980s East Berlin to explore a shadowy world of counter espionage and risky but irresistible relations. East Berlin, 1982. Martha, 24, is a deep cover agent for MI6. Surrounded by enemies and constantly under threat of her cover being blown, she tries her hardest to avoid detection by Friedrich Bauman, the new Head of Counter Espionage for the Stasi. Finding herself caught between Friedrich and the reckless, arrogant (and incredibly attractive…) CIA operative Aaron Neeland, she is blind-sided by desire in this Cold War menage-a-trois. The risk of being garrotted o",
@@ -1362,8 +1201,8 @@
     "Travel"
    ],
    "season": 1,
-   "latest": "2026-11-28",
-   "next": "2026-12-05",
+   "latest": "2026-12-05",
+   "next": null,
    "premiere": false,
    "isNew": true,
    "summary": "Griff Rhys Jones takes on one of the world's most celebrated mountain ranges by train as he explores from Slovenia to France, uncovering how the Alps have shaped Europe's history, wars, trade, and communities.From Hannibal's famous elephant crossing in 218 BC, to Napoleon's Alpine campaigns, pilgrim trails, medieval traders, and WWII Escape Routes, The Alps have played a pivotal role in some of humanities greatest historical moments and influenced the spread and survival of culture for centuries.Starting with the Alp's eastern end at the stunning Lake Bled and ending on the Mediterranean beach",
@@ -1470,11 +1309,35 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Trinity",
    "ext": {
     "kind": "series",
-    "tvm": 5.5,
+    "tvm": 5.6,
     "platform": "Netflix",
     "imdb": null,
     "seasons": "1",
     "genre": "Drama, Thriller"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Megastorm",
+   "tvmaze_id": 94997,
+   "imdb_id": null,
+   "platform": "Disney+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615127.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/646/1615127.jpg",
+   "genres": [
+    "Nature"
+   ],
+   "season": 1,
+   "latest": "2026-12-01",
+   "next": null,
+   "premiere": false,
+   "isNew": false,
+   "summary": "Extreme weather events examined from the inside out, including Hurricane Helene, the December Tennessee tornado outbreak and the vicious Black Summer of Australian wildfires, charting how and why they happen and the devastation left behind using first-hand survivor and witness accounts and adrenaline-fuelled footage captured on the ground.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Megastorm",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Disney+"
    },
    "votes": 0
   },
@@ -1500,8 +1363,62 @@
     "tvm": null,
     "platform": "Netflix",
     "imdb": null,
-    "seasons": null,
+    "seasons": "1",
     "genre": "Comedy"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Phony",
+   "tvmaze_id": 63873,
+   "imdb_id": "tt21952924",
+   "platform": "Hulu",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1617071.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/646/1617071.jpg",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Mystery"
+   ],
+   "season": 1,
+   "latest": "2026-12-01",
+   "next": null,
+   "premiere": false,
+   "isNew": false,
+   "summary": "Phony is a coming-of-age mystery about a teenager who wakes up in the hospital after a car accident to discover his mom - his only parent and his best friend - appears to have been replaced by an imposter.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Phony",
+   "ext": {
+    "kind": "series",
+    "tvm": 6.8,
+    "platform": "Hulu",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Comedy, Drama, Mystery"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Prue and Sandi's South African Adventure",
+   "tvmaze_id": 95768,
+   "imdb_id": "tt51672930",
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1633190.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633190.jpg",
+   "genres": [
+    "Adventure",
+    "Travel"
+   ],
+   "season": 1,
+   "latest": "2026-12-01",
+   "next": "2026-12-08",
+   "premiere": false,
+   "isNew": true,
+   "summary": "Prue Leith and Sandi Toksvig take in South Africa's vibrant culture and history, as they enjoy an unforgettable adventure around the country Prue was born and brought up in.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Prue%20and%20Sandi%27s%20South%20African%20Adventure",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Channel 4"
    },
    "votes": 0
   },
