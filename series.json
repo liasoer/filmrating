@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:15+00:00",
+ "updated": "2026-12-06T13:21+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -130,8 +130,8 @@
     "History"
    ],
    "season": 6,
-   "latest": "2026-11-29",
-   "next": "2026-12-06",
+   "latest": "2026-12-06",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "The Chosen is the first-ever-multi-season TV show about the life of Jesus. Created outside of the Hollywood system, The Chosen allows us to see Him through the eyes of those who knew him. No matter where you are at in your journey with Jesus Christ, this TV show is for you.",
@@ -158,8 +158,8 @@
     "History"
    ],
    "season": 4,
-   "latest": "2026-11-29",
-   "next": "2026-12-06",
+   "latest": "2026-12-06",
+   "next": "2026-12-13",
    "premiere": false,
    "isNew": false,
    "summary": "The American Gilded Age was a period of immense economic change, of huge fortunes made and lost, and the rise of disparity between old money and new.Against this backdrop of change, the story begins in 1882 — introducing young Marian Brook, the orphaned daughter of a Union general, who moves into the New York City home of her thoroughly old money aunts Agnes van Rhijn and Ada Brook. Accompanied by Peggy Scott, an accomplished African-American woman, Marian inadvertently becomes enmeshed in a social war between one of her aunts, a scion of the old money set, and her stupendously rich neighbors,",
@@ -460,35 +460,6 @@
     "genre": "Comedy, Drama"
    },
    "votes": 12450
-  },
-  {
-   "title": "The Lowdown",
-   "tvmaze_id": 84641,
-   "imdb_id": "tt31289994",
-   "platform": "FX",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/642/1606429.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/642/1606429.jpg",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Crime"
-   ],
-   "season": 2,
-   "latest": "2026-11-25",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "The Lowdown follows the gritty exploits of citizen journalist Lee Raybon, a self-proclaimed Tulsa \"truthstorian\" whose obsession with the truth is always getting him into trouble.",
-   "url": "https://www.justwatch.com/ch/Suche?q=The%20Lowdown",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.4,
-    "platform": "FX",
-    "imdb": "7.3",
-    "seasons": "2",
-    "genre": "Biography, Comedy, Crime"
-   },
-   "votes": 10435
   },
   {
    "title": "Beyond Paradise",
@@ -901,8 +872,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626658.jpg",
    "genres": [],
    "season": 1,
-   "latest": "2026-11-29",
-   "next": "2026-12-06",
+   "latest": "2026-12-06",
+   "next": "2026-12-13",
    "premiere": false,
    "isNew": true,
    "summary": "Through elaborate schemes and pranks, Oobah Butler gets one over on the world's biggest industries and most powerful institutions.",
@@ -916,90 +887,6 @@
     "genre": "Comedy, Reality-TV"
    },
    "votes": 8
-  },
-  {
-   "title": "Sacrifice",
-   "tvmaze_id": 50786,
-   "imdb_id": null,
-   "platform": "Paramount+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/384/962318.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/384/962318.jpg",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "Legal"
-   ],
-   "season": 2,
-   "latest": "2026-11-25",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Sacrifice follows Daniella Hernandez, a highly sought-after entertainment lawyer, as she navigates the nefarious lives of her rich and famous clients.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Sacrifice",
-   "ext": {
-    "kind": "series",
-    "tvm": 5.4,
-    "platform": "Paramount+"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Nocturne",
-   "tvmaze_id": 66811,
-   "imdb_id": "tt26598805",
-   "platform": "Apple TV+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1609134.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609134.jpg",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Thriller"
-   ],
-   "season": 1,
-   "latest": "2026-12-04",
-   "next": "2026-12-11",
-   "premiere": false,
-   "isNew": true,
-   "summary": "Nocturne tells the story of Jonah Lynn, an ex-soldier turned homicide detective who, tired of working the tough streets of Philadelphia, moves to a small town in Western Pennsylvania for a quiet life. But, as the town and his family come under attack from the diabolically cunning serial killer Jurek Walter, Jonah must protect all that he holds dear. When the desperate search for Jurek's last missing victim forces Jonah to send his adopted daughter, FBI Agent Saga Bauer, up against Jurek, how far will Jonah go?",
-   "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
-   "ext": {
-    "kind": "series",
-    "tvm": 7.5,
-    "platform": "Apple TV+",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Crime, Drama, Thriller"
-   },
-   "votes": 0
-  },
-  {
-   "title": "12 12 12",
-   "tvmaze_id": 84261,
-   "imdb_id": "tt32375763",
-   "platform": "Apple TV+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628295.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628295.jpg",
-   "genres": [
-    "Drama",
-    "Action",
-    "Crime"
-   ],
-   "season": 1,
-   "latest": "2026-12-04",
-   "next": "2026-12-11",
-   "premiere": false,
-   "isNew": true,
-   "summary": "Each episode of 12 12 12 unfolds across three timelines of a heist: the 12 months of planning, the 12 hours of the heist and the 12 days following it. The series follows a disgraced FBI agent and an American career criminal as they play a zero-sum game of cat and mouse across Europe. At the center of it all is the daring, epic raid on a bank vault deep beneath the streets of Zurich.",
-   "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
-   "ext": {
-    "kind": "series",
-    "tvm": 5.1,
-    "platform": "Apple TV+",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Crime, Drama, Thriller"
-   },
-   "votes": 0
   },
   {
    "title": "Sofia the First: Royal Magic",
@@ -1309,7 +1196,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Trinity",
    "ext": {
     "kind": "series",
-    "tvm": 5.6,
+    "tvm": 5.7,
     "platform": "Netflix",
     "imdb": null,
     "seasons": "1",
@@ -1468,7 +1355,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Pride%20and%20Prejudice",
    "ext": {
     "kind": "series",
-    "tvm": null,
+    "tvm": 5,
     "platform": "Netflix",
     "imdb": null,
     "seasons": "1",
@@ -1497,6 +1384,64 @@
     "kind": "series",
     "tvm": null,
     "platform": "HBO Max"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Nocturne",
+   "tvmaze_id": 66811,
+   "imdb_id": "tt26598805",
+   "platform": "Apple TV+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1609134.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609134.jpg",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Thriller"
+   ],
+   "season": 1,
+   "latest": "2026-12-04",
+   "next": "2026-12-11",
+   "premiere": false,
+   "isNew": true,
+   "summary": "Nocturne tells the story of Jonah Lynn, an ex-soldier turned homicide detective who, tired of working the tough streets of Philadelphia, moves to a small town in Western Pennsylvania for a quiet life. But, as the town and his family come under attack from the diabolically cunning serial killer Jurek Walter, Jonah must protect all that he holds dear. When the desperate search for Jurek's last missing victim forces Jonah to send his adopted daughter, FBI Agent Saga Bauer, up against Jurek, how far will Jonah go?",
+   "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
+   "ext": {
+    "kind": "series",
+    "tvm": 7.5,
+    "platform": "Apple TV+",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Crime, Drama, Thriller"
+   },
+   "votes": 0
+  },
+  {
+   "title": "12 12 12",
+   "tvmaze_id": 84261,
+   "imdb_id": "tt32375763",
+   "platform": "Apple TV+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628295.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628295.jpg",
+   "genres": [
+    "Drama",
+    "Action",
+    "Crime"
+   ],
+   "season": 1,
+   "latest": "2026-12-04",
+   "next": "2026-12-11",
+   "premiere": false,
+   "isNew": true,
+   "summary": "Each episode of 12 12 12 unfolds across three timelines of a heist: the 12 months of planning, the 12 hours of the heist and the 12 days following it. The series follows a disgraced FBI agent and an American career criminal as they play a zero-sum game of cat and mouse across Europe. At the center of it all is the daring, epic raid on a bank vault deep beneath the streets of Zurich.",
+   "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
+   "ext": {
+    "kind": "series",
+    "tvm": 5.2,
+    "platform": "Apple TV+",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Crime, Drama, Thriller"
    },
    "votes": 0
   },
