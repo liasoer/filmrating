@@ -24,6 +24,8 @@ button.sm{height:28px;padding:0 10px;font-size:12px;white-space:nowrap}
 .pill.done{background:rgba(48,209,88,.16);color:#30d158}
 .pill.pro{background:rgba(10,132,255,.18);color:#409cff}
 .pill.gold{background:rgba(255,204,0,.18);color:#ffd60a}
+.pill.trial{background:rgba(48,209,88,.16);color:#30d158}
+.pill.off{background:rgba(255,255,255,.08);color:#a1a1aa}
 table{width:100%;border-collapse:collapse;font-size:14px}
 td,th{padding:10px 12px;text-align:left;border-top:.5px solid rgba(255,255,255,.1);white-space:nowrap}
 th{color:rgba(235,235,245,.62);font-weight:600;border-top:0}
@@ -255,6 +257,11 @@ function proCell(b) {
   if (k === "founder") return `<span class="pill gold">Founder</span>`;
   if (k === "elite") return `<span class="pill gold">Elite</span>`;
   if (k === "pro") return `<span class="pill pro">Pro</span>`;
+  // Testphase: noch laufend (mit Resttagen) oder vorbei
+  if (b.trial_end) {
+    const left = Math.ceil((new Date(b.trial_end) - Date.now()) / 86400000);
+    return left > 0 ? `<span class="pill trial">Test · noch ${left} T.</span>` : `<span class="pill off">Test vorbei</span>`;
+  }
   return "";
 }
 
@@ -297,7 +304,8 @@ async function loadStats() {
   const { data: badges0 } = await sb.rpc("dev_user_badges");
   const badges = badges0 || {};
   const nPro = Object.values(badges).filter(b => b.badge || b.pro).length;
-  $("uh").textContent = `Nutzer (${users.length})` + (badges0 ? ` · ${nPro} mit Pro` : "");
+  const nTrial = Object.values(badges).filter(b => !b.badge && !b.pro && b.trial_end && new Date(b.trial_end) > Date.now()).length;
+  $("uh").textContent = `Nutzer (${users.length})` + (badges0 ? ` · ${nPro} mit Pro · ${nTrial} im Test` : "");
   $("users").innerHTML = `<tr><th>Nutzer</th><th>E-Mail</th><th>Bewertungen</th><th>Freunde</th><th>Merkliste</th><th>Letzte Bewertung</th><th>Zuletzt angemeldet</th><th>Pro</th><th>Push</th><th>Seit</th><th></th></tr>` +
     users.map(u => `<tr><td>@${esc(u.username)}${badges[u.username]?.blocked ? ` <span class="pill">Sperrliste</span>` : ""}</td><td>${esc(u.email)}</td><td>${u.ratings}</td><td>${u.friends}</td><td>${u.watchlist}</td><td>${day(u.last_rating)}</td><td>${day(u.last_sign_in_at)}</td><td>${proCell(badges[u.username])}</td><td>${u.push ? "✓" : ""}</td><td>${day(u.created_at)}</td><td><button class="d sm" data-reset="${esc(u.username)}">Name zurücksetzen</button></td></tr>`).join("");
   document.querySelectorAll("[data-reset]").forEach(b => b.onclick = async () => {
