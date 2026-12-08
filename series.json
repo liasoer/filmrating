@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:07+00:00",
+ "updated": "2026-12-08T15:27+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -15,8 +15,8 @@
     "Mystery"
    ],
    "season": 6,
-   "latest": null,
-   "next": "2026-12-08",
+   "latest": "2026-12-08",
+   "next": "2026-12-15",
    "premiere": true,
    "isNew": false,
    "summary": "Only Murders in the Building follows three New Yorkers who find they have a mutual interest in solving true crime – but limit their amateur sleuthing to only murders in their building.",
@@ -232,35 +232,6 @@
    "votes": 34450
   },
   {
-   "title": "Death in Paradise",
-   "tvmaze_id": 1437,
-   "imdb_id": "tt1888075",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/611/1528316.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/611/1528316.jpg",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Mystery"
-   ],
-   "season": 15,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Murders and mojitos. Fresh off the plane, a British detective joins the police force on the luscious Caribbean island of Saint Marie.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Death%20in%20Paradise",
-   "ext": {
-    "kind": "series",
-    "tvm": 7.9,
-    "platform": "BBC",
-    "imdb": "7.8",
-    "seasons": "15",
-    "genre": "Crime, Drama, Mystery"
-   },
-   "votes": 33861
-  },
-  {
    "title": "Shetland",
    "tvmaze_id": 1852,
    "imdb_id": "tt2396135",
@@ -433,90 +404,6 @@
    "votes": 12450
   },
   {
-   "title": "Beyond Paradise",
-   "tvmaze_id": 62816,
-   "imdb_id": "tt21161156",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/619/1549488.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/619/1549488.jpg",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Mystery"
-   ],
-   "season": 4,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Death in Devon. DI Humphrey Goodman relocates from tropical Saint Marie to sleepy Shipton Abbott, cracking cases and hoping for happily ever after with fiancée Martha.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Beyond%20Paradise",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.8,
-    "platform": "BBC",
-    "imdb": "7.4",
-    "seasons": "4",
-    "genre": "Crime, Drama, Mystery"
-   },
-   "votes": 8498
-  },
-  {
-   "title": "Mandy",
-   "tvmaze_id": 49318,
-   "imdb_id": "tt10692232",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/602/1506174.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/602/1506174.jpg",
-   "genres": [
-    "Comedy"
-   ],
-   "season": 4,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Mandy is a woman with dreams. Big dreams. Most of all she dreams of breeding Doberman Pinchers. But there are hurdles to overcome before that dream can become a reality.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Mandy",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.2,
-    "platform": "BBC",
-    "imdb": "7.4",
-    "seasons": "4",
-    "genre": "Comedy"
-   },
-   "votes": 3706
-  },
-  {
-   "title": "Mortimer and Whitehouse: Gone Fishing",
-   "tvmaze_id": 37076,
-   "imdb_id": "tt8641686",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/647/1619649.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/647/1619649.jpg",
-   "genres": [
-    "Comedy",
-    "Sports"
-   ],
-   "season": 9,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Two friends, beautiful places and a good natter. Bob Mortimer and Paul Whitehouse go on a life-affirming, funny journey, sharing their changed outlooks and trying to land a catch.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Mortimer%20and%20Whitehouse%3A%20Gone%20Fishing",
-   "ext": {
-    "kind": "series",
-    "tvm": 8.3,
-    "platform": "BBC",
-    "imdb": "9.0",
-    "seasons": "7",
-    "genre": "Documentary, Comedy, Game-Show"
-   },
-   "votes": 2561
-  },
-  {
    "title": "It's Florida, Man",
    "tvmaze_id": 80035,
    "imdb_id": "tt33745056",
@@ -582,7 +469,7 @@
     "Drama"
    ],
    "season": 6,
-   "latest": "2026-12-01",
+   "latest": "2026-12-08",
    "next": null,
    "premiere": false,
    "isNew": false,
@@ -610,8 +497,8 @@
     "Crime"
    ],
    "season": 14,
-   "latest": null,
-   "next": "2026-12-08",
+   "latest": "2026-12-08",
+   "next": "2026-12-15",
    "premiere": false,
    "isNew": false,
    "summary": "Bedfordshire Police allowed more than 80 cameras to follow their work for this landmark documentary series from the makers of 24 Hours in A&E.",
@@ -625,58 +512,6 @@
     "genre": "Documentary, Crime"
    },
    "votes": 1028
-  },
-  {
-   "title": "The Dog House",
-   "tvmaze_id": 43593,
-   "imdb_id": "tt11076876",
-   "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/618/1547354.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/618/1547354.jpg",
-   "genres": [],
-   "season": 9,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Series set inside Wood Green, The Animals Charity, where staff are committed to matching their homeless dogs with hopeful dog owners.",
-   "url": "https://www.justwatch.com/ch/Suche?q=The%20Dog%20House",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Channel 4",
-    "imdb": "8.7",
-    "seasons": "5",
-    "genre": "Documentary"
-   },
-   "votes": 501
-  },
-  {
-   "title": "Operation Ouch!",
-   "tvmaze_id": 12119,
-   "imdb_id": "tt4401960",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/637/1594267.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/637/1594267.jpg",
-   "genres": [
-    "Children"
-   ],
-   "season": 14,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Prepare yourself for a healthy dose of fun and plenty of GROSS ALERTS with Operation Ouch! Dr Chris and Dr Xand are here to explore the ins and outs of the human body in a variety of exciting and mind-boggling experiments.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Operation%20Ouch%21",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "BBC",
-    "imdb": "7.8",
-    "seasons": "13",
-    "genre": "Documentary, Animation, Adventure"
-   },
-   "votes": 181
   },
   {
    "title": "Grand Designs: House of the Year",
@@ -714,8 +549,8 @@
     "Nature"
    ],
    "season": 38,
-   "latest": "2026-11-29",
-   "next": null,
+   "latest": "2026-12-06",
+   "next": "2026-12-13",
    "premiere": false,
    "isNew": false,
    "summary": "The people, places and stories making news in the British countryside.",
@@ -783,58 +618,6 @@
    "votes": 14
   },
   {
-   "title": "Waffle's After School Club",
-   "tvmaze_id": 86711,
-   "imdb_id": "tt38351538",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/585/1463056.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/585/1463056.jpg",
-   "genres": [
-    "Children"
-   ],
-   "season": 2,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Sitcom fun with Waffle the Wonder Dog at after-school club. Mr Brooklyn-Bell is in charge, but with Waffle, Mrs Hobbs and George in the mix, there's plenty of mayhem, mess and laughter.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Waffle%27s%20After%20School%20Club",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "BBC",
-    "imdb": "7.1",
-    "seasons": null,
-    "genre": "Comedy"
-   },
-   "votes": 9
-  },
-  {
-   "title": "Rafi the Wishing Wizard",
-   "tvmaze_id": 72012,
-   "imdb_id": "tt39760632",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1616234.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/646/1616234.jpg",
-   "genres": [],
-   "season": 1,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Meet seven-year-old Rafi Martin, a determined young wizard with a wand of her own and one wish a day to use. The only catch? Her wishes always run out… usually at the most unexpected moment!",
-   "url": "https://www.justwatch.com/ch/Suche?q=Rafi%20the%20Wishing%20Wizard",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "BBC",
-    "imdb": null,
-    "seasons": null,
-    "genre": "Animation, Comedy, Family"
-   },
-   "votes": 8
-  },
-  {
    "title": "Oobah: Scams for a Better Tomorrow",
    "tvmaze_id": 95410,
    "imdb_id": "tt50688819",
@@ -858,137 +641,6 @@
     "genre": "Comedy, Reality-TV"
    },
    "votes": 8
-  },
-  {
-   "title": "Mojo Swoptops",
-   "tvmaze_id": 72011,
-   "imdb_id": "tt33781802",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/538/1345788.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/538/1345788.jpg",
-   "genres": [],
-   "season": 2,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Pre-schoolers will also get to meet Mojo Swoptops, the little truck that can SWOP her TOP! A vehicle with a difference using her ‘cardrobe' of swoptops, Mojo finds creative solutions to the problems facing her local community, the town of Swopsea.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Mojo%20Swoptops",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "BBC",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Family"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Dodge's Pup School",
-   "tvmaze_id": 79040,
-   "imdb_id": "tt33665574",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/537/1344330.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/537/1344330.jpg",
-   "genres": [
-    "Comedy",
-    "Children"
-   ],
-   "season": 2,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "This action-packed comedy puppet series mirrors day to day life at school. Not any old school, but an extraordinary school for pups called PUP SCHOOL! Each episode follows Dodge on his daily adventures where no two days are alike. At the heart of the series are the relationships between Dodge and his hilarious pup classmates.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Dodge%27s%20Pup%20School",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "BBC",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Family"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Dexter Procter: The 10-Year-Old Doctor ",
-   "tvmaze_id": 86591,
-   "imdb_id": "tt37974449",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/600/1500053.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/600/1500053.jpg",
-   "genres": [
-    "Comedy",
-    "Children",
-    "Medical"
-   ],
-   "season": 1,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Dexter Procter: The 10-Year-Old Doctor tells the story of Dexter Procter, a 10-year-old paediatrician trying to solve – frequently disgusting – medical mysteries, save his job, and find his place in the world.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Dexter%20Procter%3A%20The%2010-Year-Old%20Doctor%E2%80%AF",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "BBC",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Comedy, Drama"
-   },
-   "votes": 0
-  },
-  {
-   "title": "MaeBee",
-   "tvmaze_id": 87927,
-   "imdb_id": null,
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615737.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/646/1615737.jpg",
-   "genres": [
-    "Children"
-   ],
-   "season": 1,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "The small but MIGHTY escapades of one determined gnome called Mae and her befuddled brother, Bee!",
-   "url": "https://www.justwatch.com/ch/Suche?q=MaeBee",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "BBC"
-   },
-   "votes": 0
-  },
-  {
-   "title": "What's in Your Plant Pot?",
-   "tvmaze_id": 96079,
-   "imdb_id": null,
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634363.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634363.jpg",
-   "genres": [
-    "Children",
-    "Nature"
-   ],
-   "season": 1,
-   "latest": "2026-11-27",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "What's in Your Plant Pot? explores the incredible plants that awesome people from across the UK grow, work with or are inspired by.",
-   "url": "https://www.justwatch.com/ch/Suche?q=What%27s%20in%20Your%20Plant%20Pot%3F",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "BBC"
-   },
-   "votes": 0
   },
   {
    "title": "Honey",
@@ -1139,7 +791,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Trinity",
    "ext": {
     "kind": "series",
-    "tvm": 6.1,
+    "tvm": 6,
     "platform": "Netflix",
     "imdb": null,
     "seasons": "1",
@@ -1239,8 +891,8 @@
     "Travel"
    ],
    "season": 1,
-   "latest": "2026-12-01",
-   "next": "2026-12-08",
+   "latest": "2026-12-08",
+   "next": "2026-12-15",
    "premiere": false,
    "isNew": true,
    "summary": "Prue Leith and Sandi Toksvig take in South Africa's vibrant culture and history, as they enjoy an unforgettable adventure around the country Prue was born and brought up in.",
@@ -1248,7 +900,10 @@
    "ext": {
     "kind": "series",
     "tvm": null,
-    "platform": "Channel 4"
+    "platform": "Channel 4",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Documentary"
    },
    "votes": 0
   },
@@ -1298,7 +953,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Pride%20and%20Prejudice",
    "ext": {
     "kind": "series",
-    "tvm": 5,
+    "tvm": 5.5,
     "platform": "Netflix",
     "imdb": null,
     "seasons": "1",
@@ -1380,7 +1035,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
    "ext": {
     "kind": "series",
-    "tvm": 5.2,
+    "tvm": 5.3,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -1464,6 +1119,30 @@
    "votes": 0
   },
   {
+   "title": "Bettany Hughes' Lost Worlds: Gods & Myths",
+   "tvmaze_id": 96231,
+   "imdb_id": null,
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641087.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641087.jpg",
+   "genres": [
+    "History"
+   ],
+   "season": 1,
+   "latest": null,
+   "next": "2026-12-12",
+   "premiere": true,
+   "isNew": true,
+   "summary": "On a sun-soaked, globe-trotting adventure, Bettany explores the meaning of the ancient deities Artemis and Apollo with all the latest archaeological discoveries.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Bettany%20Hughes%27%20Lost%20Worlds%3A%20Gods%20%26%20Myths",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Channel 4"
+   },
+   "votes": 0
+  },
+  {
    "title": "Unaccustomed Earth",
    "tvmaze_id": 84274,
    "imdb_id": "tt36634761",
@@ -1513,6 +1192,59 @@
     "kind": "series",
     "tvm": null,
     "platform": "Peacock",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Animation, Comedy"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Frisco King",
+   "tvmaze_id": 85216,
+   "imdb_id": null,
+   "platform": "Paramount+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1616200.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/646/1616200.jpg",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Crime"
+   ],
+   "season": 1,
+   "latest": null,
+   "next": "2026-12-18",
+   "premiere": true,
+   "isNew": true,
+   "summary": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia. Recruiting an ambitious protégé, a loyal driver, and a growing network of eccentric partners, Lee transforms small hustles into big business. But, every new score raises the stakes, and as his influence grows, so do the risks, forcing Lee to stay one grift ahead. Frisco may not know it yet, but its new king has arrived.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Frisco%20King",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Paramount+"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Living the Dream",
+   "tvmaze_id": 95766,
+   "imdb_id": "tt38935871",
+   "platform": "Netflix",
+   "poster": "https://m.media-amazon.com/images/M/MV5BMDdhM2M3MzAtMGYzNC00NzMzLTgwYzctNmMyMzYzYjIzN2ZjXkEyXkFqcGc@._V1_CR1494,974,2736,4103_QL75_UX280_CR0,24,280,280_.jpg",
+   "poster_l": "https://m.media-amazon.com/images/M/MV5BMDdhM2M3MzAtMGYzNC00NzMzLTgwYzctNmMyMzYzYjIzN2ZjXkEyXkFqcGc@._V1_CR1494,974,2736,4103_QL75_UX280_CR0,24,280,280_.jpg",
+   "genres": [
+    "Comedy"
+   ],
+   "season": 1,
+   "latest": null,
+   "next": "2026-12-18",
+   "premiere": true,
+   "isNew": true,
+   "summary": "Following best friends Des and Ray, a pair of guys who think they should have made it by now, but are stuck working at a save-the-planet company called Ecofood. They must navigate awkward workplace romance, HR blunders, directives from the L.A. office and Ray's dad's disapproval.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Living%20the%20Dream",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Netflix",
     "imdb": null,
     "seasons": null,
     "genre": "Animation, Comedy"
