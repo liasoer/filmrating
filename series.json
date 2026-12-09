@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:08+00:00",
+ "updated": "2026-12-09T17:52+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -303,7 +303,7 @@
    ],
    "season": 3,
    "latest": "2026-12-09",
-   "next": null,
+   "next": "2026-12-16",
    "premiere": true,
    "isNew": false,
    "summary": "When Ruby unwillingly witnesses an explosive secret at Maxton Hall Private School, arrogant millionaire heir James Beaufort is forced to confront the quick-witted scholarship student, much to his chagrin: He is determined to silence Ruby. Their passionate exchange of blows surprisingly ignites a spark ...",
@@ -690,7 +690,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Witch%20Farm",
    "ext": {
     "kind": "series",
-    "tvm": 6.1,
+    "tvm": 6.2,
     "platform": "BBC",
     "imdb": null,
     "seasons": null,
@@ -765,7 +765,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Trinity",
    "ext": {
     "kind": "series",
-    "tvm": 6,
+    "tvm": 6.1,
     "platform": "Netflix",
     "imdb": null,
     "seasons": "1",
@@ -1075,8 +1075,8 @@
    "tvmaze_id": 79407,
    "imdb_id": "tt31614143",
    "platform": "Netflix",
-   "poster": "https://m.media-amazon.com/images/M/MV5BMTg5NjA3ODkyMl5BMl5BanBnXkFtZTgwNTU4Mzg5NjE@._V1_QL75_UX280_CR0,0,280,280_.jpg",
-   "poster_l": "https://m.media-amazon.com/images/M/MV5BMTg5NjA3ODkyMl5BMl5BanBnXkFtZTgwNTU4Mzg5NjE@._V1_QL75_UX280_CR0,0,280,280_.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641915.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641915.jpg",
    "genres": [
     "Drama",
     "Crime"
