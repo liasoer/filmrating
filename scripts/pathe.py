@@ -78,14 +78,40 @@ def build():
     raw = read_raw()
     shows = (raw.get(SHOWS) or {}).get("shows")
     if not shows: return None
-    now = sorted([s for s in shows if s.get("isMovie") and not s.get("isComingSoon") and (s.get("next24ShowtimesCount") or 0) > 0], key=lambda s: s.get("homeOrder") or 999)[:40]
-    soon = sorted([s for s in shows if s.get("isMovie") and s.get("isComingSoon")], key=lambda s: ((s.get("releaseAt") or {}).get("CH_DE") or "9999", s.get("upcomingOrder") or 999))[:15]
+    today = datetime.date.today().isoformat()
+    def running(s):
+        # Läuft in den nächsten 24 Stunden. Pathé setzt «isComingSoon» schweizweit: Startet ein Film in der Romandie
+        # später (z. B. I Play Rocky: CH_DE 26.11., CH_FR 23.12.), gilt er sonst trotz Vorstellungen in der Deutschschweiz
+        # als «demnächst». Solche Filme zählen ab dem Deutschschweizer Start als im Kino; echte Vorpremieren nicht.
+        if not s.get("isMovie") or (s.get("next24ShowtimesCount") or 0) <= 0: return False
+        if not s.get("isComingSoon"): return True
+        de = (s.get("releaseAt") or {}).get("CH_DE")
+        return bool(de) and de <= today
+    now = sorted([s for s in shows if running(s)], key=lambda s: s.get("homeOrder") or 999)[:60]
+    playing = {s["slug"] for s in now}
+    def upcoming(s):
+        # Demnächst: Start in der Deutschschweiz (oder, falls keiner, in der Romandie) liegt noch vor uns.
+        # Filme, die in der Deutschschweiz schon gestartet sind und nicht mehr laufen, gehören nicht dazu.
+        if not s.get("isMovie") or not s.get("isComingSoon") or s["slug"] in playing: return False
+        r = s.get("releaseAt") or {}
+        start = r.get("CH_DE") or r.get("CH_FR")
+        return bool(start) and start >= today
+    soon = sorted([s for s in shows if upcoming(s)],
+                  key=lambda s: ((s.get("releaseAt") or {}).get("CH_DE") or (s.get("releaseAt") or {}).get("CH_FR") or "9999", s.get("upcomingOrder") or 999))[:30]
     os.makedirs("pathe", exist_ok=True)
     with open("pathe/urls.txt", "w") as f:
         f.write("\n".join([SHOWS] + [DETAIL.format(s["slug"]) for s in now + soon]))
+    now_e = [entry(s, raw.get(DETAIL.format(s["slug"])) or {}) for s in now]
+    soon_e = [entry(s, raw.get(DETAIL.format(s["slug"])) or {}) for s in soon]
+    # «Demnächst» mit Schweizer Kinostarts von TMDB ergänzen (Pathé zeigt meist nur die nächsten Wochen)
+    try:
+        import tmdb_soon
+        alle = now_e + soon_e + [{"title": s.get("title")} for s in shows if s.get("isMovie")]   # auch Pathé-Filme jenseits der 30
+        soon_e = sorted(soon_e + tmdb_soon.soon(alle), key=lambda e: e.get("release") or "9999")
+    except Exception as ex:
+        print("TMDB-Ergänzung fehlgeschlagen:", ex)
     return {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"), "source": "Pathé Schweiz",
-            "now": [entry(s, raw.get(DETAIL.format(s["slug"])) or {}) for s in now],
-            "soon": [entry(s, raw.get(DETAIL.format(s["slug"])) or {}) for s in soon]}
+            "now": now_e, "soon": soon_e}
 
 if __name__ == "__main__":
     age = raw_age_hours()
