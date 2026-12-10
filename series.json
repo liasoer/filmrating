@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:52+00:00",
+ "updated": "2026-12-10T19:33+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -138,7 +138,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Chosen",
    "ext": {
     "kind": "series",
-    "tvm": 4.9,
+    "tvm": 5,
     "platform": "Prime Video",
     "imdb": "9.1",
     "seasons": "7",
@@ -244,8 +244,8 @@
     "Mystery"
    ],
    "season": 11,
-   "latest": "2026-12-03",
-   "next": "2026-12-10",
+   "latest": "2026-12-10",
+   "next": "2026-12-17",
    "premiere": false,
    "isNew": false,
    "summary": "The dark side of one of the most beautiful places on earth. Uncovering secrets and lies from the past.",
@@ -310,7 +310,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Maxton%20Hall",
    "ext": {
     "kind": "series",
-    "tvm": 6.3,
+    "tvm": 6.4,
     "platform": "Prime Video",
     "imdb": "7.5",
     "seasons": "2",
@@ -402,6 +402,35 @@
     "genre": "Comedy, Drama"
    },
    "votes": 12450
+  },
+  {
+   "title": "The Other Bennet Sister",
+   "tvmaze_id": 80059,
+   "imdb_id": "tt37022512",
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/617/1544880.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/617/1544880.jpg",
+   "genres": [
+    "Drama",
+    "Romance",
+    "History"
+   ],
+   "season": 1,
+   "latest": null,
+   "next": "2026-12-20",
+   "premiere": false,
+   "isNew": false,
+   "summary": "The Other Bennet Sister is a fresh spin around the ballroom for one of Jane Austen's most unassuming characters: Mary Bennet – the seemingly unremarkable and overlooked middle sister in Jane Austen's Pride and Prejudice. The series takes as its premise that - when it comes to the Bennet sisters - while we dream of being Lizzy, in reality most us are more like Mary...Unlike her sisters, Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer… overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… ",
+   "url": "https://www.justwatch.com/ch/Suche?q=The%20Other%20Bennet%20Sister",
+   "ext": {
+    "kind": "series",
+    "tvm": 6.7,
+    "platform": "BBC",
+    "imdb": "8.3",
+    "seasons": "1",
+    "genre": "Drama, Romance"
+   },
+   "votes": 10090
   },
   {
    "title": "It's Florida, Man",
@@ -671,34 +700,6 @@
    "votes": 8
   },
   {
-   "title": "The Witch Farm",
-   "tvmaze_id": 91198,
-   "imdb_id": "tt41492493",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1632196.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/652/1632196.jpg",
-   "genres": [
-    "Drama",
-    "Supernatural"
-   ],
-   "season": 1,
-   "latest": "2026-11-29",
-   "next": null,
-   "premiere": false,
-   "isNew": true,
-   "summary": "South Wales, 1989. Bill and Liz Rich leave London for Heol Fanog, a remote modern farmhouse in the foothills of the Brecon Beacons, determined to make a fresh start. At first, the isolation feels like freedom. But when, in the midst of a traumatic home birth, Liz becomes convinced she's seen a ghostly figure in the bedroom they start to feel increasingly afraid…What follows is a steady escalation of the chillingly uncanny - unexplained disturbances and an unsettling sense that they are not alone. As Bill and Liz begin to investigate, the house draws them deeper into a history that refuses to s",
-   "url": "https://www.justwatch.com/ch/Suche?q=The%20Witch%20Farm",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.2,
-    "platform": "BBC",
-    "imdb": null,
-    "seasons": null,
-    "genre": "Drama, Horror, Mystery"
-   },
-   "votes": 0
-  },
-  {
    "title": "The Boy Who Stole Billions?",
    "tvmaze_id": 94942,
    "imdb_id": "tt48356695",
@@ -765,7 +766,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Trinity",
    "ext": {
     "kind": "series",
-    "tvm": 6.1,
+    "tvm": 6,
     "platform": "Netflix",
     "imdb": null,
     "seasons": "1",
@@ -921,8 +922,8 @@
     "Crime"
    ],
    "season": 1,
-   "latest": "2026-12-03",
-   "next": "2026-12-10",
+   "latest": "2026-12-10",
+   "next": "2026-12-17",
    "premiere": true,
    "isNew": true,
    "summary": "My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.",
@@ -984,7 +985,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
    "ext": {
     "kind": "series",
-    "tvm": 5.3,
+    "tvm": 5.5,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -1082,8 +1083,8 @@
     "Crime"
    ],
    "season": 1,
-   "latest": null,
-   "next": "2026-12-10",
+   "latest": "2026-12-10",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "The Murder of JonBenét Ramsey explores the tragic unsolved murder of six-year-old beauty queen JonBenét Ramsey. It follows the Ramsey family, before and after the tragedy as they go through the painful loss of a child while facing intense public scrutiny caused by a media frenzy that caused this case to captivate an entire nation. At the heart of the series, it is the story of Patsy and John Ramsey – exploring the unbreakable partnership of these two complex people – as husband and wife, as mother and father – who had committed themselves and their children to building the narrative of a perfe",
@@ -1095,6 +1096,34 @@
     "imdb": null,
     "seasons": "1",
     "genre": "Crime, Drama, Mystery"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Who The Hell Is Hamish?",
+   "tvmaze_id": 94765,
+   "imdb_id": "tt44082819",
+   "platform": "Paramount+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1625109.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/650/1625109.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "season": 1,
+   "latest": "2026-12-10",
+   "next": null,
+   "premiere": true,
+   "isNew": true,
+   "summary": "Who The Hell Is Hamish? is inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him. The charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Who%20The%20Hell%20Is%20Hamish%3F",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Paramount+",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Crime, Drama"
    },
    "votes": 0
   },

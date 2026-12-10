@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:51+00:00",
+ "updated": "2026-12-10T19:32+00:00",
  "source": "Pathé Schweiz",
  "now": [
   {
@@ -50,33 +50,34 @@
    }
   },
   {
-   "title": "Wie verhext",
-   "slug": "wie-verhext-50637",
-   "release": "2026-11-26",
-   "poster": "https://media.pathe.ch/movie/alex/HO00004866/poster/lg/2/movie&uuid=7CF5D463-12C2-4A83-AE31-96BC9A6D0EFA",
-   "backdrop": "https://media.pathe.ch/movie/mx/50637/lg/45/media",
-   "duration": 109,
+   "title": "Der Kater mit Hut",
+   "slug": "der-kater-mit-hut-38630",
+   "release": "2026-12-10",
+   "poster": "https://media.pathe.ch/movie/alex/HO00004013/poster/lg/2/movie&uuid=869D9194-0631-4BC7-A1A8-A99CEB833F2D",
+   "backdrop": "https://media.pathe.ch/movie/mx/38630/lg/283/media",
+   "duration": 107,
    "genres": [
     "Animation",
     "Family"
    ],
    "directors": [
-    "Fawn Veerasunthorn, Jason Hand, Josie Trinidad"
+    "Alessandro Carloni, Erica Rivinoja"
    ],
    "cast": [
-    "Walton Goggins",
-    "Jodie Foster",
-    "Tracey Ullman",
-    "Stephen Fry",
-    "Rashida Jones"
+    "Giancarlo Esposito",
+    "Bowen Yang",
+    "Xochitl Gomez",
+    "Quinta Brunson",
+    "Paula Pell"
    ],
    "age": "6/10",
-   "url": "https://www.pathe.ch/de/films/wie-verhext-50637",
-   "isNew": false,
+   "url": "https://www.pathe.ch/de/films/der-kater-mit-hut-38630",
+   "isNew": true,
    "order": 2,
    "formats": [
     "4DX",
     "D-BOX",
+    "Dolby Atmos",
     "3D",
     "Kinderkino"
    ],
@@ -85,14 +86,14 @@
     "Englisch",
     "Französisch"
    ],
-   "synopsis": "In der brandneuen magischen Coming-of-Age-Geschichte „Disney’s Wie Verhext“ der Walt Disney Animation Studios entdeckt die impulsive, unkonventionelle Teenagerin Billie geheime magische Kräfte. Als sie diese versehentlich freisetzt, wird sie aus ihrem beschaulichen Vorstadtleben in ein spektakuläres Abenteuer katapultiert, das sie in das riesige Reich Hex führt. Billie schließt sich widerwillig mit ihrer vorsichtigen Mutter Alice zusammen und gemeinsam decken sie Familiengeheimnisse auf, die die Welt der Hexen für immer verändern könnten. Regie führen Fawn Veerasunthorn und Jason Hand, Co-Regi"
+   "synopsis": "„Der Kater mit Hut“ ist wieder da – beliebt, bekannt und doch ganzneu! In der wunderbar skurrilen Tradition von Dr. Seuss kommt „Der Kater mit Hut“ zum ersten Mal als Animationsfilm auf die große Leinwand. Es ist ein nagelneues, episches Abenteuer mit Pfiff, in dem Unfug, Magie und Chaos regieren. Darin tut der Kater, der im Original von Bill Hader gesprochen wird, das, was er am besten kann: Er bringt Kinder auf seine urkomische, unverkennbare und einzigartig respektlose Art zum Lachen und nimmt sie und das Publikum mit auf eine fantastische Reise durch eine Welt, die sie so noch nie gesehen "
   },
   {
    "title": "Asterix und das Königreich Nubien",
    "slug": "asterix-und-das-konigreich-nubien-54557",
    "release": "2026-12-03",
    "poster": "https://media.pathe.ch/movie/alex/HO00005134/poster/lg/2/movie&uuid=3A0C4190-7560-44BC-8979-26FFE86D1AF1",
-   "backdrop": "https://media.pathe.ch/movie/mx/54557/lg/14/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/54557/lg/15/media",
    "duration": 86,
    "genres": [
     "Animation"
@@ -107,7 +108,7 @@
    ],
    "age": "6/8",
    "url": "https://www.pathe.ch/de/films/asterix-und-das-konigreich-nubien-54557",
-   "isNew": true,
+   "isNew": false,
    "order": 3,
    "formats": [
     "4DX",
@@ -124,7 +125,7 @@
    "slug": "focker-in-law-48729",
    "release": "2026-11-26",
    "poster": "https://media.pathe.ch/movie/alex/HO00004667/poster/lg/1/movie&uuid=0E4E065D-BE98-4F07-9B11-CF088D0CF20E",
-   "backdrop": "https://media.pathe.ch/movie/mx/48729/lg/42/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/48729/lg/43/media",
    "duration": 105,
    "genres": [
     "Comedy"
@@ -142,8 +143,9 @@
    "age": "6/6",
    "url": "https://www.pathe.ch/de/films/focker-in-law-48729",
    "isNew": false,
-   "order": 5,
+   "order": 4,
    "formats": [
+    "Dolby Atmos",
     "VIP & Premium"
    ],
    "languages": [
@@ -163,11 +165,89 @@
    }
   },
   {
+   "title": "Wie verhext",
+   "slug": "wie-verhext-50637",
+   "release": "2026-11-26",
+   "poster": "https://media.pathe.ch/movie/alex/HO00004866/poster/lg/2/movie&uuid=7CF5D463-12C2-4A83-AE31-96BC9A6D0EFA",
+   "backdrop": "https://media.pathe.ch/movie/mx/50637/lg/46/media",
+   "duration": 109,
+   "genres": [
+    "Animation",
+    "Family"
+   ],
+   "directors": [
+    "Fawn Veerasunthorn, Jason Hand, Josie Trinidad"
+   ],
+   "cast": [
+    "Walton Goggins",
+    "Jodie Foster",
+    "Tracey Ullman",
+    "Stephen Fry",
+    "Rashida Jones"
+   ],
+   "age": "6/10",
+   "url": "https://www.pathe.ch/de/films/wie-verhext-50637",
+   "isNew": false,
+   "order": 5,
+   "formats": [
+    "4DX",
+    "D-BOX",
+    "3D",
+    "Kinderkino"
+   ],
+   "languages": [
+    "Deutsch",
+    "Französisch"
+   ],
+   "synopsis": "In der brandneuen magischen Coming-of-Age-Geschichte „Disney’s Wie Verhext“ der Walt Disney Animation Studios entdeckt die impulsive, unkonventionelle Teenagerin Billie geheime magische Kräfte. Als sie diese versehentlich freisetzt, wird sie aus ihrem beschaulichen Vorstadtleben in ein spektakuläres Abenteuer katapultiert, das sie in das riesige Reich Hex führt. Billie schließt sich widerwillig mit ihrer vorsichtigen Mutter Alice zusammen und gemeinsam decken sie Familiengeheimnisse auf, die die Welt der Hexen für immer verändern könnten. Regie führen Fawn Veerasunthorn und Jason Hand, Co-Regi"
+  },
+  {
+   "title": "Ebenezer: A Christmas Carol",
+   "slug": "ebenezer-a-christmas-carol-50491",
+   "release": "2026-11-12",
+   "poster": "https://media.pathe.ch/movie/alex/HO00004846/poster/lg/2/movie&uuid=484988E7-601F-470D-8623-FDFE317AEA90",
+   "backdrop": "https://media.pathe.ch/movie/mx/50491/lg/54/media",
+   "duration": 115,
+   "genres": [
+    "Fantasy"
+   ],
+   "directors": [
+    "Ti West"
+   ],
+   "cast": [
+    "Ellie Bamber",
+    "Rupert Grint",
+    "Ian McKellen",
+    "Arthur Conti",
+    "Charlie Murphy"
+   ],
+   "age": "12/12",
+   "url": "https://www.pathe.ch/de/films/ebenezer-a-christmas-carol-50491",
+   "isNew": false,
+   "order": 6,
+   "formats": [],
+   "languages": [
+    "Deutsch",
+    "Englisch",
+    "Französisch"
+   ],
+   "synopsis": "Diesen November ist Johnny Depp Ebenezer Scrooge. Den Namen kennen Sie, die Geschichte nicht. In EBENEZER – EINE WEIHNACHTSGESCHICHTE von Ti West spielen außerdem Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy sowie Tramell Tillman und Ian McKellen mit.",
+   "imdb_id": "tt38773219",
+   "ext": {
+    "imdb": null,
+    "rt": null,
+    "mc": null,
+    "genre": "Fantasy",
+    "director": "Ti West",
+    "runtime": "N/A"
+   }
+  },
+  {
    "title": "Violent Night 2",
    "slug": "violent-night-2-51580",
    "release": "2026-12-03",
    "poster": "https://media.pathe.ch/movie/alex/HO00004951/poster/lg/1/movie&uuid=CEC0CCB4-386D-4C65-B5B0-48EADAFA62F1",
-   "backdrop": "https://media.pathe.ch/movie/mx/51580/lg/71/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/51580/lg/72/media",
    "duration": 110,
    "genres": [
     "Thriller"
@@ -184,8 +264,8 @@
    ],
    "age": "16/16",
    "url": "https://www.pathe.ch/de/films/violent-night-2-51580",
-   "isNew": true,
-   "order": 6,
+   "isNew": false,
+   "order": 7,
    "formats": [
     "D-BOX",
     "VIP & Premium"
@@ -207,52 +287,11 @@
    }
   },
   {
-   "title": "Ebenezer: A Christmas Carol",
-   "slug": "ebenezer-a-christmas-carol-50491",
-   "release": "2026-11-12",
-   "poster": "https://media.pathe.ch/movie/alex/HO00004846/poster/lg/2/movie&uuid=484988E7-601F-470D-8623-FDFE317AEA90",
-   "backdrop": "https://media.pathe.ch/movie/mx/50491/lg/53/media",
-   "duration": 115,
-   "genres": [
-    "Fantasy"
-   ],
-   "directors": [
-    "Ti West"
-   ],
-   "cast": [
-    "Ellie Bamber",
-    "Rupert Grint",
-    "Ian McKellen",
-    "Arthur Conti",
-    "Charlie Murphy"
-   ],
-   "age": "12/12",
-   "url": "https://www.pathe.ch/de/films/ebenezer-a-christmas-carol-50491",
-   "isNew": false,
-   "order": 7,
-   "formats": [],
-   "languages": [
-    "Deutsch",
-    "Englisch",
-    "Französisch"
-   ],
-   "synopsis": "Diesen November ist Johnny Depp Ebenezer Scrooge. Den Namen kennen Sie, die Geschichte nicht. In EBENEZER – EINE WEIHNACHTSGESCHICHTE von Ti West spielen außerdem Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy sowie Tramell Tillman und Ian McKellen mit.",
-   "imdb_id": "tt38773219",
-   "ext": {
-    "imdb": null,
-    "rt": null,
-    "mc": null,
-    "genre": "Fantasy",
-    "director": "Ti West",
-    "runtime": "N/A"
-   }
-  },
-  {
    "title": "Der perfekte Urlaub",
    "slug": "der-perfekte-urlaub-51935",
    "release": "2026-10-22",
    "poster": "https://media.pathe.ch/movie/alex/HO00005000/poster/lg/2/movie&uuid=86A554A8-5750-4DCC-AD95-01750CDE8B34",
-   "backdrop": "https://media.pathe.ch/movie/mx/51935/lg/97/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/51935/lg/98/media",
    "duration": 117,
    "genres": [
     "Comedy"
@@ -287,62 +326,11 @@
    }
   },
   {
-   "title": "Auf der Suche nach der Weihnachtswerkstatt",
-   "slug": "auf-der-suche-nach-der-weihnachtswerkstatt-54872",
-   "release": "2026-11-12",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005181/poster/lg/2/movie&uuid=6B9D59E1-675D-48C5-9309-16404E61FDF2",
-   "backdrop": "https://media.pathe.ch/movie/mx/54872/lg/90/media",
-   "duration": 71,
-   "genres": [
-    "Animation",
-    "Family"
-   ],
-   "directors": [
-    "Rasmus A. Sivertsen, Mette Tange"
-   ],
-   "cast": [],
-   "age": "0/0",
-   "url": "https://www.pathe.ch/de/films/auf-der-suche-nach-der-weihnachtswerkstatt-54872",
-   "isNew": false,
-   "order": 9,
-   "formats": [],
-   "languages": [
-    "Deutsch"
-   ],
-   "synopsis": "Als die Weihnachtswunschliste der neunjährigen Mari verschwindet und ein geheimnisvoller Handschuh auftaucht, macht sie sich gemeinsam mit ihrem weihnachtsmüden Vater und ihrer furchtlosen Grossmutter auf die Suche nach Santas Werkstatt. Doch während sie gegen Schneestürme kämpfen und einem entschlossenen Elf begegnen, der sie aufhalten will, entdecken sie, dass der wahre Zauber von Weihnachten nicht in den Geschenken liegt – sondern in der Liebe und im Glauben aneinander."
-  },
-  {
-   "title": "De Rägebogefisch",
-   "slug": "de-ragebogefisch-51589",
-   "release": "2026-11-19",
-   "poster": "https://media.pathe.ch/movie/alex/HO00004960/poster/lg/2/movie&uuid=F966B37A-ABA3-495F-A79A-362B23CE35FE",
-   "backdrop": "https://media.pathe.ch/movie/mx/51589/lg/50/media",
-   "duration": 70,
-   "genres": [
-    "Family"
-   ],
-   "directors": [
-    "Florian Moch"
-   ],
-   "cast": [],
-   "age": "0/0",
-   "url": "https://www.pathe.ch/de/films/de-ragebogefisch-51589",
-   "isNew": false,
-   "order": 10,
-   "formats": [
-    "Kinderkino"
-   ],
-   "languages": [
-    "Deutsch"
-   ],
-   "synopsis": "Der Regenbogenfisch ist mit seinen schillernden Schuppen der schönste Fisch im ganzen Ozean. Doch er ist auch etwas eitel und stösst damit die anderen Fische vor den Kopf. Mit der Zeit wird er so immer einsamer. Als er eines Tages eine seiner geliebten Glitzerschuppen verliert, begleitet ihn der Kleine Blaue auf der Suche danach in die tiefste Tiefsee. Eine abenteuerliche Meeresreise beginnt – und der Regenbogenfisch erkennt, dass man gemeinsam viel mutiger ist als allein, und dass echte Freundschaft kostbarer ist als das prächtigste Schuppenkleid."
-  },
-  {
    "title": "I Play Rocky",
    "slug": "i-play-rocky-51667",
    "release": "2026-11-26",
    "poster": "https://media.pathe.ch/movie/alex/HO00004975/poster/lg/1/movie&uuid=2154BBF8-4965-463D-809A-5A0AD69862E6",
-   "backdrop": "https://media.pathe.ch/movie/mx/51667/lg/72/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/51667/lg/73/media",
    "duration": 128,
    "genres": [
     "Biographical"
@@ -360,10 +348,8 @@
    "age": "12/12",
    "url": "https://www.pathe.ch/de/films/i-play-rocky-51667",
    "isNew": false,
-   "order": 11,
-   "formats": [
-    "VIP & Premium"
-   ],
+   "order": 9,
+   "formats": [],
    "languages": [
     "Deutsch",
     "Englisch"
@@ -378,35 +364,6 @@
     "director": "Peter Farrelly",
     "runtime": "N/A"
    }
-  },
-  {
-   "title": "Shaun das Schaf - Spuk im Kürbisfeld",
-   "slug": "shaun-das-schaf-spuk-im-kurbisfeld-54679",
-   "release": "2026-10-01",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005162/poster/lg/2/movie&uuid=9CDDE628-28A8-44CD-B2A6-5D15B4008B13",
-   "backdrop": "https://media.pathe.ch/movie/mx/54679/lg/104/media",
-   "duration": 81,
-   "genres": [
-    "Animation"
-   ],
-   "directors": [
-    "Matthew Walker, Steve Cox"
-   ],
-   "cast": [
-    "John Sparkes",
-    "Kate Harbour",
-    "Justin Fletcher"
-   ],
-   "age": "0/0",
-   "url": "https://www.pathe.ch/de/films/shaun-das-schaf-spuk-im-kurbisfeld-54679",
-   "isNew": false,
-   "order": 13,
-   "formats": [],
-   "languages": [
-    "Deutsch",
-    "Französisch"
-   ],
-   "synopsis": "Auf der Mossy Bottom Farm steigt die Vorfreude auf Halloween. Doch ausgerechnet kurz vor dem grossen Fest zerstört der tollpatschige Farmer den liebevoll angelegten Kürbisgarten der Schafherde. Für Shaun das Schaf ist klar: Halloween muss gerettet werden. Entschlossen, das Problem zu lösen, wagt er ein ungewöhnliches wissenschaftliches Experiment. Doch schon bald geraten die Dinge ausser Kontrolle. Als der Farmer plötzlich spurlos verschwindet und ein mysteriöses, haariges Ungeheuer die Wälder von Mossingham unsicher macht, ist das Chaos perfekt. Auf Shaun und seine wolligen Freunde wartet ein"
   },
   {
    "title": "Behemoth! Stücke eines Lebens",
@@ -430,8 +387,8 @@
    ],
    "age": "12/14",
    "url": "https://www.pathe.ch/de/films/behemoth-stucke-eines-lebens-55189",
-   "isNew": true,
-   "order": 15,
+   "isNew": false,
+   "order": 12,
    "formats": [],
    "languages": [
     "Englisch",
@@ -444,7 +401,7 @@
    "slug": "camembert-51588",
    "release": "2026-11-18",
    "poster": "https://media.pathe.ch/movie/alex/HO00004959/poster/lg/1/movie&uuid=2771657A-1E4D-489A-8CD2-02CFF7255325",
-   "backdrop": "https://media.pathe.ch/movie/mx/51588/lg/48/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/51588/lg/49/media",
    "duration": 92,
    "genres": [
     "Comedy"
@@ -460,7 +417,7 @@
    "age": "8/12",
    "url": "https://www.pathe.ch/de/films/camembert-51588",
    "isNew": false,
-   "order": 16,
+   "order": 13,
    "formats": [],
    "languages": [
     "Französisch"
@@ -474,80 +431,6 @@
     "genre": "Comedy",
     "director": "Matthieu Rumani, Nicolas Slomka",
     "runtime": "N/A"
-   }
-  },
-  {
-   "title": "Festtagsspaß mit Peppa – Das Kinoerlebnis",
-   "slug": "festtagsspass-mit-peppa-das-kinoerlebnis-56027",
-   "release": "2026-11-14",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005278/poster/lg/1/movie&uuid=CB2F6E4F-652D-4C97-83C0-1F7FF9D1408D",
-   "backdrop": "https://media.pathe.ch/movie/mx/56027/lg/69/media",
-   "duration": 60,
-   "genres": [
-    "Animation",
-    "Family"
-   ],
-   "directors": [
-    "Mark Baker, Neville Astley"
-   ],
-   "cast": [
-    "Amelia Bea Smith",
-    "Richard Ridings",
-    "Morwenna Banks"
-   ],
-   "age": "0/0",
-   "url": "https://www.pathe.ch/de/films/festtagsspass-mit-peppa-das-kinoerlebnis-56027",
-   "isNew": false,
-   "order": 17,
-   "formats": [
-    "Kinderkino"
-   ],
-   "languages": [
-    "Deutsch"
-   ],
-   "synopsis": "Erlebt ein festliches Kinoabenteuer, in dem Peppa Wutz und ihre Familie auf der großen Leinwand Evies erstes Weihnachtsfest feiern! Seid dabei, wenn Peppa Wutz und ihre Familie den Trubel am Weihnachtstag erleben und sich an ihre schönsten Weihnachtsmomente erinnern. Von verschneiten Abenteuern und festlichen Theateraufführungen bis hin zum Schmücken des Weihnachtsbaums – dieses einstündige Kinoerlebnis vereint sieben klassische Weihnachtsfolgen von Peppa Wutz mit vier brandneuen Liedern, bei denen die Kleinen tanzen und mitsingen können. Voller Lachen, Musik und herzerwärmender Momente ist di"
-  },
-  {
-   "title": "Wildwood",
-   "slug": "wildwood-54930",
-   "release": "2026-11-05",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005193/poster/lg/2/movie&uuid=9A6F711B-96EC-498F-9F5E-0F3F76ECF120",
-   "backdrop": "https://media.pathe.ch/movie/mx/54930/lg/90/media",
-   "duration": 130,
-   "genres": [
-    "Animation",
-    "Family"
-   ],
-   "directors": [
-    "Travis Knight"
-   ],
-   "cast": [
-    "Jacob Tremblay",
-    "Mahershala Ali",
-    "Richard E. Grant",
-    "Tantoo Cardinal",
-    "Awkwafina "
-   ],
-   "age": "12/12",
-   "url": "https://www.pathe.ch/de/films/wildwood-54930",
-   "isNew": true,
-   "order": 18,
-   "formats": [
-    "4DX"
-   ],
-   "languages": [
-    "Englisch",
-    "Französisch"
-   ],
-   "synopsis": "Nachdem ihr kleiner Bruder von einem Schwarm Krähen entführt worden ist, begibt sich die 12-jährige Prue auf eine abenteuerliche Rettungsmission in die „Undurchdringliche Wildnis“ – einen verzauberten Wald, der sich am Rande von Portland, Oregon, verbirgt. Gemeinsam mit ihrem tollpatschigen Mitschüler Curtis betritt sie eine Welt voller sprechender Tiere, Magie und uralter Mächte. Als die beiden in einen Konflikt geraten, der das Gleichgewicht des Waldes bedroht, entdeckt Prue eine innere Stärke, von der sie niemals geahnt hätte, dass sie in ihr steckt. Wenn sie ihren Bruder retten und das Sch",
-   "imdb_id": "tt2056785",
-   "ext": {
-    "imdb": "8.7",
-    "rt": "97%",
-    "mc": "88",
-    "genre": "Animation, Adventure, Fantasy",
-    "director": "Travis Knight",
-    "runtime": "130 min"
    }
   },
   {
@@ -571,7 +454,7 @@
    "age": "TBC",
    "url": "https://www.pathe.ch/de/films/claude-54634",
    "isNew": false,
-   "order": 19,
+   "order": 14,
    "formats": [],
    "languages": [
     "Französisch"
@@ -588,42 +471,243 @@
    }
   },
   {
-   "title": "Jupiter",
-   "slug": "jupiter-55624",
-   "release": "2026-11-25",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005264/poster/lg/2/movie&uuid=4367182D-24D3-4AA1-BBC4-55B5034FD31E",
-   "backdrop": "https://media.pathe.ch/movie/mx/55624/lg/14/media",
-   "duration": 87,
+   "title": "De Rägebogefisch",
+   "slug": "de-ragebogefisch-51589",
+   "release": "2026-11-19",
+   "poster": "https://media.pathe.ch/movie/alex/HO00004960/poster/lg/2/movie&uuid=F966B37A-ABA3-495F-A79A-362B23CE35FE",
+   "backdrop": "https://media.pathe.ch/movie/mx/51589/lg/51/media",
+   "duration": 70,
    "genres": [
-    "Drama"
+    "Family"
    ],
    "directors": [
-    "Alexandre Smia"
+    "Florian Moch"
+   ],
+   "cast": [],
+   "age": "0/0",
+   "url": "https://www.pathe.ch/de/films/de-ragebogefisch-51589",
+   "isNew": false,
+   "order": 15,
+   "formats": [],
+   "languages": [
+    "Deutsch"
+   ],
+   "synopsis": "Der Regenbogenfisch ist mit seinen schillernden Schuppen der schönste Fisch im ganzen Ozean. Doch er ist auch etwas eitel und stösst damit die anderen Fische vor den Kopf. Mit der Zeit wird er so immer einsamer. Als er eines Tages eine seiner geliebten Glitzerschuppen verliert, begleitet ihn der Kleine Blaue auf der Suche danach in die tiefste Tiefsee. Eine abenteuerliche Meeresreise beginnt – und der Regenbogenfisch erkennt, dass man gemeinsam viel mutiger ist als allein, und dass echte Freundschaft kostbarer ist als das prächtigste Schuppenkleid."
+  },
+  {
+   "title": "Shaun das Schaf - Spuk im Kürbisfeld",
+   "slug": "shaun-das-schaf-spuk-im-kurbisfeld-54679",
+   "release": "2026-10-01",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005162/poster/lg/2/movie&uuid=9CDDE628-28A8-44CD-B2A6-5D15B4008B13",
+   "backdrop": "https://media.pathe.ch/movie/mx/54679/lg/105/media",
+   "duration": 81,
+   "genres": [
+    "Animation"
+   ],
+   "directors": [
+    "Matthew Walker, Steve Cox"
    ],
    "cast": [
-    "Céline Sallette",
-    "Ella Rumpf",
-    "André Dussollier",
-    "Denis Ménochet",
-    "Reda Kateb"
+    "John Sparkes",
+    "Kate Harbour",
+    "Justin Fletcher"
    ],
-   "age": "16/16",
-   "url": "https://www.pathe.ch/de/films/jupiter-55624",
+   "age": "0/0",
+   "url": "https://www.pathe.ch/de/films/shaun-das-schaf-spuk-im-kurbisfeld-54679",
+   "isNew": false,
+   "order": 16,
+   "formats": [
+    "VIP & Premium"
+   ],
+   "languages": [
+    "Deutsch"
+   ],
+   "synopsis": "Auf der Mossy Bottom Farm steigt die Vorfreude auf Halloween. Doch ausgerechnet kurz vor dem grossen Fest zerstört der tollpatschige Farmer den liebevoll angelegten Kürbisgarten der Schafherde. Für Shaun das Schaf ist klar: Halloween muss gerettet werden. Entschlossen, das Problem zu lösen, wagt er ein ungewöhnliches wissenschaftliches Experiment. Doch schon bald geraten die Dinge ausser Kontrolle. Als der Farmer plötzlich spurlos verschwindet und ein mysteriöses, haariges Ungeheuer die Wälder von Mossingham unsicher macht, ist das Chaos perfekt. Auf Shaun und seine wolligen Freunde wartet ein"
+  },
+  {
+   "title": "Wildwood",
+   "slug": "wildwood-54930",
+   "release": "2026-11-05",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005193/poster/lg/2/movie&uuid=9A6F711B-96EC-498F-9F5E-0F3F76ECF120",
+   "backdrop": "https://media.pathe.ch/movie/mx/54930/lg/91/media",
+   "duration": 130,
+   "genres": [
+    "Animation",
+    "Family"
+   ],
+   "directors": [
+    "Travis Knight"
+   ],
+   "cast": [
+    "Jacob Tremblay",
+    "Mahershala Ali",
+    "Richard E. Grant",
+    "Tantoo Cardinal",
+    "Awkwafina "
+   ],
+   "age": "12/12",
+   "url": "https://www.pathe.ch/de/films/wildwood-54930",
+   "isNew": true,
+   "order": 17,
+   "formats": [
+    "4DX"
+   ],
+   "languages": [
+    "Englisch",
+    "Französisch"
+   ],
+   "synopsis": "Nachdem ihr kleiner Bruder von einem Schwarm Krähen entführt worden ist, begibt sich die 12-jährige Prue auf eine abenteuerliche Rettungsmission in die „Undurchdringliche Wildnis“ – einen verzauberten Wald, der sich am Rande von Portland, Oregon, verbirgt. Gemeinsam mit ihrem tollpatschigen Mitschüler Curtis betritt sie eine Welt voller sprechender Tiere, Magie und uralter Mächte. Als die beiden in einen Konflikt geraten, der das Gleichgewicht des Waldes bedroht, entdeckt Prue eine innere Stärke, von der sie niemals geahnt hätte, dass sie in ihr steckt. Wenn sie ihren Bruder retten und das Sch",
+   "imdb_id": "tt2056785",
+   "ext": {
+    "imdb": "8.7",
+    "rt": "97%",
+    "mc": "88",
+    "genre": "Animation, Adventure, Fantasy",
+    "director": "Travis Knight",
+    "runtime": "130 min"
+   }
+  },
+  {
+   "title": "Auf der Suche nach der Weihnachtswerkstatt",
+   "slug": "auf-der-suche-nach-der-weihnachtswerkstatt-54872",
+   "release": "2026-11-12",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005181/poster/lg/2/movie&uuid=6B9D59E1-675D-48C5-9309-16404E61FDF2",
+   "backdrop": "https://media.pathe.ch/movie/mx/54872/lg/91/media",
+   "duration": 71,
+   "genres": [
+    "Animation",
+    "Family"
+   ],
+   "directors": [
+    "Rasmus A. Sivertsen, Mette Tange"
+   ],
+   "cast": [],
+   "age": "0/0",
+   "url": "https://www.pathe.ch/de/films/auf-der-suche-nach-der-weihnachtswerkstatt-54872",
+   "isNew": false,
+   "order": 18,
+   "formats": [],
+   "languages": [
+    "Deutsch"
+   ],
+   "synopsis": "Als die Weihnachtswunschliste der neunjährigen Mari verschwindet und ein geheimnisvoller Handschuh auftaucht, macht sie sich gemeinsam mit ihrem weihnachtsmüden Vater und ihrer furchtlosen Grossmutter auf die Suche nach Santas Werkstatt. Doch während sie gegen Schneestürme kämpfen und einem entschlossenen Elf begegnen, der sie aufhalten will, entdecken sie, dass der wahre Zauber von Weihnachten nicht in den Geschenken liegt – sondern in der Liebe und im Glauben aneinander."
+  },
+  {
+   "title": "Die Odyssee",
+   "slug": "die-odyssee-43278",
+   "release": "2026-07-16",
+   "poster": "https://media.pathe.ch/movie/alex/HO00004416/poster/lg/2/movie&uuid=97346600-0943-4AE5-A28C-7A2A3D135DC3",
+   "backdrop": "https://media.pathe.ch/movie/mx/43278/lg/203/media",
+   "duration": 172,
+   "genres": [
+    "Action"
+   ],
+   "directors": [
+    "Christopher Nolan"
+   ],
+   "cast": [
+    "Tom Holland",
+    "Lupita Nyong'o",
+    "Zendaya ",
+    "Anne Hathaway",
+    "Charlize Theron"
+   ],
+   "age": "14/14",
+   "url": "https://www.pathe.ch/de/films/die-odyssee-43278",
+   "isNew": false,
+   "order": 19,
+   "formats": [
+    "IMAX",
+    "VIP & Premium"
+   ],
+   "languages": [
+    "Englisch"
+   ],
+   "synopsis": "DIE ODYSSEE, Christopher Nolans neuestes Filmprojekt, ist ein bildgewaltiges Action-Epos, das mit brandneuer IMAX®-Technologie an Schauplätzen auf der ganzen Welt entstanden ist. Der Film bringt Homers mythische Heldensaga am 16. Juli 2026 auf die grosse Leinwand. Zur Besetzung von DIE ODYSSEE gehören Matt Damon (Good Will Hunting), Tom Holland (Spider-Man: No Way Home), Anne Hathaway (Les Misérables), Robert Pattinson (Der Leuchtturm) und Lupita Nyong’o (12 Years A Slave). In weiteren Rollen sind Zendaya (Dune) und Charlize Theron (Monster) zu sehen.",
+   "imdb_id": "tt1284645",
+   "ext": {
+    "imdb": "8.0",
+    "rt": null,
+    "mc": null,
+    "genre": "Documentary",
+    "director": "Werner C. Barg, Stephan M. Vogel",
+    "runtime": "52 min"
+   }
+  },
+  {
+   "title": "Il faut brûler Maman",
+   "slug": "il-faut-bruler-maman-51587",
+   "release": "2026-11-11",
+   "poster": "https://media.pathe.ch/movie/alex/HO00004958/poster/lg/1/movie&uuid=2FA0446B-A057-4750-BB38-55B70A521F49",
+   "backdrop": "https://media.pathe.ch/movie/mx/51587/lg/49/media",
+   "duration": 81,
+   "genres": [
+    "Black Humor"
+   ],
+   "directors": [
+    "Albert Dupontel"
+   ],
+   "cast": [
+    "Julia Piaton",
+    "Artus ",
+    "Louise Coldefy",
+    "Albert Dupontel"
+   ],
+   "age": "12/14",
+   "url": "https://www.pathe.ch/de/films/il-faut-bruler-maman-51587",
    "isNew": false,
    "order": 20,
    "formats": [],
    "languages": [
     "Französisch"
    ],
-   "synopsis": "France's new President Paul Archambault faces his first test when a nuclear crisis erupts after an attack on Russia's leader. Trapped in a bunker beneath the Élysée Palace, he must make life-or-death choices as global tensions spiral.",
-   "imdb_id": "tt37424290",
+   "synopsis": "In a family of undertakers, two sisters and a brother reunite for their mother's funeral. With the staff on strike, they must carry out the funeral arrangements themselves. How will they agree on how to cremate Mom?",
+   "imdb_id": "tt39562962",
    "ext": {
-    "imdb": "7.3",
+    "imdb": null,
     "rt": null,
     "mc": null,
-    "genre": "Thriller",
-    "director": "Alexandre Smia",
-    "runtime": "87 min"
+    "genre": "Comedy",
+    "director": "Albert Dupontel",
+    "runtime": "N/A"
+   }
+  },
+  {
+   "title": "Other Mommy",
+   "slug": "other-mommy-54756",
+   "release": "2026-10-29",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005166/poster/lg/2/movie&uuid=8CDBCF0E-F7C8-491F-88F1-BFFE2AC81698",
+   "backdrop": "https://media.pathe.ch/movie/mx/54756/lg/136/media",
+   "duration": 93,
+   "genres": [
+    "Horror"
+   ],
+   "directors": [
+    "Rob Savage"
+   ],
+   "cast": [
+    "Jay Duplass",
+    "Dichen Lachman",
+    "Arabella Olivia Clark",
+    "Jessica Chastain"
+   ],
+   "age": "16/16",
+   "url": "https://www.pathe.ch/de/films/other-mommy-54756",
+   "isNew": false,
+   "order": 21,
+   "formats": [],
+   "languages": [
+    "Deutsch"
+   ],
+   "synopsis": "Und jetzt krieche ich in dein Herz.Die eigene Mutter ist für ein Kind der Inbegriff von Geborgenheit. Doch die kleine Bela muss erkennen, dass das Böse manchmal genau das Gesicht trägt, dem man am meisten vertraut.  Mit OTHER MOMMY öffnen James Wan, Blumhouse Atomic Monster und Rob Savage die Tür zu einer Welt, in der Sicherheit nur eine trügerische Erinnerung ist.",
+   "imdb_id": "tt36586020",
+   "ext": {
+    "imdb": null,
+    "rt": "19%",
+    "mc": null,
+    "genre": "Horror",
+    "director": "Rob Savage",
+    "runtime": "93 min"
    }
   },
   {
@@ -631,7 +715,7 @@
    "slug": "paper-tiger-54609",
    "release": "2026-11-25",
    "poster": "https://media.pathe.ch/movie/alex/HO00005151/poster/lg/1/movie&uuid=977A258B-47AA-429E-ABFC-22B823B42268",
-   "backdrop": "https://media.pathe.ch/movie/mx/54609/lg/47/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/54609/lg/48/media",
    "duration": 114,
    "genres": [
     "Drama"
@@ -647,7 +731,7 @@
    "age": "14/14",
    "url": "https://www.pathe.ch/de/films/paper-tiger-54609",
    "isNew": false,
-   "order": 21,
+   "order": 22,
    "formats": [],
    "languages": [
     "Englisch"
@@ -664,41 +748,39 @@
    }
   },
   {
-   "title": "Ray Gunn",
-   "slug": "ray-gunn-57096",
-   "release": "2026-12-03",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005361/poster/lg/1/movie&uuid=EB291DE8-4E63-4D13-8773-489302D8C693",
-   "backdrop": "https://media.pathe.ch/movie/mx/57096/lg/13/media",
-   "duration": 119,
+   "title": "Vaterland",
+   "slug": "vaterland-56299",
+   "release": "2026-10-08",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005301/poster/lg/1/movie&uuid=F2D9F7E3-5990-4905-BA66-8EA79D9F821A",
+   "backdrop": "https://media.pathe.ch/movie/mx/56299/lg/16/media",
+   "duration": 82,
    "genres": [
-    "Animation"
+    "Drama"
    ],
    "directors": [
-    "Brad Bird"
+    "Paweł Pawlikowski"
    ],
    "cast": [
-    "Tom Waits",
-    "Jamie Costa",
-    "John Ratzenberger",
-    "Sam Rockwell",
-    "Scarlett Johansson"
+    "Sandra Hüller",
+    "Hanns Zischler",
+    "August Diehl"
    ],
-   "age": "12/12",
-   "url": "https://www.pathe.ch/de/films/ray-gunn-57096",
-   "isNew": true,
-   "order": 22,
+   "age": "12/14",
+   "url": "https://www.pathe.ch/de/films/vaterland-56299",
+   "isNew": false,
+   "order": 23,
    "formats": [],
    "languages": [
     "Deutsch"
    ],
-   "synopsis": "Ray Gunn ist ein US-amerikanischer Animationsfilm von Brad Bird. In der gigantischen Stadt Metropia, einer alternativen Zukunft aus der Sicht von 1939, gerät Privatdetektiv Raymond Gunn (Sam Rockwell) in einen Fall um Aliens, einen Mord und den Multimediastar Venus Nova (Scarlett Johansson). Menschen und Aliens leben dort nebeneinander; Maschinen übernehmen viel Detektivarbeit.",
-   "imdb_id": "tt18270542",
+   "synopsis": "1949 kehrt der Literaturnobelpreisträger Thomas Mann (Hanns Zischler) erstmals seit dem Ende des Krieges nach Deutschland zurück, begleitet von seiner Tochter Erika (Sandra Hüller) – Schauspielerin, Schriftstellerin und Rallyefahrerin. Am Steuer eines schwarzen Buick begeben sie sich auf eine beschwerliche Reise durch ein Land, das sie sechzehn Jahre zuvor bei der Machtübernahme der Nationalsozialisten verlassen hatten. Vom US-amerikanisch kontrollierten Frankfurt bis nach Weimar, das von den Sowjets verwaltet wird, durchqueren Vater und Tochter ein zerstörtes Deutschland, das durch den Kalten",
+   "imdb_id": "tt42082777",
    "ext": {
-    "imdb": null,
+    "imdb": "7.8",
     "rt": null,
     "mc": null,
-    "genre": "Animation, Family, Sci-Fi",
-    "director": "Brad Bird",
+    "genre": "Short",
+    "director": "Berthold Wahjudi",
     "runtime": "N/A"
    }
   },
@@ -707,7 +789,7 @@
    "slug": "you-can-see-everything-56817",
    "release": "2026-12-03",
    "poster": "https://media.pathe.ch/movie/alex/HO00005323/poster/lg/1/movie&uuid=461C0C07-2436-4B30-8864-D41364DF134E",
-   "backdrop": "https://media.pathe.ch/movie/mx/56817/lg/36/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/56817/lg/37/media",
    "duration": 174,
    "genres": [
     "Documentary"
@@ -724,8 +806,8 @@
    ],
    "age": "12/14",
    "url": "https://www.pathe.ch/de/films/you-can-see-everything-56817",
-   "isNew": true,
-   "order": 23,
+   "isNew": false,
+   "order": 24,
    "formats": [
     "VIP & Premium"
    ],
@@ -744,73 +826,50 @@
    }
   },
   {
-   "title": "How to Rob a Bank",
-   "slug": "how-to-rob-a-bank-51793",
-   "release": "2026-11-12",
-   "poster": "https://media.pathe.ch/movie/alex/HO00004979/poster/lg/2/movie&uuid=601BD9EC-72FE-49A8-9F31-C3FC0C37A855",
-   "backdrop": "https://media.pathe.ch/movie/mx/51793/lg/157/media",
-   "duration": 122,
+   "title": "Jupiter",
+   "slug": "jupiter-55624",
+   "release": "2026-11-25",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005264/poster/lg/2/movie&uuid=4367182D-24D3-4AA1-BBC4-55B5034FD31E",
+   "backdrop": "https://media.pathe.ch/movie/mx/55624/lg/15/media",
+   "duration": 87,
    "genres": [
-    "Action"
+    "Drama"
    ],
    "directors": [
-    "David Leitch"
+    "Alexandre Smia"
    ],
    "cast": [
-    "Michael Gandolfini",
-    "Anna Sawai",
-    "Rhenzy Feliz",
-    "Sam Lerner",
-    "Pete Davidson"
+    "Céline Sallette",
+    "Ella Rumpf",
+    "André Dussollier",
+    "Denis Ménochet",
+    "Reda Kateb"
    ],
-   "age": "14/14",
-   "url": "https://www.pathe.ch/de/films/how-to-rob-a-bank-51793",
-   "isNew": false,
-   "order": 25,
-   "formats": [],
-   "languages": [
-    "Deutsch"
-   ],
-   "synopsis": "In HOW TO ROB A BANK streamt eine Gruppe junger Outlaws ihre riskanten Raubüberfälle live ins Netz. Dabei ahnen sie nicht, dass sie aufgrund ihres wachsenden viralen Ruhmes ins Visier eines erfahrenen FBI-Agenten und einer brillanten Softwareentwicklerin geraten sind. Obwohl das ungleiche Duo ihnen immer näherkommt, geht die Bande bis an ihre Grenzen und setzt für ihre Überzeugungen – und ihren bisher ehrgeizigsten Raubüberfall – alles aufs Spiel.",
-   "imdb_id": "tt35866986",
-   "ext": {
-    "imdb": null,
-    "rt": "42%",
-    "mc": null,
-    "genre": "Action, Crime, Thriller",
-    "director": "David Leitch",
-    "runtime": "N/A"
-   }
-  },
-  {
-   "title": "Le Noël d'Ernest et Célestine",
-   "slug": "le-noel-d-ernest-et-celestine-57039",
-   "release": "2026-12-02",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005353/poster/lg/1/movie&uuid=F9FDBE18-95C5-4D33-B188-A7BF220C8B29",
-   "backdrop": "https://media.pathe.ch/movie/id/57039/backdrop/284367/lg/1/scen-10.jpg",
-   "duration": 71,
-   "genres": [
-    "Animation",
-    "Family"
-   ],
-   "directors": [],
-   "cast": [],
-   "age": "0/6",
-   "url": "https://www.pathe.ch/de/films/le-noel-d-ernest-et-celestine-57039",
+   "age": "16/16",
+   "url": "https://www.pathe.ch/de/films/jupiter-55624",
    "isNew": false,
    "order": 26,
    "formats": [],
    "languages": [
     "Französisch"
    ],
-   "synopsis": "Zwischen verschneiten Landschaften, Weihnachtsvorbereitungen und unerwarteten Begegnungen verbringen Ernest und Célestine eine besondere Zeit miteinander. Sie helfen anderen, teilen schöne Momente und entdecken, dass sich die Magie der Weihnachtszeit oft in kleinen Dingen verbirgt. Dabei erleben sie immer wieder, wie wichtig Freundschaft, Zusammenhalt und gegenseitige Hilfe sind."
+   "synopsis": "France's new President Paul Archambault faces his first test when a nuclear crisis erupts after an attack on Russia's leader. Trapped in a bunker beneath the Élysée Palace, he must make life-or-death choices as global tensions spiral.",
+   "imdb_id": "tt37424290",
+   "ext": {
+    "imdb": "7.3",
+    "rt": null,
+    "mc": null,
+    "genre": "Thriller",
+    "director": "Alexandre Smia",
+    "runtime": "87 min"
+   }
   },
   {
    "title": "Malika",
    "slug": "malika-56775",
    "release": "2026-12-09",
    "poster": "https://media.pathe.ch/movie/alex/HO00005316/poster/lg/1/movie&uuid=A6C09561-B103-4199-B949-93CC0804A51C",
-   "backdrop": "https://media.pathe.ch/movie/mx/56775/lg/20/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/56775/lg/21/media",
    "duration": 86,
    "genres": [
     "Drama"
@@ -845,11 +904,280 @@
    }
   },
   {
+   "title": "One Minute to Midnight",
+   "slug": "one-minute-to-midnight-54594",
+   "release": "2026-12-02",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005148/poster/lg/1/movie&uuid=6612F5AE-20A2-4BB4-B79E-83AC41EA6A19",
+   "backdrop": "https://media.pathe.ch/movie/mx/54594/lg/34/media",
+   "duration": 111,
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Nicolas Pariser"
+   ],
+   "cast": [
+    "Golshifteh Farahani",
+    "Chiara Mastroianni",
+    "Melvil Poupaud",
+    "Anaïs Demoustier",
+    "Micha Lescot"
+   ],
+   "age": "16/16",
+   "url": "https://www.pathe.ch/de/films/one-minute-to-midnight-54594",
+   "isNew": false,
+   "order": 28,
+   "formats": [],
+   "languages": [
+    "Französisch"
+   ],
+   "synopsis": "Léo, 49, just learned of the death of his biological father, whom he never knew. Before going to settle his father's estate in Italy, he decides to spend a few days in Paris where he looks back on his life.",
+   "imdb_id": "tt0180887",
+   "ext": {
+    "imdb": null,
+    "rt": null,
+    "mc": null,
+    "genre": "N/A",
+    "director": "Lawrence Curtin",
+    "runtime": "1 h 43 min"
+   }
+  },
+  {
+   "title": "Viendra la révolution",
+   "slug": "viendra-la-revolution-56802",
+   "release": "2026-12-09",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005321/poster/lg/1/movie&uuid=EE82AA79-1D4A-40D0-922D-56F47F908CB2",
+   "backdrop": "https://media.pathe.ch/movie/mx/56802/lg/44/media",
+   "duration": 95,
+   "genres": [
+    "Documentary"
+   ],
+   "directors": [],
+   "cast": [],
+   "age": "16/16",
+   "url": "https://www.pathe.ch/de/films/viendra-la-revolution-56802",
+   "isNew": true,
+   "order": 29,
+   "formats": [],
+   "languages": [],
+   "synopsis": "À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrement sonores, elle traverse plus de quarante années d'histoire de l'Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
+  },
+  {
+   "title": "2 Aile Arasında",
+   "slug": "2-aile-arasinda-57042",
+   "release": "2026-12-03",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005354/poster/lg/3/movie&uuid=4E90F25F-8CDE-4AB0-BA22-B1B5CE3CA380",
+   "backdrop": "https://media.pathe.ch/movie/id/57042/backdrop/284646/lg/1/2-aile-aras-nda-szenen-ov-01-still.jpg",
+   "duration": 138,
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Ozan Açıktan"
+   ],
+   "cast": [
+    "Engin Günaydın",
+    "Demet Evgar",
+    "Erdal Özyağcılar",
+    "Devrim Yakut",
+    "Gülse Birsel"
+   ],
+   "age": "16/16",
+   "url": "https://www.pathe.ch/de/films/2-aile-arasinda-57042",
+   "isNew": false,
+   "order": 30,
+   "formats": [],
+   "languages": [],
+   "synopsis": "",
+   "imdb_id": "tt43350807",
+   "ext": {
+    "imdb": null,
+    "rt": null,
+    "mc": null,
+    "genre": "Comedy",
+    "director": "Ozan Açiktan",
+    "runtime": "N/A"
+   }
+  },
+  {
+   "title": "A Good Little Soldier",
+   "slug": "a-good-little-soldier-52728",
+   "release": "2026-11-25",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005062/poster/lg/1/movie&uuid=41A47E8B-FE67-4D7E-9D01-E110D6DFA2B7",
+   "backdrop": "https://media.pathe.ch/movie/mx/52728/lg/86/media",
+   "duration": 100,
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Stéphane Brizé"
+   ],
+   "cast": [
+    "Adrien Bobinet",
+    "David Talbot",
+    "Vincent Lindon",
+    "Alba Rohrwacher"
+   ],
+   "age": "16/16",
+   "url": "https://www.pathe.ch/de/films/a-good-little-soldier-52728",
+   "isNew": false,
+   "order": 31,
+   "formats": [],
+   "languages": [
+    "Französisch"
+   ],
+   "synopsis": "Follows Carla, a 43-year-old high-performing executive newly recruited as HR manager of a major insurer, tasked with rebuilding its brand in a corporate environment where vulnerability is not an asset."
+  },
+  {
+   "title": "Blood Money",
+   "slug": "blood-money-56222",
+   "release": "2026-11-12",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005286/poster/lg/1/movie&uuid=43B9BAC4-B8CB-4DEA-9FD2-AF355B0415D5",
+   "backdrop": "https://media.pathe.ch/movie/mx/56222/lg/43/media",
+   "duration": 110,
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Enkelejd Lluca"
+   ],
+   "cast": [
+    "Blerim Destani",
+    "Noizy ",
+    "Kaona Sylejmani",
+    "Veysel Gelin",
+    "Kida Khodr Ramadan"
+   ],
+   "age": "16/16",
+   "url": "https://www.pathe.ch/de/films/blood-money-56222",
+   "isNew": false,
+   "order": 32,
+   "formats": [],
+   "languages": [
+    "Albanisch"
+   ],
+   "synopsis": "In der albanischen Hafenstadt Durrës wird der ehemalige Häftling Arion (Noizy) aus dem Gefängnis geholt, um für den hoch verschuldeten Ilir (Blerim Destani) an illegalen Bare-Knuckle-Kämpfen in der berüchtigten Kampfstätte «The Circle» teilzunehmen. Clubbesitzer Hans (Moritz Bleibtreu) begegnet ihm zunächst mit Skepsis. Doch als Arion immer mehr Aufmerksamkeit auf sich zieht, erkennt auch Hans sein kommerzielles Potenzial. Was als Ausweg aus der Misere beginnt, entwickelt sich zu einem riskanten Spiel, als Ilir in ein illegales Wettnetzwerk gerät. BLOOD MONEY ist ein raues Kampfsportdrama über",
+   "imdb_id": "tt39089238",
+   "ext": {
+    "imdb": null,
+    "rt": null,
+    "mc": null,
+    "genre": "Drama",
+    "director": "Enkelejd Lluca",
+    "runtime": "95 min"
+   }
+  },
+  {
+   "title": "Festtagsspaß mit Peppa – Das Kinoerlebnis",
+   "slug": "festtagsspass-mit-peppa-das-kinoerlebnis-56027",
+   "release": "2026-11-14",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005278/poster/lg/1/movie&uuid=CB2F6E4F-652D-4C97-83C0-1F7FF9D1408D",
+   "backdrop": "https://media.pathe.ch/movie/mx/56027/lg/70/media",
+   "duration": 60,
+   "genres": [
+    "Animation",
+    "Family"
+   ],
+   "directors": [
+    "Mark Baker, Neville Astley"
+   ],
+   "cast": [
+    "Amelia Bea Smith",
+    "Richard Ridings",
+    "Morwenna Banks"
+   ],
+   "age": "0/0",
+   "url": "https://www.pathe.ch/de/films/festtagsspass-mit-peppa-das-kinoerlebnis-56027",
+   "isNew": false,
+   "order": 33,
+   "formats": [],
+   "languages": [
+    "Deutsch"
+   ],
+   "synopsis": "Erlebt ein festliches Kinoabenteuer, in dem Peppa Wutz und ihre Familie auf der großen Leinwand Evies erstes Weihnachtsfest feiern! Seid dabei, wenn Peppa Wutz und ihre Familie den Trubel am Weihnachtstag erleben und sich an ihre schönsten Weihnachtsmomente erinnern. Von verschneiten Abenteuern und festlichen Theateraufführungen bis hin zum Schmücken des Weihnachtsbaums – dieses einstündige Kinoerlebnis vereint sieben klassische Weihnachtsfolgen von Peppa Wutz mit vier brandneuen Liedern, bei denen die Kleinen tanzen und mitsingen können. Voller Lachen, Musik und herzerwärmender Momente ist di"
+  },
+  {
+   "title": "How to Rob a Bank",
+   "slug": "how-to-rob-a-bank-51793",
+   "release": "2026-11-12",
+   "poster": "https://media.pathe.ch/movie/alex/HO00004979/poster/lg/2/movie&uuid=601BD9EC-72FE-49A8-9F31-C3FC0C37A855",
+   "backdrop": "https://media.pathe.ch/movie/mx/51793/lg/158/media",
+   "duration": 122,
+   "genres": [
+    "Action"
+   ],
+   "directors": [
+    "David Leitch"
+   ],
+   "cast": [
+    "Michael Gandolfini",
+    "Anna Sawai",
+    "Rhenzy Feliz",
+    "Sam Lerner",
+    "Pete Davidson"
+   ],
+   "age": "14/14",
+   "url": "https://www.pathe.ch/de/films/how-to-rob-a-bank-51793",
+   "isNew": false,
+   "order": 34,
+   "formats": [],
+   "languages": [
+    "Deutsch"
+   ],
+   "synopsis": "In HOW TO ROB A BANK streamt eine Gruppe junger Outlaws ihre riskanten Raubüberfälle live ins Netz. Dabei ahnen sie nicht, dass sie aufgrund ihres wachsenden viralen Ruhmes ins Visier eines erfahrenen FBI-Agenten und einer brillanten Softwareentwicklerin geraten sind. Obwohl das ungleiche Duo ihnen immer näherkommt, geht die Bande bis an ihre Grenzen und setzt für ihre Überzeugungen – und ihren bisher ehrgeizigsten Raubüberfall – alles aufs Spiel.",
+   "imdb_id": "tt35866986",
+   "ext": {
+    "imdb": null,
+    "rt": "42%",
+    "mc": null,
+    "genre": "Action, Crime, Thriller",
+    "director": "David Leitch",
+    "runtime": "N/A"
+   }
+  },
+  {
+   "title": "Karma",
+   "slug": "karma-49299",
+   "release": "2026-10-21",
+   "poster": "https://media.pathe.ch/movie/alex/HO00004731/poster/lg/1/movie&uuid=186A9A61-A4F5-40FC-9E2D-3A92104FD256",
+   "backdrop": "https://media.pathe.ch/movie/mx/49299/lg/171/media",
+   "duration": 141,
+   "genres": [
+    "Thriller"
+   ],
+   "directors": [
+    "Guillaume Canet"
+   ],
+   "cast": [
+    "Marion Cotillard",
+    "Anne Le Forestier",
+    "Denis Ménochet",
+    "Luis Zahera",
+    "Leonardo Sbaraglia"
+   ],
+   "age": "14/16",
+   "url": "https://www.pathe.ch/de/films/karma-49299",
+   "isNew": false,
+   "order": 35,
+   "formats": [],
+   "languages": [],
+   "synopsis": "",
+   "imdb_id": "tt35450621",
+   "ext": {
+    "imdb": "6.5",
+    "rt": "60%",
+    "mc": null,
+    "genre": "Drama, Mystery, Thriller",
+    "director": "Guillaume Canet",
+    "runtime": "149 min"
+   }
+  },
+  {
    "title": "Minions & Monster ",
    "slug": "minions-monster-40833",
    "release": "2026-07-01",
    "poster": "https://media.pathe.ch/movie/alex/HO00004275/poster/lg/1/movie&uuid=9D16A3FD-9896-4171-BF79-1AEFD4863F7E",
-   "backdrop": "https://media.pathe.ch/movie/mx/40833/lg/296/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/40833/lg/297/media",
    "duration": 90,
    "genres": [
     "Animation",
@@ -868,487 +1196,12 @@
    "age": "6/8",
    "url": "https://www.pathe.ch/de/films/minions-monster-40833",
    "isNew": false,
-   "order": 28,
-   "formats": [
-    "VIP & Premium"
-   ],
+   "order": 36,
+   "formats": [],
    "languages": [
     "Deutsch"
    ],
    "synopsis": "MINIONS & MONSTER erzählt die abgefahrene, aberwitzige und natürlich absolut wahre Geschichte von den Minions und wie sie Hollywood erobern, Filmstars werden, alles verlieren, Monster auf die Welt loslassen und sich dann heldenhaft daranmachen, den Planeten vor genau dem Chaos zu retten, das sie selbst angerichtet haben.In den mehr als zehn Jahren seit ihrem ersten Auftritt sind die Minions die absoluten Kult-Animationsfiguren ihrer Generation geworden. Global bekannt und von Fans jeden Alters geliebt, haben die Illumination Franchises Ich – Einfach unverbesserlich und Minions weltweit mehr al"
-  },
-  {
-   "title": "One Minute to Midnight",
-   "slug": "one-minute-to-midnight-54594",
-   "release": "2026-12-02",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005148/poster/lg/1/movie&uuid=6612F5AE-20A2-4BB4-B79E-83AC41EA6A19",
-   "backdrop": "https://media.pathe.ch/movie/mx/54594/lg/33/media",
-   "duration": 111,
-   "genres": [
-    "Drama"
-   ],
-   "directors": [
-    "Nicolas Pariser"
-   ],
-   "cast": [
-    "Golshifteh Farahani",
-    "Chiara Mastroianni",
-    "Melvil Poupaud",
-    "Anaïs Demoustier",
-    "Micha Lescot"
-   ],
-   "age": "16/16",
-   "url": "https://www.pathe.ch/de/films/one-minute-to-midnight-54594",
-   "isNew": false,
-   "order": 29,
-   "formats": [],
-   "languages": [
-    "Französisch"
-   ],
-   "synopsis": "Léo, 49, just learned of the death of his biological father, whom he never knew. Before going to settle his father's estate in Italy, he decides to spend a few days in Paris where he looks back on his life.",
-   "imdb_id": "tt0180887",
-   "ext": {
-    "imdb": null,
-    "rt": null,
-    "mc": null,
-    "genre": "N/A",
-    "director": "Lawrence Curtin",
-    "runtime": "1 h 43 min"
-   }
-  },
-  {
-   "title": "Other Mommy",
-   "slug": "other-mommy-54756",
-   "release": "2026-10-29",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005166/poster/lg/2/movie&uuid=8CDBCF0E-F7C8-491F-88F1-BFFE2AC81698",
-   "backdrop": "https://media.pathe.ch/movie/mx/54756/lg/135/media",
-   "duration": 93,
-   "genres": [
-    "Horror"
-   ],
-   "directors": [
-    "Rob Savage"
-   ],
-   "cast": [
-    "Jay Duplass",
-    "Dichen Lachman",
-    "Arabella Olivia Clark",
-    "Jessica Chastain"
-   ],
-   "age": "16/16",
-   "url": "https://www.pathe.ch/de/films/other-mommy-54756",
-   "isNew": false,
-   "order": 30,
-   "formats": [],
-   "languages": [
-    "Deutsch"
-   ],
-   "synopsis": "Und jetzt krieche ich in dein Herz.Die eigene Mutter ist für ein Kind der Inbegriff von Geborgenheit. Doch die kleine Bela muss erkennen, dass das Böse manchmal genau das Gesicht trägt, dem man am meisten vertraut.  Mit OTHER MOMMY öffnen James Wan, Blumhouse Atomic Monster und Rob Savage die Tür zu einer Welt, in der Sicherheit nur eine trügerische Erinnerung ist.",
-   "imdb_id": "tt36586020",
-   "ext": {
-    "imdb": null,
-    "rt": "19%",
-    "mc": null,
-    "genre": "Horror",
-    "director": "Rob Savage",
-    "runtime": "93 min"
-   }
-  },
-  {
-   "title": "The Further Mis-Adventures of Cliff Booth",
-   "slug": "the-further-mis-adventures-of-cliff-booth-56964",
-   "release": "2026-11-26",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005345/poster/lg/1/movie&uuid=115A583B-FB52-4B2A-9526-A228ECF05897",
-   "backdrop": "https://media.pathe.ch/movie/mx/56964/lg/28/media",
-   "duration": 141,
-   "genres": [
-    "Comedy"
-   ],
-   "directors": [
-    "David Fincher"
-   ],
-   "cast": [
-    "Elizabeth Debicki",
-    "Yahya Abdul-Mateen II",
-    "Brad Pitt",
-    "Carla Gugino",
-    "Holt McCallany"
-   ],
-   "age": "16/16",
-   "url": "https://www.pathe.ch/de/films/the-further-mis-adventures-of-cliff-booth-56964",
-   "isNew": false,
-   "order": 31,
-   "formats": [
-    "IMAX"
-   ],
-   "languages": [
-    "Deutsch",
-    "Englisch"
-   ],
-   "synopsis": "Mord, Erpressung, Diebstahl, Nötigung: ein ganz normaler Sommer in Hollywood. Wir schreiben das Jahr 1977, acht Jahre nachdem Cliff Booth (Brad Pitt) in Quentin Tarantinos alternativer Version des Jahres 1969 in „Once Upon a Time in… Hollywood“ auf die Manson Family traf. In „The Further Mis-Adventures of Cliff Booth“ (Regie: David Fincher, nach einem neuen Drehbuch von Tarantino) ist das Märchen vorbei. Los Angeles braucht keinen Stuntman mehr, der Hippies jagt. Doch Hollywood wird immer Probleme haben. Probleme, die nur jemand mit Cliffs einzigartigen, bisweilen nicht ganz legalen Fähigkeite",
-   "imdb_id": "tt36408401",
-   "ext": {
-    "imdb": null,
-    "rt": null,
-    "mc": "69",
-    "genre": "Action, Comedy, Crime",
-    "director": "David Fincher",
-    "runtime": "140 min"
-   }
-  },
-  {
-   "title": "Vaterland",
-   "slug": "vaterland-56299",
-   "release": "2026-10-08",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005301/poster/lg/1/movie&uuid=F2D9F7E3-5990-4905-BA66-8EA79D9F821A",
-   "backdrop": "https://media.pathe.ch/movie/mx/56299/lg/15/media",
-   "duration": 82,
-   "genres": [
-    "Drama"
-   ],
-   "directors": [
-    "Paweł Pawlikowski"
-   ],
-   "cast": [
-    "Sandra Hüller",
-    "Hanns Zischler",
-    "August Diehl"
-   ],
-   "age": "12/14",
-   "url": "https://www.pathe.ch/de/films/vaterland-56299",
-   "isNew": false,
-   "order": 32,
-   "formats": [],
-   "languages": [
-    "Deutsch"
-   ],
-   "synopsis": "1949 kehrt der Literaturnobelpreisträger Thomas Mann (Hanns Zischler) erstmals seit dem Ende des Krieges nach Deutschland zurück, begleitet von seiner Tochter Erika (Sandra Hüller) – Schauspielerin, Schriftstellerin und Rallyefahrerin. Am Steuer eines schwarzen Buick begeben sie sich auf eine beschwerliche Reise durch ein Land, das sie sechzehn Jahre zuvor bei der Machtübernahme der Nationalsozialisten verlassen hatten. Vom US-amerikanisch kontrollierten Frankfurt bis nach Weimar, das von den Sowjets verwaltet wird, durchqueren Vater und Tochter ein zerstörtes Deutschland, das durch den Kalten",
-   "imdb_id": "tt42082777",
-   "ext": {
-    "imdb": "7.8",
-    "rt": null,
-    "mc": null,
-    "genre": "Short",
-    "director": "Berthold Wahjudi",
-    "runtime": "N/A"
-   }
-  },
-  {
-   "title": "A Good Little Soldier",
-   "slug": "a-good-little-soldier-52728",
-   "release": "2026-11-25",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005062/poster/lg/1/movie&uuid=41A47E8B-FE67-4D7E-9D01-E110D6DFA2B7",
-   "backdrop": "https://media.pathe.ch/movie/mx/52728/lg/85/media",
-   "duration": 100,
-   "genres": [
-    "Drama"
-   ],
-   "directors": [
-    "Stéphane Brizé"
-   ],
-   "cast": [
-    "Adrien Bobinet",
-    "David Talbot",
-    "Vincent Lindon",
-    "Alba Rohrwacher"
-   ],
-   "age": "16/16",
-   "url": "https://www.pathe.ch/de/films/a-good-little-soldier-52728",
-   "isNew": false,
-   "order": 33,
-   "formats": [],
-   "languages": [
-    "Französisch"
-   ],
-   "synopsis": "Follows Carla, a 43-year-old high-performing executive newly recruited as HR manager of a major insurer, tasked with rebuilding its brand in a corporate environment where vulnerability is not an asset."
-  },
-  {
-   "title": "Blood Money",
-   "slug": "blood-money-56222",
-   "release": "2026-11-12",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005286/poster/lg/1/movie&uuid=43B9BAC4-B8CB-4DEA-9FD2-AF355B0415D5",
-   "backdrop": "https://media.pathe.ch/movie/mx/56222/lg/42/media",
-   "duration": 110,
-   "genres": [
-    "Drama"
-   ],
-   "directors": [
-    "Enkelejd Lluca"
-   ],
-   "cast": [
-    "Blerim Destani",
-    "Noizy ",
-    "Kaona Sylejmani",
-    "Veysel Gelin",
-    "Kida Khodr Ramadan"
-   ],
-   "age": "16/16",
-   "url": "https://www.pathe.ch/de/films/blood-money-56222",
-   "isNew": false,
-   "order": 34,
-   "formats": [],
-   "languages": [
-    "Albanisch"
-   ],
-   "synopsis": "In der albanischen Hafenstadt Durrës wird der ehemalige Häftling Arion (Noizy) aus dem Gefängnis geholt, um für den hoch verschuldeten Ilir (Blerim Destani) an illegalen Bare-Knuckle-Kämpfen in der berüchtigten Kampfstätte «The Circle» teilzunehmen. Clubbesitzer Hans (Moritz Bleibtreu) begegnet ihm zunächst mit Skepsis. Doch als Arion immer mehr Aufmerksamkeit auf sich zieht, erkennt auch Hans sein kommerzielles Potenzial. Was als Ausweg aus der Misere beginnt, entwickelt sich zu einem riskanten Spiel, als Ilir in ein illegales Wettnetzwerk gerät. BLOOD MONEY ist ein raues Kampfsportdrama über",
-   "imdb_id": "tt39089238",
-   "ext": {
-    "imdb": null,
-    "rt": null,
-    "mc": null,
-    "genre": "Drama",
-    "director": "Enkelejd Lluca",
-    "runtime": "95 min"
-   }
-  },
-  {
-   "title": "Die Odyssee",
-   "slug": "die-odyssee-43278",
-   "release": "2026-07-16",
-   "poster": "https://media.pathe.ch/movie/alex/HO00004416/poster/lg/2/movie&uuid=97346600-0943-4AE5-A28C-7A2A3D135DC3",
-   "backdrop": "https://media.pathe.ch/movie/mx/43278/lg/202/media",
-   "duration": 172,
-   "genres": [
-    "Action"
-   ],
-   "directors": [
-    "Christopher Nolan"
-   ],
-   "cast": [
-    "Tom Holland",
-    "Lupita Nyong'o",
-    "Zendaya ",
-    "Anne Hathaway",
-    "Charlize Theron"
-   ],
-   "age": "14/14",
-   "url": "https://www.pathe.ch/de/films/die-odyssee-43278",
-   "isNew": false,
-   "order": 35,
-   "formats": [],
-   "languages": [],
-   "synopsis": "",
-   "imdb_id": "tt1284645",
-   "ext": {
-    "imdb": "8.0",
-    "rt": null,
-    "mc": null,
-    "genre": "Documentary",
-    "director": "Werner C. Barg, Stephan M. Vogel",
-    "runtime": "52 min"
-   }
-  },
-  {
-   "title": "Ducobu et le fantôme de Saint-Potache",
-   "slug": "ducobu-et-le-fantome-de-saint-potache-48322",
-   "release": "2026-10-07",
-   "poster": "https://media.pathe.ch/movie/alex/HO00004624/poster/lg/1/movie&uuid=84ACD0F3-0237-464A-B076-8794DEEC1183",
-   "backdrop": "https://media.pathe.ch/movie/mx/48322/lg/71/media",
-   "duration": 89,
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "directors": [
-    "Elie Semoun"
-   ],
-   "cast": [
-    "Frédérique Bel",
-    "Loïc Legendre",
-    "Elie Semoun",
-    "Emilie Caen",
-    "Gérard Jugnot"
-   ],
-   "age": "8/8",
-   "url": "https://www.pathe.ch/de/films/ducobu-et-le-fantome-de-saint-potache-48322",
-   "isNew": false,
-   "order": 36,
-   "formats": [],
-   "languages": [],
-   "synopsis": "",
-   "imdb_id": "tt43622004",
-   "ext": {
-    "imdb": "4.7",
-    "rt": null,
-    "mc": null,
-    "genre": "Comedy",
-    "director": "Elie Semoun",
-    "runtime": "90 min"
-   }
-  },
-  {
-   "title": "Forgotten Island ",
-   "slug": "forgotten-island-51497",
-   "release": "2026-10-01",
-   "poster": "https://media.pathe.ch/movie/alex/HO00004945/poster/lg/2/movie&uuid=D08FC8C9-4CB7-4B7D-B9DE-BF12562CFD2A",
-   "backdrop": "https://media.pathe.ch/movie/mx/51497/lg/254/media",
-   "duration": 109,
-   "genres": [
-    "Animation",
-    "Family"
-   ],
-   "directors": [
-    "Januel Mercado, Joel Crawford"
-   ],
-   "cast": [
-    "Dave Franco",
-    "Lea Salonga",
-    "Jo Koy",
-    "Dolly de Leon",
-    "Liza Soberano"
-   ],
-   "age": "6/10",
-   "url": "https://www.pathe.ch/de/films/forgotten-island-51497",
-   "isNew": false,
-   "order": 37,
-   "formats": [],
-   "languages": [
-    "Deutsch"
-   ],
-   "synopsis": "Als die zwei besten Freundinnen Jo und Raissa auf der geheimnisvollen Insel Nakali stranden, begreifen sie, dass der Weg nach Hause ein ganzes Leben an Erinnerungen fordert – vielleicht auch an den Menschen, der ihnen am meisten bedeutet.Die Grammy- und Oscar® prämierte Ausnahmekünstlerin H.E.R. und Liza Soberano (Lisa Frankenstein, Allein mit dir) glänzen in den Hauptrollen als Jo und Raissa. Die beiden Highschool-Absolventinnen sind unzertrennliche Freundinnen seit Kindertagen. Doch nun stehen sie am Beginn völlig unterschiedlicher Lebenswege.In ihrer letzten gemeinsamen Nacht entdecken Jo u",
-   "imdb_id": "tt36583977",
-   "ext": {
-    "imdb": "7.7",
-    "rt": null,
-    "mc": "73",
-    "genre": "Animation, Action, Adventure",
-    "director": "Joel Crawford, Januel P. Mercado",
-    "runtime": "109 min"
-   }
-  },
-  {
-   "title": "Il faut brûler Maman",
-   "slug": "il-faut-bruler-maman-51587",
-   "release": "2026-11-11",
-   "poster": "https://media.pathe.ch/movie/alex/HO00004958/poster/lg/1/movie&uuid=2FA0446B-A057-4750-BB38-55B70A521F49",
-   "backdrop": "https://media.pathe.ch/movie/mx/51587/lg/48/media",
-   "duration": 81,
-   "genres": [
-    "Black Humor"
-   ],
-   "directors": [
-    "Albert Dupontel"
-   ],
-   "cast": [
-    "Julia Piaton",
-    "Artus ",
-    "Louise Coldefy",
-    "Albert Dupontel"
-   ],
-   "age": "12/14",
-   "url": "https://www.pathe.ch/de/films/il-faut-bruler-maman-51587",
-   "isNew": false,
-   "order": 38,
-   "formats": [],
-   "languages": [
-    "Französisch"
-   ],
-   "synopsis": "In a family of undertakers, two sisters and a brother reunite for their mother's funeral. With the staff on strike, they must carry out the funeral arrangements themselves. How will they agree on how to cremate Mom?",
-   "imdb_id": "tt39562962",
-   "ext": {
-    "imdb": null,
-    "rt": null,
-    "mc": null,
-    "genre": "Comedy",
-    "director": "Albert Dupontel",
-    "runtime": "N/A"
-   }
-  },
-  {
-   "title": "Iron Boy",
-   "slug": "iron-boy-52902",
-   "release": "2026-10-14",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005092/poster/lg/1/movie&uuid=33255675-FFCB-49B1-8D04-21CB8A953450",
-   "backdrop": "https://media.pathe.ch/movie/mx/52902/lg/170/media",
-   "duration": 90,
-   "genres": [
-    "Animation"
-   ],
-   "directors": [
-    "Louis Clichy"
-   ],
-   "cast": [
-    "Dimitri Colas",
-    "Aurélie Vassort",
-    "Gary Clichy",
-    "Brune Moulin",
-    "Rod Paradot"
-   ],
-   "age": "6/10",
-   "url": "https://www.pathe.ch/de/films/iron-boy-52902",
-   "isNew": false,
-   "order": 39,
-   "formats": [],
-   "languages": [
-    "Französisch"
-   ],
-   "synopsis": "Christophe, a 10-year-old boy with balance issues, navigates life in an orthopedic brace while his struggling family farm faces modernization. Torn between independence and mending ties with his distant father, he weighs his future.",
-   "imdb_id": "tt36639956",
-   "ext": {
-    "imdb": "7.6",
-    "rt": null,
-    "mc": "84",
-    "genre": "Animation, Drama, Family",
-    "director": "Louis Clichy",
-    "runtime": "90 min"
-   }
-  },
-  {
-   "title": "Lieblingsmenschen",
-   "slug": "lieblingsmenschen-54702",
-   "release": "2026-11-19",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005163/poster/lg/1/movie&uuid=B18090D6-BCC8-407F-B170-2A3C5FAA2D1A",
-   "backdrop": "https://media.pathe.ch/movie/mx/54702/lg/43/media",
-   "duration": 108,
-   "genres": [
-    "Comedy"
-   ],
-   "directors": [
-    "Helena Hufnagel"
-   ],
-   "cast": [
-    "Ronald Zehrfeld",
-    "Katharina Thalbach",
-    "Bardo Böhlefeld"
-   ],
-   "age": "6/6",
-   "url": "https://www.pathe.ch/de/films/lieblingsmenschen-54702",
-   "isNew": false,
-   "order": 40,
-   "formats": [],
-   "languages": [
-    "Deutsch"
-   ],
-   "synopsis": "Amir, ein 28-jähriger schwuler Flüchtling aus dem Iran, trifft auf Agnes, eine lebhafte 101-jährige Berlinerin. Sie beschliessen, zusammenzuziehen. Was als ungewöhnliche Wohngemeinschaft beginnt, entwickelt sich zu einer tiefen Freundschaft, die die kulturellen und altersbedingten Grenzen sprengt. Dabei lernen sie nicht nur voneinander, sondern finden auch neue Freude und Lebensmut. Eine wahre Geschichte über unerwartete Freundschaft und die Wunder, die das Leben bereithält.",
-   "imdb_id": "tt43598591",
-   "ext": {
-    "imdb": "8.2",
-    "rt": null,
-    "mc": null,
-    "genre": "Comedy, Drama",
-    "director": "Helena Hufnagel",
-    "runtime": "108 min"
-   }
-  },
-  {
-   "title": "Viendra la révolution",
-   "slug": "viendra-la-revolution-56802",
-   "release": "2026-12-09",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005321/poster/lg/1/movie&uuid=EE82AA79-1D4A-40D0-922D-56F47F908CB2",
-   "backdrop": "https://media.pathe.ch/movie/mx/56802/lg/43/media",
-   "duration": 95,
-   "genres": [
-    "Documentary"
-   ],
-   "directors": [],
-   "cast": [],
-   "age": "16/16",
-   "url": "https://www.pathe.ch/de/films/viendra-la-revolution-56802",
-   "isNew": true,
-   "order": 41,
-   "formats": [],
-   "languages": [],
-   "synopsis": "À travers cinq portraits de ses proches, autant de figures de résistance, Pegah Ahangarani trace le récit intime de sa vie. Puisant dans ses archives personnelles, vidéos familiales, images de manifestations, articles de presse et enregistrement sonores, elle traverse plus de quarante années d'histoire de l'Iran. Des premiers élans de 1979 jusqu’à la guerre déclenchée en 2026, elle tisse un dialogue entre mémoire individuelle et histoire collective, dressant le portrait d’un pays marqué par la répression politique mais porté sans relâche par le désir de liberté et l’espoir d’une révolution."
   },
   {
    "title": "Wild Horse Nine",
@@ -1373,7 +1226,7 @@
    "age": "16/16",
    "url": "https://www.pathe.ch/de/films/wild-horse-nine-52032",
    "isNew": false,
-   "order": 42,
+   "order": 37,
    "formats": [],
    "languages": [
     "Englisch"
@@ -1388,225 +1241,15 @@
     "director": "Martin McDonagh",
     "runtime": "N/A"
    }
-  },
-  {
-   "title": "Women on Trial",
-   "slug": "women-on-trial-51584",
-   "release": "2026-11-04",
-   "poster": "https://media.pathe.ch/movie/alex/HO00004955/poster/lg/1/movie&uuid=7D9F52F7-0259-49D9-9423-9FE79F157C7F",
-   "backdrop": "https://media.pathe.ch/movie/mx/51584/lg/58/media",
-   "duration": 102,
-   "genres": [
-    "Drama"
-   ],
-   "directors": [],
-   "cast": [],
-   "age": "12/14",
-   "url": "https://www.pathe.ch/de/films/women-on-trial-51584",
-   "isNew": false,
-   "order": 43,
-   "formats": [],
-   "languages": [],
-   "synopsis": "",
-   "imdb_id": "tt11197002",
-   "ext": {
-    "imdb": null,
-    "rt": null,
-    "mc": null,
-    "genre": "Documentary",
-    "director": "Lee Grant",
-    "runtime": "57 min"
-   }
   }
  ],
  "soon": [
-  {
-   "title": "Der Kater mit Hut",
-   "slug": "der-kater-mit-hut-38630",
-   "release": "2026-12-10",
-   "poster": "https://media.pathe.ch/movie/alex/HO00004013/poster/lg/2/movie&uuid=869D9194-0631-4BC7-A1A8-A99CEB833F2D",
-   "backdrop": "https://media.pathe.ch/movie/mx/38630/lg/282/media",
-   "duration": 107,
-   "genres": [
-    "Animation",
-    "Family"
-   ],
-   "directors": [
-    "Alessandro Carloni, Erica Rivinoja"
-   ],
-   "cast": [
-    "Giancarlo Esposito",
-    "Bowen Yang",
-    "Xochitl Gomez",
-    "Quinta Brunson",
-    "Paula Pell"
-   ],
-   "age": "6/10",
-   "url": "https://www.pathe.ch/de/films/der-kater-mit-hut-38630",
-   "isNew": true,
-   "order": 4,
-   "formats": [
-    "4DX",
-    "D-BOX",
-    "Dolby Atmos",
-    "3D"
-   ],
-   "languages": [
-    "Deutsch",
-    "Englisch",
-    "Französisch"
-   ],
-   "synopsis": "„Der Kater mit Hut“ ist wieder da – beliebt, bekannt und doch ganzneu! In der wunderbar skurrilen Tradition von Dr. Seuss kommt „Der Kater mit Hut“ zum ersten Mal als Animationsfilm auf die große Leinwand. Es ist ein nagelneues, episches Abenteuer mit Pfiff, in dem Unfug, Magie und Chaos regieren. Darin tut der Kater, der im Original von Bill Hader gesprochen wird, das, was er am besten kann: Er bringt Kinder auf seine urkomische, unverkennbare und einzigartig respektlose Art zum Lachen und nimmt sie und das Publikum mit auf eine fantastische Reise durch eine Welt, die sie so noch nie gesehen "
-  },
-  {
-   "title": "La vie d'une femme",
-   "slug": "la-vie-d-une-femme-54481",
-   "release": "2026-12-10",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005124/poster/lg/1/movie&uuid=D6A25387-769C-4339-A8EE-6200C7957700",
-   "backdrop": "https://media.pathe.ch/movie/mx/54481/lg/119/media",
-   "duration": 99,
-   "genres": [
-    "Drama"
-   ],
-   "directors": [
-    "Charline Bourgeois-Tacquet"
-   ],
-   "cast": [
-    "Charles Berling",
-    "Mélanie Thierry",
-    "Léa Drucker",
-    "Laurent Capelluto",
-    "Marie-Christine Barrault"
-   ],
-   "age": "14/14",
-   "url": "https://www.pathe.ch/de/films/la-vie-d-une-femme-54481",
-   "isNew": false,
-   "order": 119,
-   "formats": [],
-   "languages": [],
-   "synopsis": "Gabrielle, Mitte Fünfzig, lebt ihren Beruf mit Leib und Seele. Als Chirurgin und Abteilungsleiterin in einem öffentlichen Spital rennt sie von Termin zu Termin und muss sich in alle Richtungen aufteilen. Für ihr Privatleben – den Partner mit den erwachsenen Kindern aus erster Ehe, die an Alzheimer erkrankte Mutter – bleibt wenig Zeit, doch Gabrielle bemüht sich, auch ihnen gerecht zu werden. Als die Autorin Frida sie zu Recherchezwecken einige Wochen durch ihren Alltag begleitet, gerät Gabrielles Gleichgewicht ins Wanken. Gibt es in dem dichten Leben, das sie sich aufgebaut hat, Platz für das ",
-   "imdb_id": "tt0229187",
-   "ext": {
-    "imdb": "6.0",
-    "rt": null,
-    "mc": null,
-    "genre": "Drama",
-    "director": "Laurent Bouhnik",
-    "runtime": "107 min"
-   }
-  },
-  {
-   "title": "Minotaur",
-   "slug": "minotaur-54520",
-   "release": "2026-12-10",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005130/poster/lg/3/movie&uuid=FB99565D-0FD1-4D52-B443-D9C9848C1DD1",
-   "backdrop": "https://media.pathe.ch/movie/mx/54520/lg/69/media",
-   "duration": 142,
-   "genres": [
-    "Drama"
-   ],
-   "directors": [
-    "Andrey Zviaguintsev"
-   ],
-   "cast": [
-    "Dmitrii Mazurov",
-    "Iris Lebedeva",
-    "Boris Koudrine",
-    "Yuriy Zavalnyouk"
-   ],
-   "age": "14/16",
-   "url": "https://www.pathe.ch/de/films/minotaur-54520",
-   "isNew": false,
-   "order": 144,
-   "formats": [],
-   "languages": [],
-   "synopsis": "Russland, 2022. Gleb ist ein erfolgreicher Firmenchef, der unter dem Druck folgenschwerer Entscheidungen in seinem Unternehmen und einer zunehmend instabilen Welt steht. Als er entdeckt, dass ihn seine Frau betrügt, gerät sein sorgfältig geordnetes Leben komplett aus den Fugen. Mit aller Kraft stemmt sich Gleb gegen die Tragödie, in die sich er und sein Land verstrickt haben.",
-   "imdb_id": "tt37118301",
-   "ext": {
-    "imdb": "7.6",
-    "rt": null,
-    "mc": "90",
-    "genre": "Crime, Drama, Thriller",
-    "director": "Andrey Zvyagintsev",
-    "runtime": "135 min"
-   }
-  },
-  {
-   "title": "Sakrifica",
-   "slug": "sakrifica-57121",
-   "release": "2026-12-10",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005362/poster/lg/2/movie&uuid=A23321E6-10D9-4853-A998-62EB78D4E112",
-   "backdrop": "https://media.pathe.ch/movie/id/57121/backdrop/284720/lg/1/img-8189-1.jpg",
-   "duration": 112,
-   "genres": [
-    "Drama"
-   ],
-   "directors": [],
-   "cast": [],
-   "age": "16/16",
-   "url": "https://www.pathe.ch/de/films/sakrifica-57121",
-   "isNew": true,
-   "order": 164,
-   "formats": [],
-   "languages": [],
-   "synopsis": ""
-  },
-  {
-   "title": "Dune Marathon",
-   "slug": "dune-marathon-56961",
-   "release": "2026-12-12",
-   "poster": null,
-   "backdrop": null,
-   "duration": 339,
-   "genres": [
-    "Action",
-    "Adventure"
-   ],
-   "directors": [],
-   "cast": [],
-   "age": "12/14",
-   "url": "https://www.pathe.ch/de/films/dune-marathon-56961",
-   "isNew": true,
-   "order": 78,
-   "formats": [],
-   "languages": [],
-   "synopsis": ""
-  },
-  {
-   "title": "Paris Opera: Schwanensee",
-   "slug": "paris-opera-schwanensee-52796",
-   "release": "2026-12-13",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005080/poster/lg/3/movie&uuid=6470A2BB-BDE5-4624-877D-8CCEF120D81D",
-   "backdrop": "https://media.pathe.ch/movie/mx/52796/lg/26/media",
-   "duration": 140,
-   "genres": [
-    "Alternative",
-    "Ballet/danse"
-   ],
-   "directors": [
-    "Isabelle Julien"
-   ],
-   "cast": [
-    "Les Premières Danseuses",
-    "Les P de l’Opéra National de Paris",
-    "Pablo Legasa",
-    "Orchestre de l’Opéra national de Paris",
-    "Sae Eun Park"
-   ],
-   "age": "12/16",
-   "url": "https://www.pathe.ch/de/films/paris-opera-schwanensee-52796",
-   "isNew": true,
-   "order": 153,
-   "formats": [],
-   "languages": [],
-   "synopsis": ""
-  },
   {
    "title": "Avengers: Doomsday",
    "slug": "avengers-doomsday-42287",
    "release": "2026-12-16",
    "poster": "https://media.pathe.ch/movie/alex/HO00004326/poster/lg/3/movie&uuid=8417AFC0-1197-4ABA-A0B0-B6575A3A7D35",
-   "backdrop": "https://media.pathe.ch/movie/mx/42287/lg/105/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/42287/lg/106/media",
    "duration": 150,
    "genres": [
     "Action"
@@ -1623,11 +1266,11 @@
    ],
    "age": "12/14",
    "url": "https://www.pathe.ch/de/films/avengers-doomsday-42287",
-   "isNew": false,
-   "order": 54,
+   "isNew": true,
+   "order": 46,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "Vierzehn Monate nach den Ereignissen von THUNDERBOLTS* bricht das Multiversum zusammen. Helden aus drei verschiedenen Universen schliessen sich zusammen, um sich der existenziellen Bedrohung durch Doctor Doom (Robert Downey Jr.) zu stellen: die Avengers, die Wakander und die New Avengers von der Erde-616, die Fantastic Four von der Erde-828 und die X-Men von der Erde-10005.AVENGERS: DOOMSDAY ist die Fortsetzung von AVENGERS: ENDGAME und gehört zur Phase sechs des Marvel Cinematic Universe. Regie führen Anthony und Joe Russo, das Drehbuch schrieben Michael Waldron und Stephen McFeely. Zur Beset",
    "imdb_id": "tt21357150",
    "ext": {
     "imdb": null,
@@ -1643,7 +1286,7 @@
    "slug": "mariage-au-gout-d-orange-54595",
    "release": "2026-12-16",
    "poster": "https://media.pathe.ch/movie/alex/HO00005149/poster/lg/1/movie&uuid=5E88F2D4-7935-4BFB-BB06-36B6FC3D760E",
-   "backdrop": "https://media.pathe.ch/movie/mx/54595/lg/6/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/54595/lg/7/media",
    "duration": 115,
    "genres": [
     "Drama"
@@ -1660,18 +1303,18 @@
    ],
    "age": "16/16",
    "url": "https://www.pathe.ch/de/films/mariage-au-gout-d-orange-54595",
-   "isNew": false,
-   "order": 134,
+   "isNew": true,
+   "order": 128,
    "formats": [],
    "languages": [],
-   "synopsis": ""
+   "synopsis": "In a Tokyo factory, a Chinese man tries to help Turkish girl Leyla during a document check. The Puig family gathers in 1978 Nantes for youngest son Jacques' wedding to Martine-a union of love amid childhood wounds."
   },
   {
    "title": "Derborence die Zeit der Tiere",
    "slug": "derborence-die-zeit-der-tiere-52920",
    "release": "2026-12-17",
    "poster": "https://media.pathe.ch/movie/alex/HO00005098/poster/lg/1/movie&uuid=B92CF8DF-31EB-420B-BE96-F6D0FBA6AA20",
-   "backdrop": "https://media.pathe.ch/movie/mx/52920/lg/70/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/52920/lg/71/media",
    "duration": 83,
    "genres": [
     "Documentary"
@@ -1683,17 +1326,17 @@
    "age": "6/8",
    "url": "https://www.pathe.ch/de/films/derborence-die-zeit-der-tiere-52920",
    "isNew": false,
-   "order": 70,
+   "order": 62,
    "formats": [],
    "languages": [],
-   "synopsis": ""
+   "synopsis": "Schon in sehr jungen Jahren entwickelt Vincent Chabloz eine leidenschaftliche Begeisterung für Derborence. Diese aussergewöhnliche Stätte, die den Schweizern für ihre dramatische Geschichte wohlbekannt ist, birgt für ihn keinerlei Geheimnis. Mit seinem ersten Spielfilm nimmt uns der Wildtierfilmer mit, diesen Ort durch die Augen seiner Fauna zu entdecken, die gelegentlich mit der Anwesenheit von Menschen im Tal konfrontiert wird. Mit Zärtlichkeit und Humor bietet er uns viele Gelegenheiten, zu staunen und uns an die dringende Notwendigkeit zu erinnern, die lebenden Wesen, zu denen wir ebenfall"
   },
   {
    "title": "Dune: Part Three",
    "slug": "dune-part-three-40054",
    "release": "2026-12-17",
    "poster": "https://media.pathe.ch/movie/alex/HO00004132/poster/lg/3/movie&uuid=FD5EC71D-501F-4A63-8929-24655003306C",
-   "backdrop": "https://media.pathe.ch/movie/mx/40054/lg/90/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/40054/lg/91/media",
    "duration": 151,
    "genres": [
     "Adventure"
@@ -1711,10 +1354,10 @@
    "age": "12/14",
    "url": "https://www.pathe.ch/de/films/dune-part-three-40054",
    "isNew": false,
-   "order": 80,
+   "order": 74,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "„Dune: Part Three“ spielt fast zwei Jahrzehnte, nachdem Paul Atreides die Macht über das Universum übernommen hat. Als skrupelloser Imperator sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer nähe",
    "imdb_id": "tt31378509",
    "ext": {
     "imdb": null,
@@ -1730,7 +1373,7 @@
    "slug": "juste-une-illusion-nur-getraumt-49298",
    "release": "2026-12-17",
    "poster": "https://media.pathe.ch/movie/alex/HO00004730/poster/lg/2/movie&uuid=ACEA73AB-5A0B-48F1-83E0-61EC8243EDE2",
-   "backdrop": "https://media.pathe.ch/movie/mx/49298/lg/174/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/49298/lg/175/media",
    "duration": 119,
    "genres": [
     "Drama"
@@ -1746,10 +1389,10 @@
    "age": "10/12",
    "url": "https://www.pathe.ch/de/films/juste-une-illusion-nur-getraumt-49298",
    "isNew": false,
-   "order": 106,
+   "order": 101,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "1985, ein Vorort von Paris: Der fast 13-jährige Vincent steckt mitten im ganz normalen Familienwahnsinn. Während die Mutter von einer Karriere träumt, aber nur zum Kaffeekochen abgestellt wird, sein arbeitsloser Vater den allzu hilfsbereiten Nachbarn argwöhnisch beäugt und der grosse Bruder heimlich mit Mixtapes handelt, erlebt Vincent die bittersüssen Qualen der ersten Liebe. Im Trubel familiärer Dauerkonflikte und pubertärer Gefühlsstürme stellt sich Vincent den grossen Fragen des Lebens und muss erkennen: Auch die Erwachsenen haben längst nicht auf alles eine Antwort.",
    "imdb_id": "tt36842933",
    "ext": {
     "imdb": null,
@@ -1765,7 +1408,7 @@
    "slug": "hokum-55247",
    "release": "2026-12-23",
    "poster": "https://media.pathe.ch/movie/alex/HO00005228/poster/lg/1/movie&uuid=D4FA04BF-0945-407B-B491-DDEFEB45A2DB",
-   "backdrop": "https://media.pathe.ch/movie/mx/55247/lg/34/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/55247/lg/35/media",
    "duration": 101,
    "genres": [
     "Horror"
@@ -1781,10 +1424,10 @@
    "age": "16/16",
    "url": "https://www.pathe.ch/de/films/hokum-55247",
    "isNew": false,
-   "order": 98,
+   "order": 92,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "Um die Asche seiner verstorbenen Eltern zu verstreuen, fährt der Schriftsteller Ohm Bauman (Adam Scott) nach Irland und zieht sich in ein abgelegenes Gasthaus zurück. Schon bald wird er von Geschichten über eine Hexe, die in der Hochzeitssuite spukt, in den Bann gezogen. Beunruhigende Visionen und ein schockierendes Verschwinden zwingen ihn dazu, sich den dunklen Seiten seiner Vergangenheit zu stellen.",
    "imdb_id": "tt35672862",
    "ext": {
     "imdb": "6.6",
@@ -1800,8 +1443,8 @@
    "slug": "jumanji-open-world-43162",
    "release": "2026-12-23",
    "poster": "https://media.pathe.ch/movie/alex/HO00004401/poster/lg/2/movie&uuid=9D266776-ED5C-4A4A-84E8-6D8B20643286",
-   "backdrop": "https://media.pathe.ch/movie/mx/43162/lg/8/media",
-   "duration": 126,
+   "backdrop": "https://media.pathe.ch/movie/mx/43162/lg/9/media",
+   "duration": 121,
    "genres": [
     "Action"
    ],
@@ -1818,10 +1461,10 @@
    "age": "10/12",
    "url": "https://www.pathe.ch/de/films/jumanji-open-world-43162",
    "isNew": false,
-   "order": 104,
+   "order": 99,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "Spencer, Fridge, Bethany und Martha sind den gefährlichen Dschungeln von Jumanji schon einmal entkommen. Doch diesmal bricht das Spiel aus seiner Konsole aus und lässt sein Chaos auf die reale Welt los, während die Spielfiguren Dr. Smolder Bravestone, Professor Shelly Oberon, Mouse Finbar und Ruby Roundhouse im Demo-Modus umherstreifen.In ihren Rollen sind erneut Dwayne Johnson, Jack Black, Kevin Hart und Karen Gillan zu sehen, ausserdem Alex Wolff, Madison Iseman, Morgan Turner, Ser'Darius Blain, Nick Jonas und Danny DeVito. «Jumanji: Open World» ist die Fortsetzung von «Jumanji: The Next Lev",
    "imdb_id": "tt26735127",
    "ext": {
     "imdb": null,
@@ -1837,7 +1480,7 @@
    "slug": "sheep-in-the-box-54591",
    "release": "2026-12-23",
    "poster": "https://media.pathe.ch/movie/alex/HO00005145/poster/lg/2/movie&uuid=54C429EB-32D9-4B84-B510-54A6F321B59C",
-   "backdrop": "https://media.pathe.ch/movie/mx/54591/lg/20/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/54591/lg/21/media",
    "duration": 126,
    "genres": [
     "Drama"
@@ -1853,10 +1496,10 @@
    "age": "12/14",
    "url": "https://www.pathe.ch/de/films/sheep-in-the-box-54591",
    "isNew": false,
-   "order": 168,
+   "order": 161,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "In the near future, a couple take a state-of-the-art humanoid into their home as their son.",
    "imdb_id": "tt38551209",
    "ext": {
     "imdb": null,
@@ -1866,34 +1509,6 @@
     "director": "Hirokazu Koreeda",
     "runtime": "N/A"
    }
-  },
-  {
-   "title": "The Angry Birds 3 - Der Film",
-   "slug": "the-angry-birds-3-der-film-48128",
-   "release": "2026-12-23",
-   "poster": "https://media.pathe.ch/movie/alex/HO00004602/poster/lg/2/movie&uuid=2167353E-2FA2-471F-9EE8-3593A42C098E",
-   "backdrop": "https://media.pathe.ch/movie/mx/48128/lg/36/media",
-   "duration": 97,
-   "genres": [
-    "Animation"
-   ],
-   "directors": [
-    "John Rice"
-   ],
-   "cast": [
-    "Lily James",
-    "Sam Richardson",
-    "Emma Myers",
-    "Keke Palmer",
-    "Rachel Bloom"
-   ],
-   "age": "TBC",
-   "url": "https://www.pathe.ch/de/films/the-angry-birds-3-der-film-48128",
-   "isNew": false,
-   "order": 177,
-   "formats": [],
-   "languages": [],
-   "synopsis": ""
   },
   {
    "title": "Untitled WB / NL Event Film",
@@ -1910,7 +1525,7 @@
    "age": "TBC",
    "url": "https://www.pathe.ch/de/films/untitled-wb-nl-event-film-40055",
    "isNew": false,
-   "order": 191,
+   "order": 183,
    "formats": [],
    "languages": [],
    "synopsis": ""
@@ -1920,7 +1535,7 @@
    "slug": "coward-54482",
    "release": "2026-12-24",
    "poster": "https://media.pathe.ch/movie/alex/HO00005125/poster/lg/1/movie&uuid=E276302B-A6D3-41CB-BE03-B70BBE8416BF",
-   "backdrop": "https://media.pathe.ch/movie/mx/54482/lg/27/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/54482/lg/28/media",
    "duration": 127,
    "genres": [
     "Drama"
@@ -1935,10 +1550,10 @@
    "age": "14/16",
    "url": "https://www.pathe.ch/de/films/coward-54482",
    "isNew": false,
-   "order": 68,
+   "order": 60,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "1916, mitten im Ersten Weltkrieg, an der belgischen Front. Pierre, ein zurückhaltender, schweigsamer junger Mann, ist gerade zu den Truppen gestossen und möchte sich beweisen. Hinter den Linien, im Team für die Versorgung mit Lebensmitteln und Ausrüstung, organisiert der charismatische und stets ideenreiche Francis währenddessen Aufführungen, um die Moral der Soldaten aufrechtzuerhalten. Während die Kämpfe toben und die ständige Angst alle zu erdrücken droht, versucht jeder, der Brutalität des Krieges zu entfliehen, sei es auch nur für einen Augenblick – und dort ist auch Platz für Liebe.",
    "imdb_id": "tt39328391",
    "ext": {
     "imdb": "6.9",
@@ -1950,48 +1565,39 @@
    }
   },
   {
-   "title": "Kochschule Schwarz",
-   "slug": "kochschule-schwarz-54360",
-   "release": "2026-12-24",
-   "poster": "https://media.pathe.ch/movie/alex/HO00005110/poster/lg/1/movie&uuid=2B8F08BE-517C-40C3-8946-9FF882CD65B5",
-   "backdrop": null,
-   "duration": 105,
+   "title": "The Angry Birds 3 - Der Film",
+   "slug": "the-angry-birds-3-der-film-48128",
+   "release": "2026-12-25",
+   "poster": "https://media.pathe.ch/movie/alex/HO00004602/poster/lg/2/movie&uuid=2167353E-2FA2-471F-9EE8-3593A42C098E",
+   "backdrop": "https://media.pathe.ch/movie/mx/48128/lg/37/media",
+   "duration": 97,
    "genres": [
-    "Comedy"
+    "Animation"
    ],
    "directors": [
-    "Dani Levy"
+    "John Rice"
    ],
    "cast": [
-    "Florian David Fitz",
-    "Sabin Tambrea",
-    "Hannah Herzsprung",
-    "Andreas Giebel",
-    "Petra Berndt"
+    "Lily James",
+    "Sam Richardson",
+    "Emma Myers",
+    "Keke Palmer",
+    "Rachel Bloom"
    ],
-   "age": "12/12",
-   "url": "https://www.pathe.ch/de/films/kochschule-schwarz-54360",
+   "age": "6/6",
+   "url": "https://www.pathe.ch/de/films/the-angry-birds-3-der-film-48128",
    "isNew": false,
-   "order": 111,
+   "order": 170,
    "formats": [],
    "languages": [],
-   "synopsis": "",
-   "imdb_id": "tt39119853",
-   "ext": {
-    "imdb": null,
-    "rt": null,
-    "mc": null,
-    "genre": "Comedy",
-    "director": "Dani Levy",
-    "runtime": "N/A"
-   }
+   "synopsis": "Im dritten Kinofilm nach der Videospielreihe «Angry Birds» steht Red vor seiner bisher grössten Herausforderung: Er ist Vater von drei Kindern und soll zugleich die Welt retten. Zusammen mit Silver hat er die kreative und unabhängige Teenagertochter June, den abenteuerlustigen ältesten Sohn Glider und den frisch geschlüpften Olly.Auch Chuck, Bomb und Porkchop sind wieder dabei, ebenso die Haustier-Spinne Fuzzy. In der Originalfassung sprechen Jason Sudeikis, Josh Gad, Rachel Bloom und Danny McBride erneut ihre Rollen, neu dazu kommen unter anderem Emma Myers, Walker Scobell, Tim Robinson, Keke"
   },
   {
    "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
    "slug": "bts-world-tour-arirang-in-jakarta-live-viewing-56942",
    "release": "2026-12-29",
    "poster": "https://media.pathe.ch/movie/alex/HO00005340/poster/lg/1/movie&uuid=12586031-54E4-457F-BB31-871DDA9D9E73",
-   "backdrop": "https://media.pathe.ch/movie/mx/56942/lg/33/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/56942/lg/34/media",
    "duration": 195,
    "genres": [
     "Alternative",
@@ -2006,10 +1612,10 @@
    "age": "12/14",
    "url": "https://www.pathe.ch/de/films/bts-world-tour-arirang-in-jakarta-live-viewing-56942",
    "isNew": false,
-   "order": 60,
+   "order": 52,
    "formats": [],
    "languages": [],
-   "synopsis": ""
+   "synopsis": "Krönt das Jahr mit einem spektakulären Finale: BTS LIVE im Kino.Die rekordverdächtige Erfolgsgeschichte geht weiter: Die bahnbrechende Asien-Tournee von BTS kommt auf die große Leinwand.Seid im Dezember beim grandiosen Jahresfinale von BTS in Jakarta dabei und erlebt die atemberaubenden Performances und die mitreißende Energie ihrer Stadiontour.Verpasst nicht die Gelegenheit, BTS WORLD TOUR 'ARIRANG' in voller Pracht weltweit im Kino zu erleben."
   },
   {
    "title": "The Prestige",
@@ -2026,7 +1632,7 @@
    "age": "12/12",
    "url": "https://www.pathe.ch/de/films/the-prestige-56935",
    "isNew": false,
-   "order": 182,
+   "order": 175,
    "formats": [],
    "languages": [],
    "synopsis": "",
@@ -2062,10 +1668,10 @@
    "age": "TBC",
    "url": "https://www.pathe.ch/de/films/l-homme-qui-s-envola-52906",
    "isNew": false,
-   "order": 129,
+   "order": 122,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "In everyone's eyes, Walker has it all: CEO of a successful company, a perfect family, the incarnation of the American dream - Yet, he feels like a slave, trapped in his own life.",
    "imdb_id": "tt10478592",
    "ext": {
     "imdb": null,
@@ -2099,17 +1705,17 @@
    "age": "16/16",
    "url": "https://www.pathe.ch/de/films/madame-serife-55516",
    "isNew": false,
-   "order": 133,
+   "order": 127,
    "formats": [],
    "languages": [],
-   "synopsis": ""
+   "synopsis": "Nach dem Tod ihres Mannes ist Şerife, Anfang siebzig, zum ersten Mal allein und entdeckt die Freiheit. Ihre drei Söhne sorgen sich um sie und schicken ihr deshalb Onur ins Haus, einen schüchternen Enkel aus der Schweiz, den sie kaum kennt. Doch Şerife denkt nicht daran, zu vereinsamen. Sie bricht mit alten Gewohnheiten, gestaltet ihr Haus um und freundet sich mit der orientierungslosen Kellnerin Gülay und dem exzentrischen Tabakverkäufer Iskender an. Als sie heimlich die Garage ihres verstorbenen Mannes verkauft, um im Heimatdorf eine Ruine in einen Ort für Kunst und Begegnung zu verwandeln, s"
   },
   {
    "title": "We Are All Strangers",
    "slug": "we-are-all-strangers-56761",
    "release": "2026-12-31",
    "poster": "https://media.pathe.ch/movie/alex/HO00005315/poster/lg/1/movie&uuid=67A8B302-5FF6-4D58-8B02-23A2B5BDB3DD",
-   "backdrop": "https://media.pathe.ch/movie/mx/56761/lg/47/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/56761/lg/48/media",
    "duration": 157,
    "genres": [
     "Drama"
@@ -2118,18 +1724,18 @@
     "Anthony Chen"
    ],
    "cast": [
-    "Regene Lim",
-    "Andi Lim",
+    "Yann Yann Yeo",
     "Jia Ler Koh",
-    "Yann Yann Yeo"
+    "Andi Lim",
+    "Regene Lim"
    ],
-   "age": "TBC",
+   "age": "12/12",
    "url": "https://www.pathe.ch/de/films/we-are-all-strangers-56761",
    "isNew": false,
-   "order": 197,
+   "order": 188,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "Der 21-jährige Junyang geniesst in Singapur die Leichtigkeit des Seins, während sein Vater Boon Kiat täglich darum kämpft, das bescheidene Leben der beiden zusammenzuhalten. Ein unerwartetes Ereignis reisst Junyang und seine Freundin abrupt aus ihren Jugendträumen und fordert echte Verantwortung von ihnen. Fast gleichzeitig tritt eine impulsive Frau in das Leben des Vaters, und das feine Band zwischen den beiden Männern beginnt sich zu verändern. Vater und Sohn müssen loslassen, neu anfangen und akzeptieren, dass Familie selten perfekt ist. We Are All Strangers ist ein einfühlsames Generatione",
    "imdb_id": "tt13848364",
    "ext": {
     "imdb": "7.2",
@@ -2145,7 +1751,7 @@
    "slug": "das-neinhorn-52173",
    "release": "2027-01-01",
    "poster": "https://media.pathe.ch/movie/alex/HO00005020/poster/lg/1/movie&uuid=EBFD4BD7-BE76-421D-83ED-3833CB0AB103",
-   "backdrop": "https://media.pathe.ch/movie/mx/52173/lg/14/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/52173/lg/15/media",
    "duration": 72,
    "genres": [
     "Animation"
@@ -2157,17 +1763,17 @@
    "age": "0/0",
    "url": "https://www.pathe.ch/de/films/das-neinhorn-52173",
    "isNew": false,
-   "order": 69,
+   "order": 61,
    "formats": [],
    "languages": [],
-   "synopsis": ""
+   "synopsis": "Obwohl im Herzwald alle ganz lilalieb zu ihm sind und es ununterbrochen mit gezuckertem Glücksklee füttern, benimmt sich das kleine Einhorn so gar nicht einhornmäßig. Es sagt einfach immer nur zu allem „Nein!“, sodass seine Familie es bald nur noch NEINhorn nennt. Eines Tages wird dem NEINhorn die gli-gla-glückliche, schniggelig-schnuggelige Zuckerwattewelt einfach zu viel. Also trabt es kurzerhand los – auf nach Nirgends, stets unter der Devise: um Himmels willen bloß kein Abenteuer erleben! Auf seinem Weg trifft es neue, ebenso eigensinnige Gefährt*innen – und plötzlich macht das Bockigsein "
   },
   {
    "title": "Everest: The Other Side",
    "slug": "everest-the-other-side-55890",
    "release": "2027-01-06",
    "poster": "https://media.pathe.ch/movie/alex/HO00005277/poster/lg/1/movie&uuid=A376029E-167B-409E-9ED3-537A1A4E81EB",
-   "backdrop": "https://media.pathe.ch/movie/mx/55890/lg/39/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/55890/lg/40/media",
    "duration": 110,
    "genres": [
     "Adventure"
@@ -2182,10 +1788,10 @@
    "age": "TBC",
    "url": "https://www.pathe.ch/de/films/everest-the-other-side-55890",
    "isNew": false,
-   "order": 85,
+   "order": 78,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "Plot unknown",
    "imdb_id": "tt38691481",
    "ext": {
     "imdb": "7.9",
@@ -2201,7 +1807,7 @@
    "slug": "fjord-54357",
    "release": "2027-01-07",
    "poster": "https://media.pathe.ch/movie/alex/HO00005107/poster/lg/2/movie&uuid=4279FB0C-EE1A-4C4E-A9CB-656A2A0C0AA1",
-   "backdrop": "https://media.pathe.ch/movie/mx/54357/lg/145/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/54357/lg/146/media",
    "duration": 146,
    "genres": [
     "Drama"
@@ -2219,10 +1825,10 @@
    "age": "14/16",
    "url": "https://www.pathe.ch/de/films/fjord-54357",
    "isNew": false,
-   "order": 88,
+   "order": 81,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "Ein abgelegenes Dorf an einem norwegischen Fjord: Hier wagt die tiefreligiöse rumänisch-norwegische Familie Gheorghiu einen Neuanfang. Schnell findet sie Anschluss, die Kinder freunden sich mit denen der Nachbarsfamilie an. Doch als Lehrkräfte bei der ältesten Tochter blaue Flecken entdecken, gerät die Familie ins Visier der Behörden. In einer Gesellschaft, in der das Kindeswohl oberste Priorität hat, prallen unterschiedliche Vorstellungen von Familie, Fürsorge und Verantwortung aufeinander.",
    "imdb_id": "tt35410859",
    "ext": {
     "imdb": "7.6",
@@ -2238,7 +1844,7 @@
    "slug": "werwulf-47290",
    "release": "2027-01-07",
    "poster": null,
-   "backdrop": "https://media.pathe.ch/movie/mx/47290/lg/70/media",
+   "backdrop": "https://media.pathe.ch/movie/mx/47290/lg/71/media",
    "duration": 120,
    "genres": [
     "Horror"
@@ -2254,10 +1860,10 @@
    "age": "TBC",
    "url": "https://www.pathe.ch/de/films/werwulf-47290",
    "isNew": false,
-   "order": 198,
+   "order": 189,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "WERWULF erzählt die unheilvolle Geschichte von Hingabe, Verdammnis und dem Bösen, das wir in uns tragen – unnachahmlich inszeniert von Ausnahmeregisseur Robert Eggers (The Witch, Der Leuchtturm, The Northman), mit Aaron Taylor-Johnson (Nosferatu), Lily-Rose Depp (Nosferatu) sowie Schauspiellegende Willem Dafoe (Der Leuchtturm).",
    "imdb_id": "tt35514120",
    "ext": {
     "imdb": null,
@@ -2266,72 +1872,6 @@
     "genre": "Horror",
     "director": "Robert Eggers",
     "runtime": "N/A"
-   }
-  },
-  {
-   "title": "Volshebnik Izumrudnogo Goroda",
-   "slug": "volshebnik-izumrudnogo-goroda-57272",
-   "release": "2027-01-10",
-   "poster": null,
-   "backdrop": null,
-   "duration": 120,
-   "genres": [
-    "Adventure"
-   ],
-   "directors": [
-    "Igor Voloshin"
-   ],
-   "cast": [],
-   "age": "0/0",
-   "url": "https://www.pathe.ch/de/films/volshebnik-izumrudnogo-goroda-57272",
-   "isNew": false,
-   "order": 196,
-   "formats": [],
-   "languages": [],
-   "synopsis": "",
-   "imdb_id": "tt32857206",
-   "ext": {
-    "imdb": null,
-    "rt": null,
-    "mc": null,
-    "genre": "Adventure, Family, Fantasy",
-    "director": "Igor Voloshin",
-    "runtime": "120 min"
-   }
-  },
-  {
-   "title": "L'adoption",
-   "slug": "l-adoption-55122",
-   "release": "2027-01-13",
-   "poster": null,
-   "backdrop": null,
-   "duration": 999,
-   "genres": [
-    "Adventure"
-   ],
-   "directors": [
-    "Ivan Calbérac"
-   ],
-   "cast": [
-    "François Damiens",
-    "André Dussollier",
-    "Jana Hamad"
-   ],
-   "age": "TBC",
-   "url": "https://www.pathe.ch/de/films/l-adoption-55122",
-   "isNew": false,
-   "order": 115,
-   "formats": [],
-   "languages": [],
-   "synopsis": "",
-   "imdb_id": "tt0077124",
-   "ext": {
-    "imdb": "5.5",
-    "rt": null,
-    "mc": null,
-    "genre": "Drama",
-    "director": "Marc Grunebaum",
-    "runtime": "92 min"
    }
   },
   {
@@ -2357,10 +1897,10 @@
    "age": "TBC",
    "url": "https://www.pathe.ch/de/films/lords-of-war-57022",
    "isNew": false,
-   "order": 130,
+   "order": 124,
    "formats": [],
    "languages": [],
-   "synopsis": "",
+   "synopsis": "Nicolas Cage reprises his role as Yuri Orlov, the world’s most notorious arms dealer, who discovers he has a son, a ruthless mercenary bent on surpassing his father by building a private army and exploiting America’s wars in the Middle East. Thrust into a deadly battle for legacy, their fierce rivalry is fueled by power, ambition, and betrayal - with the global arms trade hanging in the balance.",
    "imdb_id": "tt27706987",
    "ext": {
     "imdb": null,
@@ -2368,6 +1908,283 @@
     "mc": null,
     "genre": "Action, Crime, Thriller",
     "director": "Andrew Niccol",
+    "runtime": "N/A"
+   }
+  },
+  {
+   "title": "Viva",
+   "slug": "viva-55433",
+   "release": "2027-01-13",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005246/poster/lg/1/movie&uuid=58B884A4-3707-4461-9B3A-959B51BDD093",
+   "backdrop": null,
+   "duration": 113,
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Aina Clotet"
+   ],
+   "cast": [
+    "Aina Clotet",
+    "Naby Dakhli",
+    "Marc Soler",
+    "Guillermo Toledo",
+    "Lloll Bertrán"
+   ],
+   "age": "TBC",
+   "url": "https://www.pathe.ch/de/films/viva-55433",
+   "isNew": false,
+   "order": 187,
+   "formats": [],
+   "languages": [],
+   "synopsis": "",
+   "imdb_id": "tt4334482",
+   "ext": {
+    "imdb": "7.2",
+    "rt": "80%",
+    "mc": "69",
+    "genre": "Drama",
+    "director": "Paddy Breathnach",
+    "runtime": "100 min"
+   }
+  },
+  {
+   "title": "Die Jahre mit Dir",
+   "slug": "die-jahre-mit-dir-54821",
+   "release": "2027-01-14",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005174/poster/lg/1/movie&uuid=D95BB936-FE0C-4DD8-B809-C04E9453C448",
+   "backdrop": null,
+   "duration": 129,
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Caroline Link"
+   ],
+   "cast": [
+    "Jella Haase",
+    "Jannis Niewöhner"
+   ],
+   "age": "TBC",
+   "url": "https://www.pathe.ch/de/films/die-jahre-mit-dir-54821",
+   "isNew": false,
+   "order": 66,
+   "formats": [],
+   "languages": [],
+   "synopsis": "",
+   "imdb_id": "tt38095787",
+   "ext": {
+    "imdb": null,
+    "rt": null,
+    "mc": null,
+    "genre": "Drama",
+    "director": "Caroline Link",
+    "runtime": "N/A"
+   }
+  },
+  {
+   "title": "Goodfellas",
+   "slug": "goodfellas-56936",
+   "release": "2027-01-14",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005337/poster/lg/2/movie&uuid=C9A3C91F-521E-46C7-A5AE-20AE46FE067D",
+   "backdrop": "https://media.pathe.ch/movie/id/56936/backdrop/283974/lg/1/goodfellas-1990-still-1726071357845-1.jpg",
+   "duration": 145,
+   "genres": [
+    "Crime"
+   ],
+   "directors": [],
+   "cast": [],
+   "age": "16/16",
+   "url": "https://www.pathe.ch/de/films/goodfellas-56936",
+   "isNew": false,
+   "order": 90,
+   "formats": [],
+   "languages": [],
+   "synopsis": "",
+   "imdb_id": "tt0099685",
+   "ext": {
+    "imdb": "8.7",
+    "rt": "93%",
+    "mc": "92",
+    "genre": "Biography, Crime, Drama",
+    "director": "Martin Scorsese",
+    "runtime": "145 min"
+   }
+  },
+  {
+   "title": "Ink",
+   "slug": "ink-55018",
+   "release": "2027-01-14",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005201/poster/lg/1/movie&uuid=75BBAAE9-BCE6-4BA7-97BC-4715152DB89D",
+   "backdrop": null,
+   "duration": 116,
+   "genres": [
+    "Thriller"
+   ],
+   "directors": [
+    "Danny Boyle"
+   ],
+   "cast": [
+    "Claire Foy",
+    "Guy Pearce",
+    "Jack O’Connell",
+    "Blake Harrison",
+    "Patrick Kennedy"
+   ],
+   "age": "TBC",
+   "url": "https://www.pathe.ch/de/films/ink-55018",
+   "isNew": false,
+   "order": 95,
+   "formats": [],
+   "languages": [],
+   "synopsis": "",
+   "imdb_id": "tt37967547",
+   "ext": {
+    "imdb": "6.8",
+    "rt": null,
+    "mc": "79",
+    "genre": "Biography, Drama, Thriller",
+    "director": "Danny Boyle",
+    "runtime": "116 min"
+   }
+  },
+  {
+   "title": "Lawrence of Arabia",
+   "slug": "lawrence-of-arabia-56937",
+   "release": "2027-01-14",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005338/poster/lg/2/movie&uuid=AACD9373-85A9-4086-8704-12CD47A40875",
+   "backdrop": "https://media.pathe.ch/movie/id/56937/backdrop/283966/lg/1/lawrence-of-arabia-1962-still-1726071429569-58.jpg",
+   "duration": 228,
+   "genres": [
+    "Adventure"
+   ],
+   "directors": [],
+   "cast": [],
+   "age": "16/16",
+   "url": "https://www.pathe.ch/de/films/lawrence-of-arabia-56937",
+   "isNew": false,
+   "order": 113,
+   "formats": [],
+   "languages": [],
+   "synopsis": "",
+   "imdb_id": "tt0056172",
+   "ext": {
+    "imdb": "8.3",
+    "rt": "93%",
+    "mc": "100",
+    "genre": "Adventure, Biography, Drama",
+    "director": "David Lean",
+    "runtime": "227 min"
+   }
+  },
+  {
+   "title": "Viqueens - Die Wikingerprinzessin",
+   "slug": "viqueens-die-wikingerprinzessin-55121",
+   "release": "2027-01-14",
+   "poster": "https://media.pathe.ch/movie/alex/HO00005210/poster/lg/1/movie&uuid=D69AF25B-55B8-44C6-A60E-67FDC9A8C23F",
+   "backdrop": "https://media.pathe.ch/movie/mx/55121/lg/57/media",
+   "duration": 87,
+   "genres": [
+    "Animation"
+   ],
+   "directors": [
+    "Harald Zwart"
+   ],
+   "cast": [
+    "Rita Ora",
+    "Ella Purnell",
+    "Steve Speirs",
+    "Anton Lesser",
+    "Alan Carr"
+   ],
+   "age": "TBC",
+   "url": "https://www.pathe.ch/de/films/viqueens-die-wikingerprinzessin-55121",
+   "isNew": false,
+   "order": 185,
+   "formats": [],
+   "languages": [],
+   "synopsis": ""
+  },
+  {
+   "title": "Disney Junior Mitmachkino Januar 2027",
+   "slug": "disney-junior-mitmachkino-januar-2027-57294",
+   "release": "2027-01-16",
+   "poster": null,
+   "backdrop": null,
+   "duration": 60,
+   "genres": [
+    "Animation"
+   ],
+   "directors": [],
+   "cast": [],
+   "age": "TBC",
+   "url": "https://www.pathe.ch/de/films/disney-junior-mitmachkino-januar-2027-57294",
+   "isNew": false,
+   "order": 67,
+   "formats": [],
+   "languages": [],
+   "synopsis": ""
+  },
+  {
+   "title": "7h40 ce matin-là",
+   "slug": "7h40-ce-matin-la-56316",
+   "release": "2027-01-20",
+   "poster": null,
+   "backdrop": "https://media.pathe.ch/movie/mx/56316/lg/1/media",
+   "duration": 114,
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Nicole Garcia"
+   ],
+   "cast": [
+    "Théodore Pellerin",
+    "Artus ",
+    "Marion Cotillard"
+   ],
+   "age": "TBC",
+   "url": "https://www.pathe.ch/de/films/7h40-ce-matin-la-56316",
+   "isNew": false,
+   "order": 40,
+   "formats": [],
+   "languages": [],
+   "synopsis": ""
+  },
+  {
+   "title": "Le Faux Soir",
+   "slug": "le-faux-soir-56860",
+   "release": "2027-01-20",
+   "poster": null,
+   "backdrop": null,
+   "duration": 135,
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Michaël R. Roskam"
+   ],
+   "cast": [
+    "Karim Leklou",
+    "Mélanie Thierry",
+    "Mara Taquin",
+    "Julien Frison",
+    "François Damiens"
+   ],
+   "age": "TBC",
+   "url": "https://www.pathe.ch/de/films/le-faux-soir-56860",
+   "isNew": false,
+   "order": 115,
+   "formats": [],
+   "languages": [],
+   "synopsis": "",
+   "imdb_id": "tt26758789",
+   "ext": {
+    "imdb": null,
+    "rt": null,
+    "mc": null,
+    "genre": "Drama, History, War",
+    "director": "Michaël R. Roskam",
     "runtime": "N/A"
    }
   },
