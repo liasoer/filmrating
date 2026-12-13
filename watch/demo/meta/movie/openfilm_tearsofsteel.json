@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "id": "openfilm_tearsofsteel",
+  "type": "movie",
+  "name": "Tears of Steel",
+  "poster": "https://screenreview.ch/watch/demo/tearsofsteel.jpg",
+  "releaseInfo": "2012",
+  "runtime": "12 min",
+  "genres": [
+   "Science-Fiction"
+  ],
+  "description": "Eine Gruppe Wissenschaftler versucht in Amsterdam die Welt vor Robotern zu retten. Offener Kurzfilm der Blender Foundation (CC BY 3.0)."
+ }
+}

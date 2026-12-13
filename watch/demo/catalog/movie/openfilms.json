@@ -1,0 +1,29 @@
+{
+ "metas": [
+  {
+   "id": "openfilm_sintel",
+   "type": "movie",
+   "name": "Sintel",
+   "poster": "https://screenreview.ch/watch/demo/sintel.jpg",
+   "releaseInfo": "2010",
+   "runtime": "15 min",
+   "genres": [
+    "Animation",
+    "Fantasy"
+   ],
+   "description": "Ein Mädchen sucht ihren verschwundenen kleinen Drachen. Offener Kurzfilm der Blender Foundation (CC BY 3.0)."
+  },
+  {
+   "id": "openfilm_tearsofsteel",
+   "type": "movie",
+   "name": "Tears of Steel",
+   "poster": "https://screenreview.ch/watch/demo/tearsofsteel.jpg",
+   "releaseInfo": "2012",
+   "runtime": "12 min",
+   "genres": [
+    "Science-Fiction"
+   ],
+   "description": "Eine Gruppe Wissenschaftler versucht in Amsterdam die Welt vor Robotern zu retten. Offener Kurzfilm der Blender Foundation (CC BY 3.0)."
+  }
+ ]
+}

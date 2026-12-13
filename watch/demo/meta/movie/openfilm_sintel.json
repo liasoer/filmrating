@@ -1,0 +1,15 @@
+{
+ "meta": {
+  "id": "openfilm_sintel",
+  "type": "movie",
+  "name": "Sintel",
+  "poster": "https://screenreview.ch/watch/demo/sintel.jpg",
+  "releaseInfo": "2010",
+  "runtime": "15 min",
+  "genres": [
+   "Animation",
+   "Fantasy"
+  ],
+  "description": "Ein Mädchen sucht ihren verschwundenen kleinen Drachen. Offener Kurzfilm der Blender Foundation (CC BY 3.0)."
+ }
+}
