@@ -1,8 +1,8 @@
 {
  "id": "ch.screenreview.openfilms",
  "version": "1.0.0",
- "name": "Offene Filme",
- "description": "Frei lizenzierte Kurzfilme der Blender Foundation zum Ausprobieren von Screenwatch.",
+ "name": "Open Movies",
+ "description": "Freely licensed short films by the Blender Foundation for trying out Screenwatch.",
  "resources": [
   "catalog",
   "meta",
@@ -18,7 +18,7 @@
   {
    "type": "movie",
    "id": "openfilms",
-   "name": "Offene Filme"
+   "name": "Open Movies"
   }
  ]
 }
