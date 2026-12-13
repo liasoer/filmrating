@@ -55,6 +55,10 @@ h3{font-size:19px;font-weight:650;letter-spacing:-.01em}
 .search input::placeholder{color:var(--t3)}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
 .chips::-webkit-scrollbar{display:none}
+.chips.wrap{flex-wrap:wrap;overflow:visible}
+.paste{display:flex;gap:8px;position:relative;z-index:1}
+.paste input{flex:1;min-width:0}
+.paste .btn{flex:none;height:48px}
 .chip{flex:none;border:0;cursor:pointer;font:600 14px var(--f);padding:8px 15px;border-radius:999px;background:rgba(255,255,255,.08);color:var(--t2)}
 .chip.on{background:#fff;color:#000}
 
