@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:32+00:00",
+ "updated": "2026-12-13T19:00+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -158,8 +158,8 @@
     "History"
    ],
    "season": 4,
-   "latest": "2026-12-06",
-   "next": "2026-12-13",
+   "latest": "2026-12-13",
+   "next": "2026-12-20",
    "premiere": false,
    "isNew": false,
    "summary": "The American Gilded Age was a period of immense economic change, of huge fortunes made and lost, and the rise of disparity between old money and new.Against this backdrop of change, the story begins in 1882 — introducing young Marian Brook, the orphaned daughter of a Union general, who moves into the New York City home of her thoroughly old money aunts Agnes van Rhijn and Ada Brook. Accompanied by Peggy Scott, an accomplished African-American woman, Marian inadvertently becomes enmeshed in a social war between one of her aunts, a scion of the old money set, and her stupendously rich neighbors,",
@@ -195,7 +195,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Percy%20Jackson%20and%20the%20Olympians",
    "ext": {
     "kind": "series",
-    "tvm": 6.7,
+    "tvm": 6.6,
     "platform": "Disney+",
     "imdb": "7.0",
     "seasons": "3",
@@ -275,7 +275,7 @@
    "season": 2,
    "latest": "2026-12-09",
    "next": "2026-12-16",
-   "premiere": true,
+   "premiere": false,
    "isNew": false,
    "summary": "Bad Monkey tells the story of Andrew Yancy, a one-time detective demoted to restaurant inspector in Southern Florida. A severed arm found by a tourist out fishing pulls Yancy into the world of greed and corruption that decimates the land and environment in both Florida and the Bahamas. And yes, there's a monkey.",
    "url": "https://www.justwatch.com/ch/Suche?q=Bad%20Monkey",
@@ -313,39 +313,10 @@
     "tvm": 6.4,
     "platform": "Prime Video",
     "imdb": "7.5",
-    "seasons": "2",
+    "seasons": "3",
     "genre": "Drama, Romance"
    },
    "votes": 26984
-  },
-  {
-   "title": "Rivals",
-   "tvmaze_id": 64087,
-   "imdb_id": "tt21906238",
-   "platform": "Disney+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/627/1567849.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/627/1567849.jpg",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Romance"
-   ],
-   "season": 2,
-   "latest": "2026-12-02",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Rivals dives headfirst into the cut-throat world of independent television in 1986, where the shoulder pads are big and ambitions even bigger. In the fictional upper-class county of Rutshire, a long-standing rivalry between two powerful men is about to boil over: ex-Olympian, Member of Parliament, and notorious womaniser Rupert Campbell-Black, and his Rutshire neighbour Tony Baddingham, controller of the independent TV franchise Corinium Television. As tensions rise and rivalries deepen, there are spilled secrets, forged alliances, and snatched liaisons that draw wives, lovers, colleagues, fri",
-   "url": "https://www.justwatch.com/ch/Suche?q=Rivals",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.4,
-    "platform": "Disney+",
-    "imdb": "7.9",
-    "seasons": "3",
-    "genre": "Comedy, Drama"
-   },
-   "votes": 20815
   },
   {
    "title": "Stick",
@@ -374,34 +345,6 @@
     "genre": "Comedy, Sport"
    },
    "votes": 20316
-  },
-  {
-   "title": "All's Fair",
-   "tvmaze_id": 78300,
-   "imdb_id": "tt30291387",
-   "platform": "Hulu",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1625278.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/650/1625278.jpg",
-   "genres": [
-    "Drama",
-    "Legal"
-   ],
-   "season": 2,
-   "latest": "2026-12-02",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "A team of female divorce attorneys leave a male-dominated firm to open their own powerhouse practice. Fierce, brilliant, and emotionally complicated, they navigate high-stakes breakups, scandalous secrets, and shifting allegiances—both in the courtroom and within their own ranks. In a world where money talks and love is a battleground, these women don't just play the game—they change it.",
-   "url": "https://www.justwatch.com/ch/Suche?q=All%27s%20Fair",
-   "ext": {
-    "kind": "series",
-    "tvm": 4.7,
-    "platform": "Hulu",
-    "imdb": "3.7",
-    "seasons": "2",
-    "genre": "Comedy, Drama"
-   },
-   "votes": 12450
   },
   {
    "title": "Untold",
@@ -637,7 +580,7 @@
    "season": 9,
    "latest": "2026-12-09",
    "next": "2026-12-16",
-   "premiere": true,
+   "premiere": false,
    "isNew": false,
    "summary": "Every year the Royal Institute of British Architects looks for the best new home in Britain, and this time Grand Designs is along for the ride.",
    "url": "https://www.justwatch.com/ch/Suche?q=Grand%20Designs%3A%20House%20of%20the%20Year",
@@ -662,8 +605,8 @@
     "Nature"
    ],
    "season": 38,
-   "latest": "2026-12-06",
-   "next": "2026-12-13",
+   "latest": "2026-12-13",
+   "next": "2026-12-20",
    "premiere": false,
    "isNew": false,
    "summary": "The people, places and stories making news in the British countryside.",
@@ -677,34 +620,6 @@
     "genre": "Documentary"
    },
    "votes": 173
-  },
-  {
-   "title": "World War II: Behind Enemy Lines",
-   "tvmaze_id": 96176,
-   "imdb_id": "tt50986405",
-   "platform": "Netflix",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635481.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635481.jpg",
-   "genres": [
-    "War",
-    "History"
-   ],
-   "season": 1,
-   "latest": "2026-12-02",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "Witness one US Army unit's battles, bravery and covert missions from D-Day to V-E Day in never-before-seen restored footage and rare firsthand accounts.",
-   "url": "https://www.justwatch.com/ch/Suche?q=World%20War%20II%3A%20Behind%20Enemy%20Lines",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Netflix",
-    "imdb": "7.5",
-    "seasons": "1",
-    "genre": "Documentary, History, War"
-   },
-   "votes": 138
   },
   {
    "title": "Top Guns: Inside the RAF",
@@ -767,8 +682,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626658.jpg",
    "genres": [],
    "season": 1,
-   "latest": "2026-12-06",
-   "next": "2026-12-13",
+   "latest": "2026-12-13",
+   "next": "2026-12-20",
    "premiere": false,
    "isNew": true,
    "summary": "Through elaborate schemes and pranks, Oobah Butler gets one over on the world's biggest industries and most powerful institutions.",
@@ -886,7 +801,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
    "ext": {
     "kind": "series",
-    "tvm": 5.4,
+    "tvm": 5.2,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -915,7 +830,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Honey",
    "ext": {
     "kind": "series",
-    "tvm": 5,
+    "tvm": 5.1,
     "platform": "BBC",
     "imdb": null,
     "seasons": "1",
@@ -1114,8 +1029,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1643273.jpg",
    "genres": [],
    "season": 1,
-   "latest": null,
-   "next": "2026-12-13",
+   "latest": "2026-12-13",
+   "next": "2026-12-19",
    "premiere": true,
    "isNew": true,
    "summary": "Beat the crowds. With wonderful seasonal food and drink, breathtaking scenery, local crafts and twinkling lights, these are the Christmas markets off the beaten path.",
@@ -1186,10 +1101,10 @@
   {
    "title": "Frisco King",
    "tvmaze_id": 85216,
-   "imdb_id": null,
+   "imdb_id": "tt37196475",
    "platform": "Paramount+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1616200.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/646/1616200.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644215.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644215.jpg",
    "genres": [
     "Drama",
     "Comedy",
@@ -1205,7 +1120,10 @@
    "ext": {
     "kind": "series",
     "tvm": null,
-    "platform": "Paramount+"
+    "platform": "Paramount+",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Crime, Drama"
    },
    "votes": 0
   },
