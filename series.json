@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:00+00:00",
+ "updated": "2026-12-14T20:45+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -59,6 +59,35 @@
     "genre": "Crime, Drama, Mystery"
    },
    "votes": 163193
+  },
+  {
+   "title": "Emily in Paris",
+   "tvmaze_id": 41632,
+   "imdb_id": "tt8962124",
+   "platform": "Netflix",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630937.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630937.jpg",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Romance"
+   ],
+   "season": 6,
+   "latest": null,
+   "next": "2026-12-24",
+   "premiere": true,
+   "isNew": false,
+   "summary": "After landing her dream job in Paris, Chicago marketing exec Emily Cooper embraces her adventurous new life while juggling work, friends and romance.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Emily%20in%20Paris",
+   "ext": {
+    "kind": "series",
+    "tvm": 6.9,
+    "platform": "Netflix",
+    "imdb": "6.8",
+    "seasons": "6",
+    "genre": "Comedy, Drama, Romance"
+   },
+   "votes": 145198
   },
   {
    "title": "Tulsa King",
@@ -223,7 +252,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Devil%27s%20Hour",
    "ext": {
     "kind": "series",
-    "tvm": 6.7,
+    "tvm": 6.8,
     "platform": "Prime Video",
     "imdb": "7.6",
     "seasons": "3",
@@ -432,6 +461,34 @@
    "votes": 8524
   },
   {
+   "title": "Hope Street",
+   "tvmaze_id": 57165,
+   "imdb_id": "tt14354984",
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644775.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644775.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "season": 5,
+   "latest": "2026-12-14",
+   "next": null,
+   "premiere": false,
+   "isNew": false,
+   "summary": "The series is set in the fictional town of Port Devine on the Northern Ireland coast and will focus on Port Devine's police department – and the mysterious arrival of English Detective Constable Alimah Kahn, the first Muslim police officer in the town's history. The character-led series combines a long-running serial narrative with self-contained crime stories in each episode.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Hope%20Street",
+   "ext": {
+    "kind": "series",
+    "tvm": 5.9,
+    "platform": "BBC",
+    "imdb": "6.7",
+    "seasons": "3",
+    "genre": "Crime, Drama, Thriller"
+   },
+   "votes": 3472
+  },
+  {
    "title": "It's Florida, Man",
    "tvmaze_id": 80035,
    "imdb_id": "tt33745056",
@@ -512,6 +569,33 @@
     "genre": "Crime, Drama, Romance"
    },
    "votes": 1555
+  },
+  {
+   "title": "CoComelon Lane",
+   "tvmaze_id": 71580,
+   "imdb_id": "tt15040002",
+   "platform": "Netflix",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/483/1208620.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/483/1208620.jpg",
+   "genres": [
+    "Children"
+   ],
+   "season": 8,
+   "latest": "2026-12-14",
+   "next": null,
+   "premiere": true,
+   "isNew": false,
+   "summary": "Join your favorite \"CoComelon\" characters on imaginative adventures as they explore feelings — and the world around them — in this story-driven series.",
+   "url": "https://www.justwatch.com/ch/Suche?q=CoComelon%20Lane",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Netflix",
+    "imdb": "3.0",
+    "seasons": "6",
+    "genre": "Animation, Comedy, Family"
+   },
+   "votes": 1113
   },
   {
    "title": "24 Hours in Police Custody",
@@ -630,8 +714,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/586/1467307.jpg",
    "genres": [],
    "season": 3,
-   "latest": "2026-12-07",
-   "next": "2026-12-14",
+   "latest": "2026-12-14",
+   "next": "2026-12-21",
    "premiere": false,
    "isNew": false,
    "summary": "At a time of increased global tension, this new series has unprecedented access to the fighter jets, war planes and service personnel at RAF Lossiemouth.",
@@ -657,8 +741,8 @@
     "Sports"
    ],
    "season": 3,
-   "latest": null,
-   "next": "2026-12-14",
+   "latest": "2026-12-14",
+   "next": null,
    "premiere": true,
    "isNew": false,
    "summary": "Here Come the Irish documents life on and off the field of the legendary University of Notre Dame Fighting Irish football team through exclusive behind-the-scenes footage and interviews with those closest to the program.",
@@ -697,59 +781,6 @@
     "genre": "Comedy, Reality-TV"
    },
    "votes": 8
-  },
-  {
-   "title": "Pride and Prejudice",
-   "tvmaze_id": 84008,
-   "imdb_id": "tt36475261",
-   "platform": "Netflix",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/641/1604172.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604172.jpg",
-   "genres": [
-    "Drama",
-    "Romance",
-    "History"
-   ],
-   "season": 1,
-   "latest": "2026-12-03",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "The adaptation will hew closely to the original text, reuniting existing fans with the timeless novel, while also introducing a new generation to Austen.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Pride%20and%20Prejudice",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.6,
-    "platform": "Netflix",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Drama, Romance"
-   },
-   "votes": 0
-  },
-  {
-   "title": "My Favorite Murder",
-   "tvmaze_id": 95765,
-   "imdb_id": null,
-   "platform": "HBO Max",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635845.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635845.jpg",
-   "genres": [
-    "Crime"
-   ],
-   "season": 1,
-   "latest": "2026-12-10",
-   "next": "2026-12-17",
-   "premiere": true,
-   "isNew": true,
-   "summary": "My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.",
-   "url": "https://www.justwatch.com/ch/Suche?q=My%20Favorite%20Murder",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "HBO Max"
-   },
-   "votes": 0
   },
   {
    "title": "Nocturne",
@@ -972,6 +1003,30 @@
    "votes": 0
   },
   {
+   "title": "My Favorite Murder",
+   "tvmaze_id": 95765,
+   "imdb_id": null,
+   "platform": "HBO Max",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635845.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635845.jpg",
+   "genres": [
+    "Crime"
+   ],
+   "season": 1,
+   "latest": "2026-12-10",
+   "next": "2026-12-17",
+   "premiere": false,
+   "isNew": true,
+   "summary": "My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.",
+   "url": "https://www.justwatch.com/ch/Suche?q=My%20Favorite%20Murder",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "HBO Max"
+   },
+   "votes": 0
+  },
+  {
    "title": "Timberlake",
    "tvmaze_id": 95928,
    "imdb_id": "tt52101992",
@@ -1039,6 +1094,58 @@
     "kind": "series",
     "tvm": null,
     "platform": "Channel 4"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Tuff Pom",
+   "tvmaze_id": 96077,
+   "imdb_id": null,
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634321.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634321.jpg",
+   "genres": [
+    "Comedy",
+    "Children",
+    "Family"
+   ],
+   "season": 1,
+   "latest": "2026-12-14",
+   "next": null,
+   "premiere": false,
+   "isNew": true,
+   "summary": "Goofy, upbeat, animated comedy about two Pomeranian brothers, Tuff Pom and Pompeii.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Tuff%20Pom",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "BBC"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Sunshine Girls",
+   "tvmaze_id": 93570,
+   "imdb_id": "tt44230388",
+   "platform": "Netflix",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644727.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644727.jpg",
+   "genres": [
+    "Drama",
+    "Family",
+    "Romance"
+   ],
+   "season": 1,
+   "latest": null,
+   "next": "2026-12-15",
+   "premiere": true,
+   "isNew": true,
+   "summary": "Valley Hills is a perfectly nice California suburb… unless you're like Olivia,  who has lived in New York City her whole life. When her parents split up, Olivia is suddenly the new kid at Valley High, where she meets horse girl Taylor and influencer Riley. Freshman year comes at them fast, with false starts, first kisses, and family drama — but together these unlikely best friends will find their place in the sun.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Sunshine%20Girls",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Netflix"
    },
    "votes": 0
   },
@@ -1132,8 +1239,8 @@
    "tvmaze_id": 95766,
    "imdb_id": "tt38935871",
    "platform": "Netflix",
-   "poster": "https://m.media-amazon.com/images/M/MV5BMDdhM2M3MzAtMGYzNC00NzMzLTgwYzctNmMyMzYzYjIzN2ZjXkEyXkFqcGc@._V1_CR1494,974,2736,4103_QL75_UX280_CR0,24,280,280_.jpg",
-   "poster_l": "https://m.media-amazon.com/images/M/MV5BMDdhM2M3MzAtMGYzNC00NzMzLTgwYzctNmMyMzYzYjIzN2ZjXkEyXkFqcGc@._V1_CR1494,974,2736,4103_QL75_UX280_CR0,24,280,280_.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644737.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644737.jpg",
    "genres": [
     "Comedy"
    ],
