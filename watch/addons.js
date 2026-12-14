@@ -19,11 +19,13 @@ const SW = {
 
 // Liste der Addons. manifest = direkt installierbar, configure = zuerst einrichten
 const ADDONS = [
+  { name: "Real-Debrid", cat: ["Quellen"], essential: 1, logo: "https://fcdn.real-debrid.com/0840/favicons/apple-touch-icon-180x180.png", link: "https://real-debrid.com", linkLabel: "Konto erstellen", guide: true,
+    text: "Debrid-Dienst für schnelle Streams in voller Qualität. Konto anlegen, dann mit Torrentio verbinden, die Anleitung zeigt jeden Schritt." },
   { name: "AIOStreams", cat: ["Quellen", "Empfohlen"], badge: "Empfohlen", configure: "https://aiostreams.elfhosted.com/configure",
     text: "Fasst viele Quellen-Addons in einem zusammen, mit Filtern nach Qualität, Sprache und Grösse. Funktioniert mit allen gängigen Debrid-Diensten." },
-  { name: "Cinemeta", cat: ["Metadaten"], badge: "Pflicht", manifest: "https://v3-cinemeta.strem.io/manifest.json",
+  { name: "Cinemeta", cat: ["Metadaten"], badge: "Pflicht", essential: 3, manifest: "https://v3-cinemeta.strem.io/manifest.json",
     text: "Titel, Poster, Beschreibungen und Folgenlisten. Ist in Screenwatch schon installiert." },
-  { name: "Torrentio", cat: ["Quellen"], badge: "Beliebt", manifest: "https://torrentio.strem.fun/manifest.json", configure: "https://torrentio.strem.fun/configure", guide: true,
+  { name: "Torrentio", cat: ["Quellen"], badge: "Beliebt", essential: 2, manifest: "https://torrentio.strem.fun/manifest.json", configure: "https://torrentio.strem.fun/configure", guide: true,
     text: "Die bekannteste Quelle. Mit Real-Debrid oder AllDebrid direkt streamen. Am einfachsten über die Anleitung einrichten." },
   { name: "IMDb Catalogs", cat: ["Kataloge"], manifest: "https://1fe84bc728af-imdb-catalogs.baby-beamup.club/manifest.json",
     text: "Top 250, beliebte Filme und Serien und weitere Listen von IMDb für die Startseite." },
@@ -54,5 +56,7 @@ const ADDONS = [
   { name: "Peerflix", cat: ["Quellen"], manifest: "https://peerflix.mov/manifest.json", configure: "https://config.peerflix.mov/",
     text: "Quellen mit Schwerpunkt auf spanischen und mehrsprachigen Titeln, mit Debrid-Unterstützung." },
   { name: "Rotten Tomatoes", cat: ["Kataloge"], manifest: "https://7a82163c306e-rottentomatoes.baby-beamup.club/manifest.json", configure: "https://7a82163c306e-rottentomatoes.baby-beamup.club/configure",
-    text: "Kataloge mit den bestbewerteten Filmen und Serien von Rotten Tomatoes." }
+    text: "Kataloge mit den bestbewerteten Filmen und Serien von Rotten Tomatoes." },
+  { name: "Screenreview", cat: ["Empfohlen"], essential: 4, logo: "../icon.png", link: "https://apps.apple.com/app/id6836321502", linkLabel: "Laden",
+    text: "Die Schwester-App: Filme und Serien bewerten, Merkliste und Serienstand. Screenwatch zeigt deine Merkliste und meldet fertig geschaute Folgen." }
 ];

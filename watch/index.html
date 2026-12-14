@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark"><meta name="theme-color" content="#000000">
 <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 <title>Screenwatch · Addons</title>
 <meta name="description" content="Addons für Screenwatch: Quellen, Kataloge und Untertitel mit einem Tipp installieren.">
 <meta property="og:title" content="Screenwatch Addons"><meta property="og:image" content="https://screenreview.ch/watch/icon.png">
@@ -20,6 +20,16 @@
     <p class="lede">Quellen, Kataloge und Untertitel für Screenwatch. Öffne diese Seite auf dem iPhone und tippe auf «Installieren», Screenwatch übernimmt den Rest.</p>
   </section>
 
+  <section class="sec first">
+    <span class="cap">Essentials</span>
+    <p class="sub">Damit läuft Screenwatch: Real-Debrid mit Torrentio für die Quellen, Cinemeta für Titel und Poster, Screenreview für Bewertungen und Merkliste.</p>
+    <div class="grid" id="ess"></div>
+  </section>
+
+  <section class="sec">
+    <span class="cap">Fortgeschritten</span>
+    <p class="sub">Weitere Quellen, Kataloge und Untertitel, wenn du mehr willst.</p>
+  </section>
   <div class="tools">
     <div class="search glass">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="color:var(--t3)"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -48,7 +58,7 @@
   © 2026 Screenreview · lian
 </div></footer>
 
-<script src="addons.js?v=1"></script>
+<script src="addons.js?v=2"></script>
 <script>
 const cats = ["Alle", "Empfohlen", "Quellen", "Kataloge", "Metadaten", "Untertitel"];
 let cat = "Alle";
@@ -68,7 +78,10 @@ const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&
 function card(a, i) {
   const needsSetup = !!a.configure && !a.guide;
   const acts = [];
-  if (a.guide) acts.push(`<a class="btn main" href="anleitung.html">Einrichten</a>`);
+  if (a.link) acts.push(`<a class="btn main" href="${a.link}" target="_blank" rel="noopener">${a.linkLabel}</a>`);
+  if (a.guide && a.link) acts.push(`<a class="btn" href="anleitung.html">Anleitung</a>`);
+  else if (a.guide) acts.push(`<a class="btn main" href="anleitung.html">Einrichten</a>`);
+  else if (a.link) {}
   else if (needsSetup) acts.push(`<a class="btn main" href="${a.configure}" target="_blank" rel="noopener">Einrichten</a>`);
   else acts.push(`<button class="btn main" onclick="SW.install(ADDONS[${i}].manifest)">Installieren</button>`);
   if (a.manifest) acts.push(`<button class="btn" onclick="SW.copy(ADDONS[${i}].manifest)">Kopieren</button>`);
@@ -84,7 +97,7 @@ function card(a, i) {
 
 function render() {
   const term = q.value.trim().toLowerCase();
-  const list = ADDONS.map((a, i) => [a, i]).filter(([a]) =>
+  const list = ADDONS.map((a, i) => [a, i]).filter(([a]) => !a.essential &&
     (cat === "Alle" || a.cat.includes(cat)) &&
     (!term || (a.name + " " + a.text + " " + a.cat.join(" ")).toLowerCase().includes(term)));
   grid.innerHTML = list.map(([a, i]) => card(a, i)).join("");
@@ -96,9 +109,9 @@ function render() {
 const logos = {};
 async function logo(a, i) {
   const el = document.getElementById("logo" + i);
-  if (!a.manifest || !el) return;
+  if (!el || !(a.manifest || a.logo)) return;
   if (!(i in logos)) {
-    logos[i] = fetch(a.manifest).then(r => r.json()).then(m => m.logo || m.icon || null).catch(() => null);
+    logos[i] = a.logo ? Promise.resolve(a.logo) : fetch(a.manifest).then(r => r.json()).then(m => m.logo || m.icon || null).catch(() => null);
   }
   const src = await logos[i];
   if (!src) return;
@@ -112,6 +125,10 @@ function installOwn() {
   if (!/^(https?|stremio):\/\/.+/.test(v)) { SW.toast("Bitte eine Adresse mit https:// eingeben"); return; }
   SW.install(v);
 }
+// Essentials oben, in fester Reihenfolge
+const ess = ADDONS.map((a, i) => [a, i]).filter(([a]) => a.essential).sort((x, y) => x[0].essential - y[0].essential);
+document.getElementById("ess").innerHTML = ess.map(([a, i]) => card(a, i)).join("");
+ess.forEach(([a, i]) => logo(a, i));
 render();
 </script>
 </body></html>
