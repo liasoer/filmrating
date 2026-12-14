@@ -1,160 +1,160 @@
 <!doctype html>
-<html lang="de"><head>
+<html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark"><meta name="theme-color" content="#000000">
 <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css?v=1">
-<title>Screenwatch · Anleitung</title>
-<meta name="description" content="Screenwatch in drei Schritten einrichten: Kataloge, Quellen mit Real-Debrid oder AllDebrid, fertig.">
+<title>Screenwatch · Guide</title>
+<meta name="description" content="Set up Screenwatch in three steps: catalogs, sources with Real-Debrid or AllDebrid, done.">
 </head><body>
 <header class="top"><div class="wrap">
   <a class="brand" href="./"><img src="icon.png" alt=""><span>Screenwatch</span></a>
-  <nav class="tabs"><a href="./">Addons</a><a class="on" href="anleitung.html">Anleitung</a></nav>
+  <nav class="tabs"><a href="./">Addons</a><a class="on" href="anleitung.html">Guide</a></nav>
 </div></header>
 
 <main class="wrap">
   <section class="hero">
     <img class="icon" src="icon.png" alt="Screenwatch">
-    <h1>Anleitung</h1>
-    <p class="lede">In drei Schritten bereit zum Schauen. Öffne diese Seite auf dem iPhone, auf dem Screenwatch installiert ist.</p>
+    <h1>Guide</h1>
+    <p class="lede">Ready to watch in three steps. Open this page on the iPhone that has Screenwatch installed.</p>
   </section>
 
   <div class="tools"><div class="chips" id="modes">
-    <button class="chip on" data-m="quick">Schnellstart</button>
-    <button class="chip" data-m="adv">Erweitert</button>
-    <button class="chip" data-m="faq">Fragen</button>
+    <button class="chip on" data-m="quick">Quick start</button>
+    <button class="chip" data-m="adv">Advanced</button>
+    <button class="chip" data-m="faq">FAQ</button>
   </div></div>
 
   <!-- Schnellstart -->
   <section id="quick">
     <div class="steps">
-      <div class="step on" data-s="1"><b>1</b><span>Kataloge</span></div>
-      <div class="step" data-s="2"><b>2</b><span>Quellen</span></div>
-      <div class="step" data-s="3"><b>3</b><span>Fertig</span></div>
+      <div class="step on" data-s="1"><b>1</b><span>Catalogs</span></div>
+      <div class="step" data-s="2"><b>2</b><span>Sources</span></div>
+      <div class="step" data-s="3"><b>3</b><span>Done</span></div>
     </div>
 
     <div class="glass panel" id="s1">
-      <h2>Schritt 1: Kataloge</h2>
-      <p>Cinemeta liefert Titel, Poster und Folgenlisten. Es ist in Screenwatch schon dabei. Tippe trotzdem auf den Knopf, falls du es entfernt hast, oder gehe direkt weiter.</p>
+      <h2>Step 1: Catalogs</h2>
+      <p>Cinemeta provides titles, posters and episode lists. It comes with Screenwatch. Tap the button if you removed it, or just continue.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <button class="btn main big" onclick="SW.install('https://v3-cinemeta.strem.io/manifest.json');later(2)">Cinemeta installieren</button>
-        <button class="btn big" onclick="go(2)">Weiter</button>
+        <button class="btn main big" onclick="SW.install('https://v3-cinemeta.strem.io/manifest.json');later(2)">Install Cinemeta</button>
+        <button class="btn big" onclick="go(2)">Continue</button>
       </div>
     </div>
 
     <div class="glass panel hidden" id="s2">
-      <h2>Schritt 2: Quellen mit Torrentio</h2>
-      <p>Damit Screenwatch etwas abspielen kann, braucht es einen Debrid-Dienst. Füge den API-Schlüssel von Real-Debrid oder AllDebrid ein. Der Schlüssel bleibt auf deinem Gerät und wird nur an Torrentio weitergegeben.</p>
-      <div class="field"><label for="rd">Real-Debrid API-Schlüssel</label>
-        <div class="paste"><input id="rd" type="text" inputmode="text" placeholder="Schlüssel einfügen" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
-        <button class="btn" type="button" onclick="paste('rd')">Einfügen</button></div></div>
-      <p class="hint"><a href="https://real-debrid.com/apitoken" target="_blank" rel="noopener">Schlüssel bei Real-Debrid holen</a> (vorher dort anmelden)</p>
-      <button class="btn main big" onclick="torrentio('realdebrid','rd')">Mit Real-Debrid installieren</button>
-      <div class="or">oder</div>
-      <div class="field"><label for="ad">AllDebrid API-Schlüssel</label>
-        <div class="paste"><input id="ad" type="text" inputmode="text" placeholder="Schlüssel einfügen" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
-        <button class="btn" type="button" onclick="paste('ad')">Einfügen</button></div></div>
-      <p class="hint"><a href="https://alldebrid.com/apikeys" target="_blank" rel="noopener">Schlüssel bei AllDebrid holen</a> (vorher dort anmelden)</p>
-      <button class="btn main big" onclick="torrentio('alldebrid','ad')">Mit AllDebrid installieren</button>
+      <h2>Step 2: Sources with Torrentio</h2>
+      <p>To play anything, Screenwatch needs a debrid service. Paste your Real-Debrid or AllDebrid API key. The key stays on your device and is only passed on to Torrentio.</p>
+      <div class="field"><label for="rd">Real-Debrid API key</label>
+        <div class="paste"><input id="rd" type="text" inputmode="text" placeholder="Paste key" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+        <button class="btn" type="button" onclick="paste('rd')">Paste</button></div></div>
+      <p class="hint"><a href="https://real-debrid.com/apitoken" target="_blank" rel="noopener">Get your key from Real-Debrid</a> (sign in there first)</p>
+      <button class="btn main big" onclick="torrentio('realdebrid','rd')">Install with Real-Debrid</button>
+      <div class="or">or</div>
+      <div class="field"><label for="ad">AllDebrid API key</label>
+        <div class="paste"><input id="ad" type="text" inputmode="text" placeholder="Paste key" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+        <button class="btn" type="button" onclick="paste('ad')">Paste</button></div></div>
+      <p class="hint"><a href="https://alldebrid.com/apikeys" target="_blank" rel="noopener">Get your key from AllDebrid</a> (sign in there first)</p>
+      <button class="btn main big" onclick="torrentio('alldebrid','ad')">Install with AllDebrid</button>
     </div>
 
     <div class="glass panel hidden" id="s3">
-      <h2>Fertig</h2>
-      <p>Kataloge und Quellen sind installiert. Öffne einen Film oder eine Serie in Screenwatch, unter «Quellen» erscheinen jetzt die Streams. Weitere Kataloge und Untertitel findest du bei den <a href="./">Addons</a>.</p>
-      <button class="btn big" onclick="reset()">Von vorne beginnen</button>
+      <h2>Done</h2>
+      <p>Catalogs and sources are installed. Open a movie or series in Screenwatch, the streams now show up under “Sources”. More catalogs and subtitles are on the <a href="./">Addons</a> page.</p>
+      <button class="btn big" onclick="reset()">Start over</button>
     </div>
   </section>
 
   <!-- Erweitert -->
   <section id="adv" class="hidden">
     <div class="glass panel">
-      <h2>Torrentio genauer einstellen</h2>
-      <p>Wähle die Sprachen, die zuerst angezeigt werden sollen. Englisch ist immer dabei.</p>
-      <div class="field"><label>Debrid-Dienst</label></div>
+      <h2>Fine-tune Torrentio</h2>
+      <p>Choose the languages to show first. English is always included.</p>
+      <div class="field"><label>Debrid service</label></div>
       <div class="chips wrap" id="svc" style="margin:-4px 0 18px">
         <button class="chip on" data-v="realdebrid">Real-Debrid</button>
         <button class="chip" data-v="alldebrid">AllDebrid</button>
         <button class="chip" data-v="premiumize">Premiumize</button>
         <button class="chip" data-v="torbox">TorBox</button>
       </div>
-      <div class="field"><label for="key">API-Schlüssel</label>
-        <div class="paste"><input id="key" type="text" inputmode="text" placeholder="Schlüssel einfügen" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
-        <button class="btn" type="button" onclick="paste('key')">Einfügen</button></div></div>
-      <div class="field"><label>Bevorzugte Sprachen</label></div>
+      <div class="field"><label for="key">API key</label>
+        <div class="paste"><input id="key" type="text" inputmode="text" placeholder="Paste key" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+        <button class="btn" type="button" onclick="paste('key')">Paste</button></div></div>
+      <div class="field"><label>Preferred languages</label></div>
       <div class="langs">
-        <label><input type="checkbox" class="lang" value="german" checked> Deutsch</label>
-        <label><input type="checkbox" class="lang" value="french"> Französisch</label>
-        <label><input type="checkbox" class="lang" value="italian"> Italienisch</label>
-        <label><input type="checkbox" class="lang" value="spanish"> Spanisch</label>
+        <label><input type="checkbox" class="lang" value="german" checked> German</label>
+        <label><input type="checkbox" class="lang" value="french"> French</label>
+        <label><input type="checkbox" class="lang" value="italian"> Italian</label>
+        <label><input type="checkbox" class="lang" value="spanish"> Spanish</label>
         <label><input type="checkbox" class="lang" value="latino"> Latino</label>
-        <label><input type="checkbox" class="lang" value="portuguese"> Portugiesisch</label>
-        <label><input type="checkbox" class="lang" value="dutch"> Niederländisch</label>
-        <label><input type="checkbox" class="lang" value="polish"> Polnisch</label>
-        <label><input type="checkbox" class="lang" value="czech"> Tschechisch</label>
-        <label><input type="checkbox" class="lang" value="hungarian"> Ungarisch</label>
-        <label><input type="checkbox" class="lang" value="romanian"> Rumänisch</label>
-        <label><input type="checkbox" class="lang" value="croatian"> Kroatisch</label>
-        <label><input type="checkbox" class="lang" value="serbian"> Serbisch</label>
-        <label><input type="checkbox" class="lang" value="greek"> Griechisch</label>
-        <label><input type="checkbox" class="lang" value="turkish"> Türkisch</label>
-        <label><input type="checkbox" class="lang" value="russian"> Russisch</label>
-        <label><input type="checkbox" class="lang" value="ukrainian"> Ukrainisch</label>
-        <label><input type="checkbox" class="lang" value="swedish"> Schwedisch</label>
-        <label><input type="checkbox" class="lang" value="danish"> Dänisch</label>
-        <label><input type="checkbox" class="lang" value="norwegian"> Norwegisch</label>
-        <label><input type="checkbox" class="lang" value="finnish"> Finnisch</label>
-        <label><input type="checkbox" class="lang" value="arabic"> Arabisch</label>
-        <label><input type="checkbox" class="lang" value="hebrew"> Hebräisch</label>
-        <label><input type="checkbox" class="lang" value="persian"> Persisch</label>
+        <label><input type="checkbox" class="lang" value="portuguese"> Portuguese</label>
+        <label><input type="checkbox" class="lang" value="dutch"> Dutch</label>
+        <label><input type="checkbox" class="lang" value="polish"> Polish</label>
+        <label><input type="checkbox" class="lang" value="czech"> Czech</label>
+        <label><input type="checkbox" class="lang" value="hungarian"> Hungarian</label>
+        <label><input type="checkbox" class="lang" value="romanian"> Romanian</label>
+        <label><input type="checkbox" class="lang" value="croatian"> Croatian</label>
+        <label><input type="checkbox" class="lang" value="serbian"> Serbian</label>
+        <label><input type="checkbox" class="lang" value="greek"> Greek</label>
+        <label><input type="checkbox" class="lang" value="turkish"> Turkish</label>
+        <label><input type="checkbox" class="lang" value="russian"> Russian</label>
+        <label><input type="checkbox" class="lang" value="ukrainian"> Ukrainian</label>
+        <label><input type="checkbox" class="lang" value="swedish"> Swedish</label>
+        <label><input type="checkbox" class="lang" value="danish"> Danish</label>
+        <label><input type="checkbox" class="lang" value="norwegian"> Norwegian</label>
+        <label><input type="checkbox" class="lang" value="finnish"> Finnish</label>
+        <label><input type="checkbox" class="lang" value="arabic"> Arabic</label>
+        <label><input type="checkbox" class="lang" value="hebrew"> Hebrew</label>
+        <label><input type="checkbox" class="lang" value="persian"> Persian</label>
         <label><input type="checkbox" class="lang" value="hindi"> Hindi</label>
-        <label><input type="checkbox" class="lang" value="japanese"> Japanisch</label>
-        <label><input type="checkbox" class="lang" value="korean"> Koreanisch</label>
-        <label><input type="checkbox" class="lang" value="chinese"> Chinesisch</label>
+        <label><input type="checkbox" class="lang" value="japanese"> Japanese</label>
+        <label><input type="checkbox" class="lang" value="korean"> Korean</label>
+        <label><input type="checkbox" class="lang" value="chinese"> Chinese</label>
         <label><input type="checkbox" class="lang" value="thai"> Thai</label>
-        <label><input type="checkbox" class="lang" value="vietnamese"> Vietnamesisch</label>
+        <label><input type="checkbox" class="lang" value="vietnamese"> Vietnamese</label>
       </div>
-      <div class="field"><label>Sortierung</label></div>
+      <div class="field"><label>Sorting</label></div>
       <div class="chips" id="sort" style="margin:-4px 0 22px">
-        <button class="chip on" data-v="quality">Qualität</button>
-        <button class="chip" data-v="qualitysize">Qualität, dann Grösse</button>
-        <button class="chip" data-v="seeders">Seeder</button>
-        <button class="chip" data-v="size">Grösse</button>
+        <button class="chip on" data-v="quality">Quality</button>
+        <button class="chip" data-v="qualitysize">Quality, then size</button>
+        <button class="chip" data-v="seeders">Seeders</button>
+        <button class="chip" data-v="size">Size</button>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <button class="btn main big" onclick="advanced(false)">In Screenwatch installieren</button>
-        <button class="btn big" onclick="advanced(true)">Adresse kopieren</button>
+        <button class="btn main big" onclick="advanced(false)">Install in Screenwatch</button>
+        <button class="btn big" onclick="advanced(true)">Copy address</button>
       </div>
     </div>
   </section>
 
   <!-- Fragen -->
   <section id="faq" class="hidden faq">
-    <details class="glass" open><summary>Was ist Screenwatch?</summary>
-      <p>Screenwatch ist der Player zu Screenreview. Du suchst Filme und Serien, spielst sie mit Addons ab und bewertest sie danach in Screenreview. Was du schaust, erscheint dort unter «Noch zu bewerten».</p></details>
-    <details class="glass"><summary>Brauche ich einen Debrid-Dienst?</summary>
-      <p>Für Quellen wie Torrentio, Comet oder AIOStreams ja. Real-Debrid und AllDebrid sind am verbreitetsten, TorBox und Premiumize gehen auch. Kataloge, Metadaten und Untertitel funktionieren ohne.</p></details>
-    <details class="glass"><summary>Wie installiere ich ein Addon?</summary>
+    <details class="glass" open><summary>What is Screenwatch?</summary>
+      <p>Screenwatch is the player for Screenreview. Find movies and series, play them with addons and rate them afterwards in Screenreview. What you watch shows up there under “To rate”.</p></details>
+    <details class="glass"><summary>Do I need a debrid service?</summary>
+      <p>For sources like Torrentio, Comet or AIOStreams, yes. Real-Debrid and AllDebrid are the most common, TorBox and Premiumize work too. Catalogs, metadata and subtitles work without one.</p></details>
+    <details class="glass"><summary>How do I install an addon?</summary>
       <ul>
-        <li>Öffne diese Seite auf dem iPhone mit Screenwatch.</li>
-        <li>Tippe bei einem Addon auf «Installieren» und bestätige in Screenwatch.</li>
-        <li>Bei «Einrichten» stellst du das Addon zuerst auf seiner Webseite ein. Kopiere danach die persönliche Manifest-Adresse und füge sie bei «Eigenes Addon» ein oder in Screenwatch unter Einstellungen.</li>
+        <li>Open this page on the iPhone with Screenwatch.</li>
+        <li>Tap “Install” on an addon and confirm in Screenwatch.</li>
+        <li>With “Set up”, configure the addon on its website first. Then copy your personal manifest address and paste it under “Your own addon” or in Screenwatch under Settings.</li>
       </ul></details>
-    <details class="glass"><summary>Welche Qualität gibt es?</summary>
-      <p>Je nach Quelle 4K, 1080p und 720p, auch HDR und Dolby Vision. Der interne Player spielt MKV, MP4 und HLS mit Untertiteln und Tonspuren. Wer mag, wählt in den Einstellungen Infuse, VLC oder Outplayer.</p></details>
-    <details class="glass"><summary>Wo sind meine Addons gespeichert?</summary>
-      <p>Auf dem Gerät und in deinem iCloud-Konto. So hast du sie auf iPhone und iPad gleich, ohne eigenes Konto.</p></details>
-    <details class="glass"><summary>Der Knopf öffnet Screenwatch nicht</summary>
-      <p>Die Knöpfe funktionieren nur auf einem Gerät mit Screenwatch. Am Computer tippst du auf «Kopieren» und fügst die Adresse in Screenwatch unter Einstellungen ein.</p></details>
+    <details class="glass"><summary>What quality can I get?</summary>
+      <p>Depending on the source 4K, 1080p and 720p, including HDR and Dolby Vision. The built-in player plays MKV, MP4 and HLS with subtitles and audio tracks. If you like, pick Infuse, VLC or Outplayer in Settings.</p></details>
+    <details class="glass"><summary>Where are my addons stored?</summary>
+      <p>On your device and in your iCloud account, so they match on iPhone and Apple TV without a separate account.</p></details>
+    <details class="glass"><summary>The button doesn't open Screenwatch</summary>
+      <p>The buttons only work on a device with Screenwatch. On a computer, tap “Copy” and paste the address in Screenwatch under Settings.</p></details>
   </section>
 </main>
 
 <footer><div class="wrap">
-  <a href="./">Addons</a> · <a href="anleitung.html">Anleitung</a> · <a href="../">Screenreview</a><br>
-  Torrentio, Cinemeta und alle anderen Addons stammen von ihren jeweiligen Entwicklern.<br>
+  <a href="./">Addons</a> · <a href="anleitung.html">Guide</a> · <a href="../">Screenreview</a><br>
+  Torrentio, Cinemeta and all other addons come from their respective developers.<br>
   © 2026 Screenreview · lian
 </div></footer>
 
-<script src="addons.js?v=1"></script>
+<script src="addons.js?v=3"></script>
 <script>
 // Reiter
 document.getElementById("modes").addEventListener("click", e => {
@@ -188,29 +188,29 @@ async function paste(id) {
   const el = document.getElementById(id);
   try {
     const t = (await navigator.clipboard.readText()).trim();
-    if (t) { el.value = t; SW.toast("Schlüssel eingefügt"); return; }
+    if (t) { el.value = t; SW.toast("Key pasted"); return; }
   } catch (e) {}
   el.focus();
-  SW.toast("Tippe ins Feld und wähle «Einfügen»");
+  SW.toast("Tap the field and choose “Paste”");
 }
 
 const TORRENTIO = "https://torrentio.strem.fun/";
 function torrentio(service, field) {
   const key = document.getElementById(field).value.trim();
-  if (!key) { SW.toast("Bitte zuerst den Schlüssel einfügen"); return; }
+  if (!key) { SW.toast("Please paste your key first"); return; }
   SW.install(TORRENTIO + service + "=" + key + "/manifest.json");
   later(3);
 }
 function advanced(copyOnly) {
   const key = document.getElementById("key").value.trim();
-  if (!key) { SW.toast("Bitte zuerst den Schlüssel einfügen"); return; }
+  if (!key) { SW.toast("Please paste your key first"); return; }
   const langs = [...document.querySelectorAll(".lang:checked")].map(x => x.value);
   const parts = [];
   if (langs.length) parts.push("language=" + langs.join(","));
   if (pick("sort") !== "quality") parts.push("sort=" + pick("sort"));
   parts.push(pick("svc") + "=" + key);
   const url = TORRENTIO + parts.join("|") + "/manifest.json";
-  copyOnly ? SW.copy(url, "Adresse kopiert") : SW.install(url);
+  copyOnly ? SW.copy(url, "Address copied") : SW.install(url);
 }
 </script>
 </body></html>

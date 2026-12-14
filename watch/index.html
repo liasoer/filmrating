@@ -1,67 +1,67 @@
 <!doctype html>
-<html lang="de"><head>
+<html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark"><meta name="theme-color" content="#000000">
 <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css?v=2">
 <title>Screenwatch · Addons</title>
-<meta name="description" content="Addons für Screenwatch: Quellen, Kataloge und Untertitel mit einem Tipp installieren.">
+<meta name="description" content="Addons for Screenwatch: install sources, catalogs and subtitles with one tap.">
 <meta property="og:title" content="Screenwatch Addons"><meta property="og:image" content="https://screenreview.ch/watch/icon.png">
 </head><body>
 <header class="top"><div class="wrap">
   <a class="brand" href="./"><img src="icon.png" alt=""><span>Screenwatch</span></a>
-  <nav class="tabs"><a class="on" href="./">Addons</a><a href="anleitung.html">Anleitung</a></nav>
+  <nav class="tabs"><a class="on" href="./">Addons</a><a href="anleitung.html">Guide</a></nav>
 </div></header>
 
 <main class="wrap">
   <section class="hero">
     <img class="icon" src="icon.png" alt="Screenwatch">
     <h1>Addons</h1>
-    <p class="lede">Quellen, Kataloge und Untertitel für Screenwatch. Öffne diese Seite auf dem iPhone und tippe auf «Installieren», Screenwatch übernimmt den Rest.</p>
+    <p class="lede">Sources, catalogs and subtitles for Screenwatch. Open this page on your iPhone and tap “Install”, Screenwatch does the rest.</p>
   </section>
 
   <section class="sec first">
     <span class="cap">Essentials</span>
-    <p class="sub">Damit läuft Screenwatch: Real-Debrid mit Torrentio für die Quellen, Cinemeta für Titel und Poster, Screenreview für Bewertungen und Merkliste.</p>
+    <p class="sub">Everything Screenwatch needs: Real-Debrid with Torrentio for sources, Cinemeta for titles and posters, Screenreview for ratings and your watchlist.</p>
     <div class="grid" id="ess"></div>
   </section>
 
   <section class="sec">
-    <span class="cap">Fortgeschritten</span>
-    <p class="sub">Weitere Quellen, Kataloge und Untertitel, wenn du mehr willst.</p>
+    <span class="cap">Advanced</span>
+    <p class="sub">More sources, catalogs and subtitles when you want more.</p>
   </section>
   <div class="tools">
     <div class="search glass">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="color:var(--t3)"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Addons suchen" autocomplete="off">
+      <input id="q" type="search" placeholder="Search addons" autocomplete="off">
     </div>
     <div class="chips" id="chips"></div>
   </div>
 
   <div class="grid" id="grid"></div>
-  <p class="empty hidden" id="empty">Kein Addon gefunden.</p>
+  <p class="empty hidden" id="empty">No addon found.</p>
 
   <section class="sec">
-    <span class="cap">Eigenes Addon</span>
+    <span class="cap">Your own addon</span>
     <div class="glass panel">
-      <h2>Eigene Adresse installieren</h2>
-      <p>Hast du ein Addon auf seiner Webseite eingerichtet, füge hier die persönliche Manifest-Adresse ein.</p>
+      <h2>Install your own address</h2>
+      <p>If you set up an addon on its website, paste your personal manifest address here.</p>
       <div class="field"><input id="own" type="url" placeholder="https://…/manifest.json" autocomplete="off" spellcheck="false"></div>
-      <button class="btn main big" onclick="installOwn()">In Screenwatch installieren</button>
+      <button class="btn main big" onclick="installOwn()">Install in Screenwatch</button>
     </div>
   </section>
 </main>
 
 <footer><div class="wrap">
-  <a href="./">Addons</a> · <a href="anleitung.html">Anleitung</a> · <a href="../">Screenreview</a><br>
-  Die Addons stammen von ihren jeweiligen Entwicklern und sind nicht Teil von Screenwatch.<br>
+  <a href="./">Addons</a> · <a href="anleitung.html">Guide</a> · <a href="../">Screenreview</a><br>
+  Addons come from their respective developers and are not part of Screenwatch.<br>
   © 2026 Screenreview · lian
 </div></footer>
 
-<script src="addons.js?v=2"></script>
+<script src="addons.js?v=3"></script>
 <script>
-const cats = ["Alle", "Empfohlen", "Quellen", "Kataloge", "Metadaten", "Untertitel"];
-let cat = "Alle";
+const cats = ["All", "Recommended", "Sources", "Catalogs", "Metadata", "Subtitles"];
+let cat = "All";
 const grid = document.getElementById("grid"), q = document.getElementById("q");
 
 document.getElementById("chips").innerHTML = cats.map(c => `<button class="chip${c === cat ? " on" : ""}" data-c="${c}">${c}</button>`).join("");
@@ -79,13 +79,13 @@ function card(a, i) {
   const needsSetup = !!a.configure && !a.guide;
   const acts = [];
   if (a.link) acts.push(`<a class="btn main" href="${a.link}" target="_blank" rel="noopener">${a.linkLabel}</a>`);
-  if (a.guide && a.link) acts.push(`<a class="btn" href="anleitung.html">Anleitung</a>`);
-  else if (a.guide) acts.push(`<a class="btn main" href="anleitung.html">Einrichten</a>`);
+  if (a.guide && a.link) acts.push(`<a class="btn" href="anleitung.html">Guide</a>`);
+  else if (a.guide) acts.push(`<a class="btn main" href="anleitung.html">Set up</a>`);
   else if (a.link) {}
-  else if (needsSetup) acts.push(`<a class="btn main" href="${a.configure}" target="_blank" rel="noopener">Einrichten</a>`);
-  else acts.push(`<button class="btn main" onclick="SW.install(ADDONS[${i}].manifest)">Installieren</button>`);
-  if (a.manifest) acts.push(`<button class="btn" onclick="SW.copy(ADDONS[${i}].manifest)">Kopieren</button>`);
-  const tags = a.cat.filter(c => c !== "Empfohlen").map(c => `<span class="tag">${c}</span>`).join("")
+  else if (needsSetup) acts.push(`<a class="btn main" href="${a.configure}" target="_blank" rel="noopener">Set up</a>`);
+  else acts.push(`<button class="btn main" onclick="SW.install(ADDONS[${i}].manifest)">Install</button>`);
+  if (a.manifest) acts.push(`<button class="btn" onclick="SW.copy(ADDONS[${i}].manifest)">Copy</button>`);
+  const tags = a.cat.filter(c => c !== "Recommended").map(c => `<span class="tag">${c}</span>`).join("")
     + (a.badge ? `<span class="tag hot">${a.badge}</span>` : "");
   return `<article class="card glass">
     <div class="head"><div class="logo" id="logo${i}">${esc(a.name[0])}</div>
@@ -98,7 +98,7 @@ function card(a, i) {
 function render() {
   const term = q.value.trim().toLowerCase();
   const list = ADDONS.map((a, i) => [a, i]).filter(([a]) => !a.essential &&
-    (cat === "Alle" || a.cat.includes(cat)) &&
+    (cat === "All" || a.cat.includes(cat)) &&
     (!term || (a.name + " " + a.text + " " + a.cat.join(" ")).toLowerCase().includes(term)));
   grid.innerHTML = list.map(([a, i]) => card(a, i)).join("");
   document.getElementById("empty").classList.toggle("hidden", list.length > 0);
@@ -122,7 +122,7 @@ async function logo(a, i) {
 
 function installOwn() {
   const v = document.getElementById("own").value.trim();
-  if (!/^(https?|stremio):\/\/.+/.test(v)) { SW.toast("Bitte eine Adresse mit https:// eingeben"); return; }
+  if (!/^(https?|stremio):\/\/.+/.test(v)) { SW.toast("Please enter an address starting with https://"); return; }
   SW.install(v);
 }
 // Essentials oben, in fester Reihenfolge
