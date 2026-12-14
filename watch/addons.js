@@ -57,6 +57,6 @@ const ADDONS = [
     text: "Sources focused on Spanish and multi-language titles, with debrid support." },
   { name: "Rotten Tomatoes", cat: ["Catalogs"], manifest: "https://7a82163c306e-rottentomatoes.baby-beamup.club/manifest.json", configure: "https://7a82163c306e-rottentomatoes.baby-beamup.club/configure",
     text: "Catalogs of the best-rated movies and series on Rotten Tomatoes." },
-  { name: "Screenreview", cat: ["Recommended"], essential: 4, logo: "../icon.png", link: "https://apps.apple.com/app/id6836321502", linkLabel: "Get the app",
+  { name: "Screenreview", cat: ["Recommended"], essential: 4, logo: "../icon.png?v=7", link: "https://apps.apple.com/app/id6836321502", linkLabel: "Get the app",
     text: "The sister app: rate movies and series, keep a watchlist and track your progress. Screenwatch shows your watchlist and reports finished episodes." }
 ];
