@@ -85,11 +85,17 @@ blockquote{margin:8px 0 0;padding:8px 12px;border-left:3px solid rgba(255,255,25
 <div class="ok-msg" id="cfgMsg"></div>
 <p class="t3">Die App liest die Werte beim nächsten Start. Preis und Codes stellst du in App Store Connect ein.</p>
 <h2 id="codesH">Pro-Codes</h2>
-<button class="p" id="codeNext" style="margin-top:0">Nächsten Link kopieren und abhaken</button>
-<div class="ok-msg" id="codeMsg"></div>
+<button class="p" id="codesNext" style="margin-top:0">Nächsten Link kopieren und abhaken</button>
+<div class="ok-msg" id="codesMsg"></div>
 <div class="grp" id="codes"></div>
-<div class="acts"><button id="codeMore">Mehr zeigen</button><button id="codeUsed">Benutzte zeigen</button></div>
+<div class="acts"><button id="codesMore">Mehr zeigen</button><button id="codesUsed">Benutzte zeigen</button></div>
 <p class="t3">Jeder Link gilt nur einmal. Abgehakt heisst: weitergegeben. Nur dein Konto sieht diese Liste.</p>
+<h2 id="swH">Screenwatch-Gratiscodes</h2>
+<button class="p" id="swNext" style="margin-top:0">Nächsten Link kopieren und abhaken</button>
+<div class="ok-msg" id="swMsg"></div>
+<div class="grp" id="sw"></div>
+<div class="acts"><button id="swMore">Mehr zeigen</button><button id="swUsed">Benutzte zeigen</button></div>
+<p class="t3">Gratis-Download von Screenwatch, jeder Code einmal. Gültig bis 28 Tage nach dem Erstellen in App Store Connect.</p>
 <h2>Überblick</h2>
 <div class="tiles" id="tiles"></div>
 <div class="cols">
@@ -129,46 +135,50 @@ async function show() {
   const { data: dev } = await sb.rpc("is_dev");
   if (dev !== true) { $("lerr").textContent = "Kein Zugriff mit diesem Konto."; await sb.auth.signOut(); return; }
   $("login").classList.add("hide"); $("app").classList.remove("hide"); $("out").classList.remove("hide");
-  await Promise.all([loadConfig(), loadCodes(), loadReports(), loadStats()]);
+  await Promise.all([loadConfig(), proCodes.load(), swCodes.load(), loadReports(), loadStats()]);
 }
 
-// Pro-Codes (Tabelle offer_codes, nur für is_dev lesbar)
-let codes = [], codeLimit = 15, showUsed = false;
-async function loadCodes() {
-  const { data, error } = await sb.from("offer_codes").select("code,link,used_at").order("created_at").order("code");
-  if (error) { $("codes").innerHTML = `<div class="row err">${esc(error.message)}</div>`; return; }
-  codes = data || [];
-  renderCodes();
-}
-function renderCodes() {
-  const free = codes.filter(c => !c.used_at);
-  $("codesH").textContent = `Pro-Codes (${free.length} von ${codes.length} frei)`;
-  const list = (showUsed ? codes : free).slice(0, codeLimit);
-  $("codes").innerHTML = list.length ? list.map(c => `<div class="code ${c.used_at ? "used" : ""}">
+// Einmal-Codes (Tabellen offer_codes und screenwatch_codes, nur für is_dev lesbar)
+function codeList(table, p, title) {
+  const L = { codes: [], limit: 15, used: false };
+  L.load = async () => {
+    const { data, error } = await sb.from(table).select("code,link,used_at").order("created_at").order("code");
+    if (error) { $(p).innerHTML = `<div class="row err">${esc(error.message)}</div>`; return; }
+    L.codes = data || []; L.render();
+  };
+  L.render = () => {
+    const free = L.codes.filter(c => !c.used_at);
+    $(p + "H").textContent = `${title} (${free.length} von ${L.codes.length} frei)`;
+    const all = L.used ? L.codes : free, list = all.slice(0, L.limit);
+    $(p).innerHTML = list.length ? list.map(c => `<div class="code ${c.used_at ? "used" : ""}">
     <input type="checkbox" data-code="${esc(c.code)}" ${c.used_at ? "checked" : ""} aria-label="Abgehakt">
     <div class="c" title="${esc(c.link)}">${esc(c.code)}</div>
     <button data-copy="${esc(c.code)}">Link kopieren</button></div>`).join("") : `<div class="row t2">Keine Codes.</div>`;
-  $("codeMore").classList.toggle("hide", (showUsed ? codes : free).length <= codeLimit);
-  $("codeUsed").textContent = showUsed ? "Nur freie zeigen" : "Benutzte zeigen";
-  document.querySelectorAll("[data-code]").forEach(b => b.onchange = () => setUsed(b.dataset.code, b.checked));
-  document.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => copyCode(b.dataset.copy, false));
+    $(p + "More").classList.toggle("hide", all.length <= L.limit);
+    $(p + "Used").textContent = L.used ? "Nur freie zeigen" : "Benutzte zeigen";
+    $(p).querySelectorAll("[data-code]").forEach(b => b.onchange = () => L.setUsed(b.dataset.code, b.checked));
+    $(p).querySelectorAll("[data-copy]").forEach(b => b.onclick = () => L.copy(b.dataset.copy, false));
+  };
+  L.setUsed = async (code, used) => {
+    const at = used ? new Date().toISOString() : null;
+    const { error } = await sb.from(table).update({ used_at: at }).eq("code", code);
+    if (error) { alert(error.message); return L.load(); }
+    const c = L.codes.find(x => x.code === code); if (c) c.used_at = at;
+    L.render();
+  };
+  L.copy = async (code, mark) => {
+    const c = L.codes.find(x => x.code === code); if (!c) return;
+    try { await navigator.clipboard.writeText(c.link); } catch { prompt("Link kopieren:", c.link); }
+    if (mark) await L.setUsed(code, true);
+    $(p + "Msg").className = "ok-msg"; $(p + "Msg").textContent = `Kopiert: ${code}${mark ? " (abgehakt)" : ""}`;
+  };
+  $(p + "Next").onclick = () => { const c = L.codes.find(x => !x.used_at); if (c) L.copy(c.code, true); else alert("Keine freien Codes mehr."); };
+  $(p + "More").onclick = () => { L.limit += 50; L.render(); };
+  $(p + "Used").onclick = () => { L.used = !L.used; L.limit = 15; L.render(); };
+  return L;
 }
-async function setUsed(code, used) {
-  const at = used ? new Date().toISOString() : null;
-  const { error } = await sb.from("offer_codes").update({ used_at: at }).eq("code", code);
-  if (error) { alert(error.message); return loadCodes(); }
-  const c = codes.find(x => x.code === code); if (c) c.used_at = at;
-  renderCodes();
-}
-async function copyCode(code, mark) {
-  const c = codes.find(x => x.code === code); if (!c) return;
-  try { await navigator.clipboard.writeText(c.link); } catch { prompt("Link kopieren:", c.link); }
-  if (mark) await setUsed(code, true);
-  $("codeMsg").className = "ok-msg"; $("codeMsg").textContent = `Kopiert: ${code}${mark ? " (abgehakt)" : ""}`;
-}
-$("codeNext").onclick = () => { const c = codes.find(x => !x.used_at); if (c) copyCode(c.code, true); else alert("Keine freien Codes mehr."); };
-$("codeMore").onclick = () => { codeLimit += 50; renderCodes(); };
-$("codeUsed").onclick = () => { showUsed = !showUsed; codeLimit = 15; renderCodes(); };
+const proCodes = codeList("offer_codes", "codes", "Pro-Codes");
+const swCodes = codeList("screenwatch_codes", "sw", "Screenwatch-Gratiscodes");
 
 // Pro-Einstellungen (app_config), schreiben nur über dev_set_config
 async function loadConfig() {
