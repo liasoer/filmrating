@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:17+00:00",
+ "updated": "2026-12-16T15:20+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -58,7 +58,7 @@
     "seasons": "2",
     "genre": "Crime, Drama, Mystery"
    },
-   "votes": 163193
+   "votes": 171222
   },
   {
    "title": "Emily in Paris",
@@ -159,7 +159,7 @@
     "History"
    ],
    "season": 6,
-   "latest": "2026-12-06",
+   "latest": "2026-12-14",
    "next": null,
    "premiere": false,
    "isNew": false,
@@ -732,6 +732,33 @@
    "votes": 59
   },
   {
+   "title": "Overkill: What Happened to Todd Stermer?",
+   "tvmaze_id": 96437,
+   "imdb_id": "tt52829160",
+   "platform": "Hulu",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641839.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641839.jpg",
+   "genres": [
+    "Crime"
+   ],
+   "season": 1,
+   "latest": "2026-12-09",
+   "next": null,
+   "premiere": true,
+   "isNew": true,
+   "summary": "A family in turmoil. Suspicion at every turn. And a house divided. When a beloved husband is burned alive, his wife swears it's an accident, and the family is left bitterly torn apart over who's to blame.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Overkill%3A%20What%20Happened%20to%20Todd%20Stermer%3F",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Hulu",
+    "imdb": "6.1",
+    "seasons": "1",
+    "genre": "Documentary"
+   },
+   "votes": 43
+  },
+  {
    "title": "Here Come the Irish",
    "tvmaze_id": 78966,
    "imdb_id": "tt33299244",
@@ -808,30 +835,6 @@
     "imdb": null,
     "seasons": null,
     "genre": "Documentary"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Overkill: What Happened to Todd Stermer?",
-   "tvmaze_id": 96437,
-   "imdb_id": "tt52829160",
-   "platform": "Hulu",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641839.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641839.jpg",
-   "genres": [
-    "Crime"
-   ],
-   "season": 1,
-   "latest": "2026-12-09",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "A family in turmoil. Suspicion at every turn. And a house divided. When a beloved husband is burned alive, his wife swears it's an accident, and the family is left bitterly torn apart over who's to blame.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Overkill%3A%20What%20Happened%20to%20Todd%20Stermer%3F",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Hulu"
    },
    "votes": 0
   },
@@ -993,7 +996,7 @@
     "tvm": null,
     "platform": "Apple TV+",
     "imdb": null,
-    "seasons": null,
+    "seasons": "1",
     "genre": "Documentary, Biography"
    },
    "votes": 0
