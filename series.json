@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:20+00:00",
+ "updated": "2026-12-17T10:55+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -233,6 +233,35 @@
    "votes": 54328
   },
   {
+   "title": "Strike",
+   "tvmaze_id": 22390,
+   "imdb_id": "tt4276618",
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1639862.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639862.jpg",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Mystery"
+   ],
+   "season": 7,
+   "latest": "2026-12-13",
+   "next": null,
+   "premiere": false,
+   "isNew": false,
+   "summary": "Strike is a drama series based on the novels by Robert Galbraith. Cormoran Strike, an injured war veteran turned PI, and secretary Robin Ellacott seek the truth surrounding a mysterious death.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Strike",
+   "ext": {
+    "kind": "series",
+    "tvm": 8,
+    "platform": "BBC",
+    "imdb": "7.9",
+    "seasons": "7",
+    "genre": "Crime, Drama, Mystery"
+   },
+   "votes": 33908
+  },
+  {
    "title": "Shetland",
    "tvmaze_id": 1852,
    "imdb_id": "tt2396135",
@@ -245,8 +274,8 @@
     "Mystery"
    ],
    "season": 11,
-   "latest": "2026-12-10",
-   "next": "2026-12-17",
+   "latest": "2026-12-17",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "The dark side of one of the most beautiful places on earth. Uncovering secrets and lies from the past.",
@@ -886,7 +915,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Who%20The%20Hell%20Is%20Hamish%3F",
    "ext": {
     "kind": "series",
-    "tvm": 6,
+    "tvm": 6.2,
     "platform": "Paramount+",
     "imdb": null,
     "seasons": null,
@@ -905,8 +934,8 @@
     "Crime"
    ],
    "season": 1,
-   "latest": "2026-12-10",
-   "next": "2026-12-17",
+   "latest": "2026-12-17",
+   "next": "2026-12-24",
    "premiere": false,
    "isNew": true,
    "summary": "My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.",
@@ -1114,8 +1143,8 @@
     "Romance"
    ],
    "season": 1,
-   "latest": null,
-   "next": "2026-12-17",
+   "latest": "2026-12-17",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "Inspired by the internationally beloved bestseller of the same name, Unaccustomed Earth is an epic, soapy drama about a tight-knit immigrant community navigating love, desire, and belonging. When a star-crossed romance between a devoted wife and her long-lost love comes to light, a scandalous affair is born and new battle lines are drawn in the elite, insular Indian American community of Cambridge, Massachusetts. Rich with passion and unforgettable characters, Unaccustomed Earth is an intimate, nuanced look inside a tight-knit community.",
@@ -1142,8 +1171,8 @@
     "Fantasy"
    ],
    "season": 1,
-   "latest": null,
-   "next": "2026-12-17",
+   "latest": "2026-12-17",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "Ted: The Animated Series is a sequel to the Ted and Ted 2 films. Picking up twelve years after the conclusion of the last movie, John and his thunder-buddy Ted are neighbors, both with families of their own and dead-end jobs. The series follows these two lovable stoners as they enable each other's bad ideas about marriage, parenting and the challenges of adult life.",
@@ -1167,8 +1196,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645373.jpg",
    "genres": [],
    "season": 1,
-   "latest": null,
-   "next": "2026-12-17",
+   "latest": "2026-12-17",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "Examining one of the most consequential and disturbing scandals of the 21st century — the Jeffrey Epstein case.",
