@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:30+00:00",
+ "updated": "2026-12-19T10:00+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -17,7 +17,7 @@
    "season": 6,
    "latest": "2026-12-15",
    "next": "2026-12-22",
-   "premiere": true,
+   "premiere": false,
    "isNew": false,
    "summary": "Only Murders in the Building follows three New Yorkers who find they have a mutual interest in solving true crime – but limit their amateur sleuthing to only murders in their building.",
    "url": "https://www.justwatch.com/ch/Suche?q=Only%20Murders%20in%20the%20Building",
@@ -713,6 +713,31 @@
    "votes": 1028
   },
   {
+   "title": "Inside the Factory",
+   "tvmaze_id": 19291,
+   "imdb_id": "tt4903514",
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/607/1517643.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/607/1517643.jpg",
+   "genres": [],
+   "season": 11,
+   "latest": null,
+   "next": "2026-12-29",
+   "premiere": false,
+   "isNew": false,
+   "summary": "Paddy McGuinness and Cherry Healey hit factory floors across Britain for a snoop around their supersized production lines. What are the secrets behind our supermarket staples?",
+   "url": "https://www.justwatch.com/ch/Suche?q=Inside%20the%20Factory",
+   "ext": {
+    "kind": "series",
+    "tvm": 6.9,
+    "platform": "BBC",
+    "imdb": "7.8",
+    "seasons": "10",
+    "genre": "Documentary, History"
+   },
+   "votes": 349
+  },
+  {
    "title": "Octonauts: Above & Beyond",
    "tvmaze_id": 57422,
    "imdb_id": "tt15211330",
@@ -897,34 +922,6 @@
    "votes": 8
   },
   {
-   "title": "Prue and Sandi's South African Adventure",
-   "tvmaze_id": 95768,
-   "imdb_id": "tt51672930",
-   "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1633190.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633190.jpg",
-   "genres": [
-    "Adventure",
-    "Travel"
-   ],
-   "season": 1,
-   "latest": "2026-12-15",
-   "next": "2026-12-22",
-   "premiere": false,
-   "isNew": true,
-   "summary": "Prue Leith and Sandi Toksvig take in South Africa's vibrant culture and history, as they enjoy an unforgettable adventure around the country Prue was born and brought up in.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Prue%20and%20Sandi%27s%20South%20African%20Adventure",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Channel 4",
-    "imdb": null,
-    "seasons": null,
-    "genre": "Documentary"
-   },
-   "votes": 0
-  },
-  {
    "title": "The Murder of JonBenét Ramsey",
    "tvmaze_id": 79407,
    "imdb_id": "tt31614143",
@@ -1025,7 +1022,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
    "ext": {
     "kind": "series",
-    "tvm": 7.5,
+    "tvm": 7.2,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -1067,8 +1064,8 @@
    "tvmaze_id": 95928,
    "imdb_id": "tt52101992",
    "platform": "Apple TV+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634207.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634207.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1646354.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646354.jpg",
    "genres": [],
    "season": 1,
    "latest": "2026-12-18",
@@ -1108,7 +1105,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Honey",
    "ext": {
     "kind": "series",
-    "tvm": 5.1,
+    "tvm": 5.3,
     "platform": "BBC",
     "imdb": null,
     "seasons": "1",
@@ -1127,8 +1124,8 @@
     "History"
    ],
    "season": 1,
-   "latest": "2026-12-12",
-   "next": "2026-12-19",
+   "latest": "2026-12-19",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "On a sun-soaked, globe-trotting adventure, Bettany explores the meaning of the ancient deities Artemis and Apollo with all the latest archaeological discoveries.",
@@ -1149,8 +1146,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1643273.jpg",
    "genres": [],
    "season": 1,
-   "latest": "2026-12-13",
-   "next": "2026-12-19",
+   "latest": "2026-12-19",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "Beat the crowds. With wonderful seasonal food and drink, breathtaking scenery, local crafts and twinkling lights, these are the Christmas markets off the beaten path.",
@@ -1185,6 +1182,34 @@
     "kind": "series",
     "tvm": null,
     "platform": "BBC"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Prue and Sandi's South African Adventure",
+   "tvmaze_id": 95768,
+   "imdb_id": "tt51672930",
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1633190.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633190.jpg",
+   "genres": [
+    "Adventure",
+    "Travel"
+   ],
+   "season": 1,
+   "latest": "2026-12-15",
+   "next": "2026-12-22",
+   "premiere": false,
+   "isNew": true,
+   "summary": "Prue Leith and Sandi Toksvig take in South Africa's vibrant culture and history, as they enjoy an unforgettable adventure around the country Prue was born and brought up in.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Prue%20and%20Sandi%27s%20South%20African%20Adventure",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Channel 4",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Documentary"
    },
    "votes": 0
   },
