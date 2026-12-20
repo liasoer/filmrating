@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:00+00:00",
+ "updated": "2026-12-20T10:04+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -187,8 +187,8 @@
     "History"
    ],
    "season": 4,
-   "latest": "2026-12-13",
-   "next": "2026-12-20",
+   "latest": "2026-12-20",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "The American Gilded Age was a period of immense economic change, of huge fortunes made and lost, and the rise of disparity between old money and new.Against this backdrop of change, the story begins in 1882 — introducing young Marian Brook, the orphaned daughter of a Union general, who moves into the New York City home of her thoroughly old money aunts Agnes van Rhijn and Ada Brook. Accompanied by Peggy Scott, an accomplished African-American woman, Marian inadvertently becomes enmeshed in a social war between one of her aunts, a scion of the old money set, and her stupendously rich neighbors,",
@@ -334,7 +334,7 @@
    "season": 3,
    "latest": "2026-12-16",
    "next": "2026-12-23",
-   "premiere": true,
+   "premiere": false,
    "isNew": false,
    "summary": "When Ruby unwillingly witnesses an explosive secret at Maxton Hall Private School, arrogant millionaire heir James Beaufort is forced to confront the quick-witted scholarship student, much to his chagrin: He is determined to silence Ruby. Their passionate exchange of blows surprisingly ignites a spark ...",
    "url": "https://www.justwatch.com/ch/Suche?q=Maxton%20Hall",
@@ -474,8 +474,8 @@
     "History"
    ],
    "season": 1,
-   "latest": null,
-   "next": "2026-12-20",
+   "latest": "2026-12-20",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "The Other Bennet Sister is a fresh spin around the ballroom for one of Jane Austen's most unassuming characters: Mary Bennet – the seemingly unremarkable and overlooked middle sister in Jane Austen's Pride and Prejudice. The series takes as its premise that - when it comes to the Bennet sisters - while we dream of being Lizzy, in reality most us are more like Mary...Unlike her sisters, Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer… overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… ",
@@ -630,34 +630,6 @@
    "votes": 2460
   },
   {
-   "title": "Where's Wanda?",
-   "tvmaze_id": 71074,
-   "imdb_id": "tt29011445",
-   "platform": "Apple TV+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1607572.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/643/1607572.jpg",
-   "genres": [
-    "Drama",
-    "Comedy"
-   ],
-   "season": 2,
-   "latest": "2026-12-09",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Where's Wanda? tells the story of Dedo and Carlotta Klatt, who are desperate to locate their missing 17-year-old daughter Wanda, who disappeared months ago without a trace. When the police fail to find her, the family takes matters into their own hands, obtaining surveillance devices with the help of their tech-savvy son Ole. Disguising themselves as employees of an electrical company, they bug first their neighborhood and then half their suburb, finding out that behind closed doors none of their neighbors are who they pretend to be.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Where%27s%20Wanda%3F",
-   "ext": {
-    "kind": "series",
-    "tvm": 5.8,
-    "platform": "Apple TV+",
-    "imdb": "6.5",
-    "seasons": "2",
-    "genre": "Comedy, Crime, Drama"
-   },
-   "votes": 1774
-  },
-  {
    "title": "Tyler Perry's Ruthless",
    "tvmaze_id": 46668,
    "imdb_id": "tt11306366",
@@ -738,34 +710,6 @@
    "votes": 349
   },
   {
-   "title": "Octonauts: Above & Beyond",
-   "tvmaze_id": 57422,
-   "imdb_id": "tt15211330",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/355/888274.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/355/888274.jpg",
-   "genres": [
-    "Adventure",
-    "Children"
-   ],
-   "season": 4,
-   "latest": "2026-12-09",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "The Octonauts venture beyond the sea with new global Octo-agents to go…Above & Beyond!",
-   "url": "https://www.justwatch.com/ch/Suche?q=Octonauts%3A%20Above%20%26%20Beyond",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "BBC",
-    "imdb": "7.1",
-    "seasons": "4",
-    "genre": "Animation, Adventure, Family"
-   },
-   "votes": 260
-  },
-  {
    "title": "Grand Designs: House of the Year",
    "tvmaze_id": 7677,
    "imdb_id": "tt5254568",
@@ -801,8 +745,8 @@
     "Nature"
    ],
    "season": 38,
-   "latest": "2026-12-13",
-   "next": "2026-12-20",
+   "latest": "2026-12-20",
+   "next": "2026-12-27",
    "premiere": false,
    "isNew": false,
    "summary": "The people, places and stories making news in the British countryside.",
@@ -843,33 +787,6 @@
    "votes": 59
   },
   {
-   "title": "Overkill: What Happened to Todd Stermer?",
-   "tvmaze_id": 96437,
-   "imdb_id": "tt52829160",
-   "platform": "Hulu",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641839.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641839.jpg",
-   "genres": [
-    "Crime"
-   ],
-   "season": 1,
-   "latest": "2026-12-09",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "A family in turmoil. Suspicion at every turn. And a house divided. When a beloved husband is burned alive, his wife swears it's an accident, and the family is left bitterly torn apart over who's to blame.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Overkill%3A%20What%20Happened%20to%20Todd%20Stermer%3F",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Hulu",
-    "imdb": "6.1",
-    "seasons": "1",
-    "genre": "Documentary"
-   },
-   "votes": 43
-  },
-  {
    "title": "Here Come the Irish",
    "tvmaze_id": 78966,
    "imdb_id": "tt33299244",
@@ -905,8 +822,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626658.jpg",
    "genres": [],
    "season": 1,
-   "latest": "2026-12-13",
-   "next": "2026-12-20",
+   "latest": "2026-12-20",
+   "next": null,
    "premiere": false,
    "isNew": true,
    "summary": "Through elaborate schemes and pranks, Oobah Butler gets one over on the world's biggest industries and most powerful institutions.",
@@ -1105,7 +1022,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Honey",
    "ext": {
     "kind": "series",
-    "tvm": 5.3,
+    "tvm": 5.4,
     "platform": "BBC",
     "imdb": null,
     "seasons": "1",
