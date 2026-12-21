@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:04+00:00",
+ "updated": "2026-12-21T11:44+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -81,7 +81,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Emily%20in%20Paris",
    "ext": {
     "kind": "series",
-    "tvm": 6.9,
+    "tvm": 7,
     "platform": "Netflix",
     "imdb": "6.8",
     "seasons": "6",
@@ -418,8 +418,8 @@
     "Supernatural"
    ],
    "season": 3,
-   "latest": null,
-   "next": "2026-12-21",
+   "latest": "2026-12-21",
+   "next": "2026-12-28",
    "premiere": true,
    "isNew": false,
    "summary": "Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
@@ -445,8 +445,8 @@
     "Sports"
    ],
    "season": 8,
-   "latest": null,
-   "next": "2026-12-21",
+   "latest": "2026-12-21",
+   "next": null,
    "premiere": true,
    "isNew": false,
    "summary": "Untold is a sports docuseries that brings fresh eyes to some of the greatest stories in sports. From tennis to boxing to basketball, these stories aren't the ones you've heard before, even if you think you have.",
@@ -770,8 +770,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/586/1467307.jpg",
    "genres": [],
    "season": 3,
-   "latest": "2026-12-14",
-   "next": "2026-12-21",
+   "latest": "2026-12-21",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "At a time of increased global tension, this new series has unprecedented access to the fighter jets, war planes and service personnel at RAF Lossiemouth.",
@@ -797,8 +797,8 @@
     "Sports"
    ],
    "season": 3,
-   "latest": "2026-12-14",
-   "next": "2026-12-21",
+   "latest": "2026-12-21",
+   "next": "2026-12-28",
    "premiere": true,
    "isNew": false,
    "summary": "Here Come the Irish documents life on and off the field of the legendary University of Notre Dame Fighting Irish football team through exclusive behind-the-scenes footage and interviews with those closest to the program.",
@@ -837,86 +837,6 @@
     "genre": "Comedy, Reality-TV"
    },
    "votes": 8
-  },
-  {
-   "title": "The Murder of JonBenét Ramsey",
-   "tvmaze_id": 79407,
-   "imdb_id": "tt31614143",
-   "platform": "Netflix",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641915.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641915.jpg",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "season": 1,
-   "latest": "2026-12-10",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "The Murder of JonBenét Ramsey explores the tragic unsolved murder of six-year-old beauty queen JonBenét Ramsey. It follows the Ramsey family, before and after the tragedy as they go through the painful loss of a child while facing intense public scrutiny caused by a media frenzy that caused this case to captivate an entire nation. At the heart of the series, it is the story of Patsy and John Ramsey – exploring the unbreakable partnership of these two complex people – as husband and wife, as mother and father – who had committed themselves and their children to building the narrative of a perfe",
-   "url": "https://www.justwatch.com/ch/Suche?q=The%20Murder%20of%20JonBen%C3%A9t%20Ramsey",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.9,
-    "platform": "Netflix",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Crime, Drama, Mystery"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Who The Hell Is Hamish?",
-   "tvmaze_id": 94765,
-   "imdb_id": "tt44082819",
-   "platform": "Paramount+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1625109.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/650/1625109.jpg",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "season": 1,
-   "latest": "2026-12-10",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "Who The Hell Is Hamish? is inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him. The charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Who%20The%20Hell%20Is%20Hamish%3F",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.2,
-    "platform": "Paramount+",
-    "imdb": null,
-    "seasons": null,
-    "genre": "Crime, Drama"
-   },
-   "votes": 0
-  },
-  {
-   "title": "My Favorite Murder",
-   "tvmaze_id": 95765,
-   "imdb_id": null,
-   "platform": "HBO Max",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635845.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635845.jpg",
-   "genres": [
-    "Crime"
-   ],
-   "season": 1,
-   "latest": "2026-12-17",
-   "next": "2026-12-24",
-   "premiere": false,
-   "isNew": true,
-   "summary": "My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.",
-   "url": "https://www.justwatch.com/ch/Suche?q=My%20Favorite%20Murder",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "HBO Max"
-   },
-   "votes": 0
   },
   {
    "title": "Nocturne",
@@ -1187,6 +1107,30 @@
    "votes": 0
   },
   {
+   "title": "My Favorite Murder",
+   "tvmaze_id": 95765,
+   "imdb_id": null,
+   "platform": "HBO Max",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/654/1635845.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635845.jpg",
+   "genres": [
+    "Crime"
+   ],
+   "season": 1,
+   "latest": "2026-12-17",
+   "next": "2026-12-24",
+   "premiere": false,
+   "isNew": true,
+   "summary": "My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.",
+   "url": "https://www.justwatch.com/ch/Suche?q=My%20Favorite%20Murder",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "HBO Max"
+   },
+   "votes": 0
+  },
+  {
    "title": "Epstein: Secrets, Power And Lies",
    "tvmaze_id": 96533,
    "imdb_id": null,
@@ -1232,7 +1176,7 @@
     "tvm": null,
     "platform": "Paramount+",
     "imdb": null,
-    "seasons": null,
+    "seasons": "1",
     "genre": "Crime, Drama"
    },
    "votes": 0
@@ -1289,6 +1233,31 @@
     "imdb": null,
     "seasons": "1",
     "genre": "Adventure, Drama, Fantasy"
+   },
+   "votes": 0
+  },
+  {
+   "title": "The Day",
+   "tvmaze_id": 91281,
+   "imdb_id": null,
+   "platform": "Paramount+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1631199.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/652/1631199.jpg",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "season": 1,
+   "latest": null,
+   "next": "2026-12-31",
+   "premiere": true,
+   "isNew": true,
+   "summary": "The Day is a propulsive edge-of-your-seat thriller unfolding across a single, gripping day. When police stumble across a bank robbery mid-heist, the criminals barricade themselves inside, and a terrifying siege begins.The series opens from the police perspective, led by hostage negotiator Sylvia \"Vox\" Voxley, as she battles time and rising pressure to save the hostages. But as the crisis hurtles towards breaking point, the story rewinds - pulling viewers inside the bank to relive the same events through the eyes of the robbers and their hostages. With each episode flipping perspective between ",
+   "url": "https://www.justwatch.com/ch/Suche?q=The%20Day",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Paramount+"
    },
    "votes": 0
   }
