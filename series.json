@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:44+00:00",
+ "updated": "2026-12-22T11:27+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -15,8 +15,8 @@
     "Mystery"
    ],
    "season": 6,
-   "latest": "2026-12-15",
-   "next": "2026-12-22",
+   "latest": "2026-12-22",
+   "next": "2026-12-29",
    "premiere": false,
    "isNew": false,
    "summary": "Only Murders in the Building follows three New Yorkers who find they have a mutual interest in solving true crime – but limit their amateur sleuthing to only murders in their building.",
@@ -202,35 +202,6 @@
     "genre": "Drama"
    },
    "votes": 54903
-  },
-  {
-   "title": "Percy Jackson and the Olympians",
-   "tvmaze_id": 48108,
-   "imdb_id": "tt12324366",
-   "platform": "Disney+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628736.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628736.jpg",
-   "genres": [
-    "Adventure",
-    "Fantasy",
-    "Supernatural"
-   ],
-   "season": 3,
-   "latest": "2026-12-11",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "12-year-old modern demigod Percy Jackson has just come to terms with his newfound supernatural powers when the sky god Zeus accuses him of stealing his master lightning bolt. Now Percy must trek across America to find it and restore order to Olympus.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Percy%20Jackson%20and%20the%20Olympians",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.6,
-    "platform": "Disney+",
-    "imdb": "7.0",
-    "seasons": "3",
-    "genre": "Action, Adventure, Family"
-   },
-   "votes": 54328
   },
   {
    "title": "Strike",
@@ -503,8 +474,8 @@
     "Crime"
    ],
    "season": 3,
-   "latest": null,
-   "next": "2026-12-22",
+   "latest": "2026-12-22",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "Paul ‘Wicky' Wickstead, is a state-certified cleaning technician with a very special field of work: as a crime scene cleaner he is responsible for the removal of any signs of death.Wicky works for Shropshire-based cleaning contractors Lausen and is usually found, together with his baby-blue pickup truck, at crime scenes after the police have concluded their detective work.Armed with chemicals, scrubbing brushes and cleaning rags, Wicky removes the gruesome mess at the scene of the crime. When carrying out his duties, he stumbles across the strangest of people: from the victim's relatives, empl",
@@ -640,7 +611,7 @@
     "Drama"
    ],
    "season": 6,
-   "latest": "2026-12-15",
+   "latest": "2026-12-22",
    "next": null,
    "premiere": false,
    "isNew": false,
@@ -839,89 +810,6 @@
    "votes": 8
   },
   {
-   "title": "Nocturne",
-   "tvmaze_id": 66811,
-   "imdb_id": "tt26598805",
-   "platform": "Apple TV+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1609134.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609134.jpg",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Thriller"
-   ],
-   "season": 1,
-   "latest": "2026-12-18",
-   "next": "2026-12-23",
-   "premiere": false,
-   "isNew": false,
-   "summary": "Nocturne tells the story of Jonah Lynn, an ex-soldier turned homicide detective who, tired of working the tough streets of Philadelphia, moves to a small town in Western Pennsylvania for a quiet life. But, as the town and his family come under attack from the diabolically cunning serial killer Jurek Walter, Jonah must protect all that he holds dear. When the desperate search for Jurek's last missing victim forces Jonah to send his adopted daughter, FBI Agent Saga Bauer, up against Jurek, how far will Jonah go?",
-   "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
-   "ext": {
-    "kind": "series",
-    "tvm": 7.2,
-    "platform": "Apple TV+",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Crime, Drama, Thriller"
-   },
-   "votes": 0
-  },
-  {
-   "title": "12 12 12",
-   "tvmaze_id": 84261,
-   "imdb_id": "tt32375763",
-   "platform": "Apple TV+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628295.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628295.jpg",
-   "genres": [
-    "Drama",
-    "Action",
-    "Crime"
-   ],
-   "season": 1,
-   "latest": "2026-12-18",
-   "next": "2026-12-23",
-   "premiere": false,
-   "isNew": true,
-   "summary": "Each episode of 12 12 12 unfolds across three timelines of a heist: the 12 months of planning, the 12 hours of the heist and the 12 days following it. The series follows a disgraced FBI agent and an American career criminal as they play a zero-sum game of cat and mouse across Europe. At the center of it all is the daring, epic raid on a bank vault deep beneath the streets of Zurich.",
-   "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
-   "ext": {
-    "kind": "series",
-    "tvm": 5.3,
-    "platform": "Apple TV+",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Crime, Drama, Thriller"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Timberlake",
-   "tvmaze_id": 95928,
-   "imdb_id": "tt52101992",
-   "platform": "Apple TV+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1646354.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646354.jpg",
-   "genres": [],
-   "season": 1,
-   "latest": "2026-12-18",
-   "next": "2026-12-23",
-   "premiere": true,
-   "isNew": true,
-   "summary": "An expansive portrait of the life and career of multi-hyphenate artist and icon Justin Timberlake. Raw, reflective and revealing, Timberlake sits down to discuss the triumphs that made him a global success, his personal perspective beyond the headlines and the challenges he's faced behind the scenes.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Timberlake",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Apple TV+",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Documentary, Biography"
-   },
-   "votes": 0
-  },
-  {
    "title": "Honey",
    "tvmaze_id": 83585,
    "imdb_id": "tt36329495",
@@ -1034,8 +922,8 @@
     "Travel"
    ],
    "season": 1,
-   "latest": "2026-12-15",
-   "next": "2026-12-22",
+   "latest": "2026-12-22",
+   "next": "2026-12-29",
    "premiere": false,
    "isNew": true,
    "summary": "Prue Leith and Sandi Toksvig take in South Africa's vibrant culture and history, as they enjoy an unforgettable adventure around the country Prue was born and brought up in.",
@@ -1070,7 +958,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Unaccustomed%20Earth",
    "ext": {
     "kind": "series",
-    "tvm": null,
+    "tvm": 6.5,
     "platform": "Netflix",
     "imdb": null,
     "seasons": null,
@@ -1101,7 +989,7 @@
     "tvm": null,
     "platform": "Peacock",
     "imdb": null,
-    "seasons": null,
+    "seasons": "1",
     "genre": "Animation, Comedy"
    },
    "votes": 0
@@ -1149,6 +1037,64 @@
     "kind": "series",
     "tvm": null,
     "platform": "Channel 4"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Nocturne",
+   "tvmaze_id": 66811,
+   "imdb_id": "tt26598805",
+   "platform": "Apple TV+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1609134.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609134.jpg",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Thriller"
+   ],
+   "season": 1,
+   "latest": "2026-12-18",
+   "next": "2026-12-23",
+   "premiere": false,
+   "isNew": false,
+   "summary": "Nocturne tells the story of Jonah Lynn, an ex-soldier turned homicide detective who, tired of working the tough streets of Philadelphia, moves to a small town in Western Pennsylvania for a quiet life. But, as the town and his family come under attack from the diabolically cunning serial killer Jurek Walter, Jonah must protect all that he holds dear. When the desperate search for Jurek's last missing victim forces Jonah to send his adopted daughter, FBI Agent Saga Bauer, up against Jurek, how far will Jonah go?",
+   "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
+   "ext": {
+    "kind": "series",
+    "tvm": 7.1,
+    "platform": "Apple TV+",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Crime, Drama, Thriller"
+   },
+   "votes": 0
+  },
+  {
+   "title": "12 12 12",
+   "tvmaze_id": 84261,
+   "imdb_id": "tt32375763",
+   "platform": "Apple TV+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628295.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628295.jpg",
+   "genres": [
+    "Drama",
+    "Action",
+    "Crime"
+   ],
+   "season": 1,
+   "latest": "2026-12-18",
+   "next": "2026-12-23",
+   "premiere": false,
+   "isNew": true,
+   "summary": "Each episode of 12 12 12 unfolds across three timelines of a heist: the 12 months of planning, the 12 hours of the heist and the 12 days following it. The series follows a disgraced FBI agent and an American career criminal as they play a zero-sum game of cat and mouse across Europe. At the center of it all is the daring, epic raid on a bank vault deep beneath the streets of Zurich.",
+   "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
+   "ext": {
+    "kind": "series",
+    "tvm": 5.3,
+    "platform": "Apple TV+",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Crime, Drama, Thriller"
    },
    "votes": 0
   },
@@ -1209,6 +1155,31 @@
    "votes": 0
   },
   {
+   "title": "Timberlake",
+   "tvmaze_id": 95928,
+   "imdb_id": "tt52101992",
+   "platform": "Apple TV+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1646354.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646354.jpg",
+   "genres": [],
+   "season": 1,
+   "latest": "2026-12-18",
+   "next": "2026-12-23",
+   "premiere": false,
+   "isNew": true,
+   "summary": "An expansive portrait of the life and career of multi-hyphenate artist and icon Justin Timberlake. Raw, reflective and revealing, Timberlake sits down to discuss the triumphs that made him a global success, his personal perspective beyond the headlines and the challenges he's faced behind the scenes.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Timberlake",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Apple TV+",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Documentary, Biography"
+   },
+   "votes": 0
+  },
+  {
    "title": "Harry Potter",
    "tvmaze_id": 68803,
    "imdb_id": "tt13918446",
@@ -1258,6 +1229,34 @@
     "kind": "series",
     "tvm": null,
     "platform": "Paramount+"
+   },
+   "votes": 0
+  },
+  {
+   "title": "The Twin",
+   "tvmaze_id": 75360,
+   "imdb_id": "tt30495117",
+   "platform": "Netflix",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641886.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641886.jpg",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "season": 1,
+   "latest": null,
+   "next": "2027-01-01",
+   "premiere": true,
+   "isNew": true,
+   "summary": "Suffocating in a loveless marriage to Adam, Nicola's life takes a dramatic turn when Adam's long-estranged identical twin brother Lee comes crashing back into her life, and their tangled romantic past threatens to destroy the present. A split-second decision and a terrible accident drives Nicola to protect her children, and over the course of one week, Lee and Nicola are forced together, struggling to maintain a web of secrets and lies. Though they can't ignore their feelings for each other, they both know they're living on borrowed time.",
+   "url": "https://www.justwatch.com/ch/Suche?q=The%20Twin",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Netflix",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Crime, Drama"
    },
    "votes": 0
   }
