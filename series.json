@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:27+00:00",
+ "updated": "2026-12-23T11:25+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -274,8 +274,8 @@
     "Crime"
    ],
    "season": 2,
-   "latest": "2026-12-16",
-   "next": "2026-12-23",
+   "latest": "2026-12-23",
+   "next": "2026-12-30",
    "premiere": false,
    "isNew": false,
    "summary": "Bad Monkey tells the story of Andrew Yancy, a one-time detective demoted to restaurant inspector in Southern Florida. A severed arm found by a tourist out fishing pulls Yancy into the world of greed and corruption that decimates the land and environment in both Florida and the Bahamas. And yes, there's a monkey.",
@@ -303,8 +303,8 @@
     "Thriller"
    ],
    "season": 3,
-   "latest": "2026-12-16",
-   "next": "2026-12-23",
+   "latest": "2026-12-23",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "When Ruby unwillingly witnesses an explosive secret at Maxton Hall Private School, arrogant millionaire heir James Beaufort is forced to confront the quick-witted scholarship student, much to his chagrin: He is determined to silence Ruby. Their passionate exchange of blows surprisingly ignites a spark ...",
@@ -360,8 +360,8 @@
     "Sports"
    ],
    "season": 2,
-   "latest": "2026-12-16",
-   "next": "2026-12-23",
+   "latest": "2026-12-23",
+   "next": "2026-12-30",
    "premiere": false,
    "isNew": false,
    "summary": "Pryce Cahill is an over-the-hill, ex-pro golfer whose career was derailed prematurely 20 years ago. After the collapse of his marriage and getting fired from his job at an Indiana sporting goods store, Pryce hedges his bets, and future, entirely on a troubled 17-year-old golf phenom named Santi. Stick is a heartfelt, feel-good comedy about a found family and their relationships set within the world of golf as it's never been shown before.",
@@ -482,7 +482,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Cleaner",
    "ext": {
     "kind": "series",
-    "tvm": 7.2,
+    "tvm": 7.3,
     "platform": "BBC",
     "imdb": "7.1",
     "seasons": "3",
@@ -612,7 +612,7 @@
    ],
    "season": 6,
    "latest": "2026-12-22",
-   "next": null,
+   "next": "2026-12-29",
    "premiere": false,
    "isNew": false,
    "summary": "The riveting story of a woman named Ruth who kidnaps her young daughter to join her in the dark underworld of a fanatical religious cult. Based on a character introduced in Tyler Perry's The Oval.",
@@ -689,8 +689,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/601/1504203.jpg",
    "genres": [],
    "season": 9,
-   "latest": "2026-12-16",
-   "next": "2026-12-23",
+   "latest": "2026-12-23",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "Every year the Royal Institute of British Architects looks for the best new home in Britain, and this time Grand Designs is along for the ride.",
@@ -808,59 +808,6 @@
     "genre": "Comedy, Reality-TV"
    },
    "votes": 8
-  },
-  {
-   "title": "Honey",
-   "tvmaze_id": 83585,
-   "imdb_id": "tt36329495",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628584.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628584.jpg",
-   "genres": [
-    "Romance",
-    "Thriller",
-    "Espionage"
-   ],
-   "season": 1,
-   "latest": "2026-12-12",
-   "next": null,
-   "premiere": false,
-   "isNew": true,
-   "summary": "Honey goes deep undercover in 1980s East Berlin to explore a shadowy world of counter espionage and risky but irresistible relations. East Berlin, 1982. Martha, 24, is a deep cover agent for MI6. Surrounded by enemies and constantly under threat of her cover being blown, she tries her hardest to avoid detection by Friedrich Bauman, the new Head of Counter Espionage for the Stasi. Finding herself caught between Friedrich and the reckless, arrogant (and incredibly attractive…) CIA operative Aaron Neeland, she is blind-sided by desire in this Cold War menage-a-trois. The risk of being garrotted o",
-   "url": "https://www.justwatch.com/ch/Suche?q=Honey",
-   "ext": {
-    "kind": "series",
-    "tvm": 5.4,
-    "platform": "BBC",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Crime, Drama, Romance"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Bettany Hughes' Lost Worlds: Gods & Myths",
-   "tvmaze_id": 96231,
-   "imdb_id": null,
-   "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641087.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641087.jpg",
-   "genres": [
-    "History"
-   ],
-   "season": 1,
-   "latest": "2026-12-19",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "On a sun-soaked, globe-trotting adventure, Bettany explores the meaning of the ancient deities Artemis and Apollo with all the latest archaeological discoveries.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Bettany%20Hughes%27%20Lost%20Worlds%3A%20Gods%20%26%20Myths",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Channel 4"
-   },
-   "votes": 0
   },
   {
    "title": "Europe's Secret Christmas Markets",
@@ -1053,8 +1000,8 @@
     "Thriller"
    ],
    "season": 1,
-   "latest": "2026-12-18",
-   "next": "2026-12-23",
+   "latest": "2026-12-23",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "Nocturne tells the story of Jonah Lynn, an ex-soldier turned homicide detective who, tired of working the tough streets of Philadelphia, moves to a small town in Western Pennsylvania for a quiet life. But, as the town and his family come under attack from the diabolically cunning serial killer Jurek Walter, Jonah must protect all that he holds dear. When the desperate search for Jurek's last missing victim forces Jonah to send his adopted daughter, FBI Agent Saga Bauer, up against Jurek, how far will Jonah go?",
@@ -1082,8 +1029,8 @@
     "Crime"
    ],
    "season": 1,
-   "latest": "2026-12-18",
-   "next": "2026-12-23",
+   "latest": "2026-12-23",
+   "next": null,
    "premiere": false,
    "isNew": true,
    "summary": "Each episode of 12 12 12 unfolds across three timelines of a heist: the 12 months of planning, the 12 hours of the heist and the 12 days following it. The series follows a disgraced FBI agent and an American career criminal as they play a zero-sum game of cat and mouse across Europe. At the center of it all is the daring, epic raid on a bank vault deep beneath the streets of Zurich.",
@@ -1163,8 +1110,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646354.jpg",
    "genres": [],
    "season": 1,
-   "latest": "2026-12-18",
-   "next": "2026-12-23",
+   "latest": "2026-12-23",
+   "next": null,
    "premiere": false,
    "isNew": true,
    "summary": "An expansive portrait of the life and career of multi-hyphenate artist and icon Justin Timberlake. Raw, reflective and revealing, Timberlake sits down to discuss the triumphs that made him a global success, his personal perspective beyond the headlines and the challenges he's faced behind the scenes.",
@@ -1176,6 +1123,30 @@
     "imdb": null,
     "seasons": "1",
     "genre": "Documentary, Biography"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Bettany Hughes' Lost Worlds: Gods & Myths",
+   "tvmaze_id": 96231,
+   "imdb_id": null,
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641087.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641087.jpg",
+   "genres": [
+    "History"
+   ],
+   "season": 1,
+   "latest": "2026-12-19",
+   "next": null,
+   "premiere": false,
+   "isNew": true,
+   "summary": "On a sun-soaked, globe-trotting adventure, Bettany explores the meaning of the ancient deities Artemis and Apollo with all the latest archaeological discoveries.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Bettany%20Hughes%27%20Lost%20Worlds%3A%20Gods%20%26%20Myths",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Channel 4"
    },
    "votes": 0
   },
