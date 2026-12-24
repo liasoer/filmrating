@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:25+00:00",
+ "updated": "2026-12-24T11:25+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -59,35 +59,6 @@
     "genre": "Crime, Drama, Mystery"
    },
    "votes": 171222
-  },
-  {
-   "title": "Emily in Paris",
-   "tvmaze_id": 41632,
-   "imdb_id": "tt8962124",
-   "platform": "Netflix",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630937.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630937.jpg",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Romance"
-   ],
-   "season": 6,
-   "latest": null,
-   "next": "2026-12-24",
-   "premiere": true,
-   "isNew": false,
-   "summary": "After landing her dream job in Paris, Chicago marketing exec Emily Cooper embraces her adventurous new life while juggling work, friends and romance.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Emily%20in%20Paris",
-   "ext": {
-    "kind": "series",
-    "tvm": 7,
-    "platform": "Netflix",
-    "imdb": "6.8",
-    "seasons": "6",
-    "genre": "Comedy, Drama, Romance"
-   },
-   "votes": 145198
   },
   {
    "title": "Tulsa King",
@@ -204,35 +175,6 @@
    "votes": 54903
   },
   {
-   "title": "Strike",
-   "tvmaze_id": 22390,
-   "imdb_id": "tt4276618",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1639862.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639862.jpg",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Mystery"
-   ],
-   "season": 7,
-   "latest": "2026-12-13",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Strike is a drama series based on the novels by Robert Galbraith. Cormoran Strike, an injured war veteran turned PI, and secretary Robin Ellacott seek the truth surrounding a mysterious death.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Strike",
-   "ext": {
-    "kind": "series",
-    "tvm": 8,
-    "platform": "BBC",
-    "imdb": "7.9",
-    "seasons": "7",
-    "genre": "Crime, Drama, Mystery"
-   },
-   "votes": 33908
-  },
-  {
    "title": "Shetland",
    "tvmaze_id": 1852,
    "imdb_id": "tt2396135",
@@ -311,7 +253,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Maxton%20Hall",
    "ext": {
     "kind": "series",
-    "tvm": 6.4,
+    "tvm": 6.3,
     "platform": "Prime Video",
     "imdb": "7.5",
     "seasons": "3",
@@ -390,7 +332,7 @@
    ],
    "season": 3,
    "latest": "2026-12-21",
-   "next": "2026-12-28",
+   "next": null,
    "premiere": true,
    "isNew": false,
    "summary": "Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
@@ -718,7 +660,7 @@
    "season": 38,
    "latest": "2026-12-20",
    "next": "2026-12-27",
-   "premiere": false,
+   "premiere": true,
    "isNew": false,
    "summary": "The people, places and stories making news in the British countryside.",
    "url": "https://www.justwatch.com/ch/Suche?q=Countryfile",
@@ -804,32 +746,10 @@
     "tvm": null,
     "platform": "HBO Max",
     "imdb": "6.9",
-    "seasons": null,
+    "seasons": "1",
     "genre": "Comedy, Reality-TV"
    },
    "votes": 8
-  },
-  {
-   "title": "Europe's Secret Christmas Markets",
-   "tvmaze_id": 96368,
-   "imdb_id": null,
-   "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1643273.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1643273.jpg",
-   "genres": [],
-   "season": 1,
-   "latest": "2026-12-19",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "Beat the crowds. With wonderful seasonal food and drink, breathtaking scenery, local crafts and twinkling lights, these are the Christmas markets off the beaten path.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Europe%27s%20Secret%20Christmas%20Markets",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Channel 4"
-   },
-   "votes": 0
   },
   {
    "title": "Tuff Pom",
@@ -952,8 +872,8 @@
     "Crime"
    ],
    "season": 1,
-   "latest": "2026-12-17",
-   "next": "2026-12-24",
+   "latest": "2026-12-24",
+   "next": null,
    "premiere": false,
    "isNew": true,
    "summary": "My Favorite Murder follows hosts Karen Kilgariff and Georgia Hardstark as they take their wildly popular podcast on tour across America, blending true crime, comedy, and deeply personal storytelling while inviting the passionate community of Murderinos that has grown around them to share their stories.",
@@ -1008,7 +928,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
    "ext": {
     "kind": "series",
-    "tvm": 7.1,
+    "tvm": 7,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -1037,7 +957,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
    "ext": {
     "kind": "series",
-    "tvm": 5.3,
+    "tvm": 5.7,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -1127,6 +1047,28 @@
    "votes": 0
   },
   {
+   "title": "Europe's Secret Christmas Markets",
+   "tvmaze_id": 96368,
+   "imdb_id": null,
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1643273.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1643273.jpg",
+   "genres": [],
+   "season": 1,
+   "latest": "2026-12-19",
+   "next": null,
+   "premiere": false,
+   "isNew": true,
+   "summary": "Beat the crowds. With wonderful seasonal food and drink, breathtaking scenery, local crafts and twinkling lights, these are the Christmas markets off the beaten path.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Europe%27s%20Secret%20Christmas%20Markets",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Channel 4"
+   },
+   "votes": 0
+  },
+  {
    "title": "Bettany Hughes' Lost Worlds: Gods & Myths",
    "tvmaze_id": 96231,
    "imdb_id": null,
@@ -1147,6 +1089,32 @@
     "kind": "series",
     "tvm": null,
     "platform": "Channel 4"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Call the Midwife: Sisters in Arms",
+   "tvmaze_id": 91075,
+   "imdb_id": "tt37316163",
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1648157.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/659/1648157.jpg",
+   "genres": [
+    "Drama",
+    "Medical",
+    "History"
+   ],
+   "season": 1,
+   "latest": null,
+   "next": "2026-12-25",
+   "premiere": true,
+   "isNew": true,
+   "summary": "In September 1939, Sister Monica Joan is in her prime, Sister Julienne and Sister Evangelina are young and zealous, and Nonnatus House is the beating heart of Poplar. Together with Sister Alice, and local GP Dr Kit, the nuns dedicate their lives to mothers, babies and the poor. But there is no gas and air, no penicillin, no cure for TB, and no welfare state. Then war is declared - and life gets even harder.The three young secular midwives who complete the team - Sybil, Olive and Marianne - receive a baptism of fire as the blackout and the Blitz take hold. While bombs rain from the sky, women g",
+   "url": "https://www.justwatch.com/ch/Suche?q=Call%20the%20Midwife%3A%20Sisters%20in%20Arms",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "BBC"
    },
    "votes": 0
   },
