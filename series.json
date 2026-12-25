@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:25+00:00",
+ "updated": "2026-12-25T11:29+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -44,8 +44,8 @@
     "Mystery"
    ],
    "season": 2,
-   "latest": "2026-12-18",
-   "next": "2026-12-25",
+   "latest": "2026-12-25",
+   "next": "2027-01-01",
    "premiere": false,
    "isNew": false,
    "summary": "Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make things right. But when Miami Metro's Angel Batista arrives with questions, Dexter realizes his past is catching up to him fast.",
@@ -102,8 +102,8 @@
     "Supernatural"
    ],
    "season": 4,
-   "latest": "2026-12-18",
-   "next": "2026-12-25",
+   "latest": "2026-12-25",
+   "next": "2027-01-01",
    "premiere": false,
    "isNew": false,
    "summary": "Yellowjackets follows a girls' high school soccer team. In 1975, the Dearborn High Yellowjackets became the first team in state history to qualify for the Girls' U.S. Soccer Championship Series in Manchester, NH. They never got the chance to compete. Equal parts survival epic, horror story and pitch black coming of age, Yellowjackets tells the story of the (un)lucky survivors of a plane crash deep in the Ontario wilderness, chronicling their descent from a friendly, cooperative team to warring, cannibalistic clans. At the same time, it follows the lives they've attempted to piece back together",
@@ -117,34 +117,6 @@
     "genre": "Drama, Horror, Mystery"
    },
    "votes": 117471
-  },
-  {
-   "title": "The Chosen",
-   "tvmaze_id": 47119,
-   "imdb_id": "tt5622316",
-   "platform": "Prime Video",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615872.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/646/1615872.jpg",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "season": 6,
-   "latest": "2026-12-14",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "The Chosen is the first-ever-multi-season TV show about the life of Jesus. Created outside of the Hollywood system, The Chosen allows us to see Him through the eyes of those who knew him. No matter where you are at in your journey with Jesus Christ, this TV show is for you.",
-   "url": "https://www.justwatch.com/ch/Suche?q=The%20Chosen",
-   "ext": {
-    "kind": "series",
-    "tvm": 5,
-    "platform": "Prime Video",
-    "imdb": "9.1",
-    "seasons": "7",
-    "genre": "Biography, Drama, History"
-   },
-   "votes": 73001
   },
   {
    "title": "The Gilded Age",
@@ -253,7 +225,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Maxton%20Hall",
    "ext": {
     "kind": "series",
-    "tvm": 6.3,
+    "tvm": 6.4,
     "platform": "Prime Video",
     "imdb": "7.5",
     "seasons": "3",
@@ -395,7 +367,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Other%20Bennet%20Sister",
    "ext": {
     "kind": "series",
-    "tvm": 6.7,
+    "tvm": 6.9,
     "platform": "BBC",
     "imdb": "8.3",
     "seasons": "1",
@@ -443,8 +415,8 @@
     "Comedy"
    ],
    "season": 2,
-   "latest": null,
-   "next": "2026-12-25",
+   "latest": "2026-12-25",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "Life after Motherland. Downsizing, facing the horror of modern teens - not even an alpha mum can do it alone. And then there's her mother...",
@@ -458,34 +430,6 @@
     "genre": "Comedy"
    },
    "votes": 4082
-  },
-  {
-   "title": "Hope Street",
-   "tvmaze_id": 57165,
-   "imdb_id": "tt14354984",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644775.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644775.jpg",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "season": 5,
-   "latest": "2026-12-14",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "The series is set in the fictional town of Port Devine on the Northern Ireland coast and will focus on Port Devine's police department – and the mysterious arrival of English Detective Constable Alimah Kahn, the first Muslim police officer in the town's history. The character-led series combines a long-running serial narrative with self-contained crime stories in each episode.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Hope%20Street",
-   "ext": {
-    "kind": "series",
-    "tvm": 5.9,
-    "platform": "BBC",
-    "imdb": "6.7",
-    "seasons": "3",
-    "genre": "Crime, Drama, Thriller"
-   },
-   "votes": 3472
   },
   {
    "title": "One Night in Idaho: The College Murders",
@@ -526,8 +470,8 @@
     "Comedy"
    ],
    "season": 3,
-   "latest": "2026-12-18",
-   "next": "2026-12-25",
+   "latest": "2026-12-25",
+   "next": "2027-01-01",
    "premiere": false,
    "isNew": false,
    "summary": "This irreverent late-night comedy series brings to life unbelievable ripped-from-the-headlines tales of the Sunshine State - straight from the people who live there. Featuring interviews from everyday Floridians and playful recreations starring a rotating cast of actors and comedians, including Anna Faris, Jake Johnson, Randall Park, Juliette Lewis, Sam Richardson, Ego Nwodim and more, this hilarious and outrageous series sheds light on the viral, wacky and weird. Covering diverse topics - from mermaids to witches, extreme fantasies and feral bunnies with equal parts humor and heart, IT'S FLOR",
@@ -712,7 +656,7 @@
    "season": 3,
    "latest": "2026-12-21",
    "next": "2026-12-28",
-   "premiere": true,
+   "premiere": false,
    "isNew": false,
    "summary": "Here Come the Irish documents life on and off the field of the legendary University of Notre Dame Fighting Irish football team through exclusive behind-the-scenes footage and interviews with those closest to the program.",
    "url": "https://www.justwatch.com/ch/Suche?q=Here%20Come%20the%20Irish",
@@ -750,32 +694,6 @@
     "genre": "Comedy, Reality-TV"
    },
    "votes": 8
-  },
-  {
-   "title": "Tuff Pom",
-   "tvmaze_id": 96077,
-   "imdb_id": null,
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1634321.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634321.jpg",
-   "genres": [
-    "Comedy",
-    "Children",
-    "Family"
-   ],
-   "season": 1,
-   "latest": "2026-12-14",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Goofy, upbeat, animated comedy about two Pomeranian brothers, Tuff Pom and Pompeii.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Tuff%20Pom",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "BBC"
-   },
-   "votes": 0
   },
   {
    "title": "Prue and Sandi's South African Adventure",
@@ -853,7 +771,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Ted%3A%20The%20Animated%20Series",
    "ext": {
     "kind": "series",
-    "tvm": null,
+    "tvm": 5,
     "platform": "Peacock",
     "imdb": null,
     "seasons": "1",
@@ -928,7 +846,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
    "ext": {
     "kind": "series",
-    "tvm": 7,
+    "tvm": 6.9,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -957,7 +875,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
    "ext": {
     "kind": "series",
-    "tvm": 5.7,
+    "tvm": 5.8,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -978,15 +896,15 @@
     "Crime"
    ],
    "season": 1,
-   "latest": "2026-12-18",
-   "next": "2026-12-25",
+   "latest": "2026-12-25",
+   "next": "2027-01-01",
    "premiere": true,
    "isNew": true,
    "summary": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia. Recruiting an ambitious protégé, a loyal driver, and a growing network of eccentric partners, Lee transforms small hustles into big business. But, every new score raises the stakes, and as his influence grows, so do the risks, forcing Lee to stay one grift ahead. Frisco may not know it yet, but its new king has arrived.",
    "url": "https://www.justwatch.com/ch/Suche?q=Frisco%20King",
    "ext": {
     "kind": "series",
-    "tvm": null,
+    "tvm": 2.4,
     "platform": "Paramount+",
     "imdb": null,
     "seasons": "1",
@@ -1093,6 +1011,34 @@
    "votes": 0
   },
   {
+   "title": "Harry Potter",
+   "tvmaze_id": 68803,
+   "imdb_id": "tt13918446",
+   "platform": "HBO Max",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1621498.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/648/1621498.jpg",
+   "genres": [
+    "Fantasy",
+    "Supernatural"
+   ],
+   "season": 1,
+   "latest": "2026-12-25",
+   "next": "2027-01-03",
+   "premiere": true,
+   "isNew": true,
+   "summary": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Harry%20Potter",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "HBO Max",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Adventure, Drama, Fantasy"
+   },
+   "votes": 0
+  },
+  {
    "title": "Call the Midwife: Sisters in Arms",
    "tvmaze_id": 91075,
    "imdb_id": "tt37316163",
@@ -1105,8 +1051,8 @@
     "History"
    ],
    "season": 1,
-   "latest": null,
-   "next": "2026-12-25",
+   "latest": "2026-12-25",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "In September 1939, Sister Monica Joan is in her prime, Sister Julienne and Sister Evangelina are young and zealous, and Nonnatus House is the beating heart of Poplar. Together with Sister Alice, and local GP Dr Kit, the nuns dedicate their lives to mothers, babies and the poor. But there is no gas and air, no penicillin, no cure for TB, and no welfare state. Then war is declared - and life gets even harder.The three young secular midwives who complete the team - Sybil, Olive and Marianne - receive a baptism of fire as the blackout and the Blitz take hold. While bombs rain from the sky, women g",
@@ -1115,34 +1061,6 @@
     "kind": "series",
     "tvm": null,
     "platform": "BBC"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Harry Potter",
-   "tvmaze_id": 68803,
-   "imdb_id": "tt13918446",
-   "platform": "HBO Max",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1621498.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/648/1621498.jpg",
-   "genres": [
-    "Fantasy",
-    "Supernatural"
-   ],
-   "season": 1,
-   "latest": null,
-   "next": "2026-12-25",
-   "premiere": true,
-   "isNew": true,
-   "summary": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Harry%20Potter",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "HBO Max",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Adventure, Drama, Fantasy"
    },
    "votes": 0
   },
