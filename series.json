@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:29+00:00",
+ "updated": "2026-12-26T10:56+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -246,8 +246,8 @@
     "Crime"
    ],
    "season": 2,
-   "latest": null,
-   "next": "2026-12-26",
+   "latest": "2026-12-26",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "Can accidental detective John 'Ludwig' Taylor crack the biggest puzzle of his life - finding his missing brother?",
@@ -423,7 +423,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Amandaland",
    "ext": {
     "kind": "series",
-    "tvm": 7.1,
+    "tvm": 7,
     "platform": "BBC",
     "imdb": "7.5",
     "seasons": "2",
@@ -512,34 +512,6 @@
     "genre": "Crime, Drama, Romance"
    },
    "votes": 1555
-  },
-  {
-   "title": "24 Hours in Police Custody",
-   "tvmaze_id": 4156,
-   "imdb_id": "tt4116046",
-   "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/20/50236.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/20/50236.jpg",
-   "genres": [
-    "Drama",
-    "Crime"
-   ],
-   "season": 14,
-   "latest": "2026-12-15",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Bedfordshire Police allowed more than 80 cameras to follow their work for this landmark documentary series from the makers of 24 Hours in A&E.",
-   "url": "https://www.justwatch.com/ch/Suche?q=24%20Hours%20in%20Police%20Custody",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.1,
-    "platform": "Channel 4",
-    "imdb": "8.4",
-    "seasons": "14",
-    "genre": "Documentary, Crime"
-   },
-   "votes": 1028
   },
   {
    "title": "Inside the Factory",
@@ -696,34 +668,6 @@
    "votes": 8
   },
   {
-   "title": "Prue and Sandi's South African Adventure",
-   "tvmaze_id": 95768,
-   "imdb_id": "tt51672930",
-   "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1633190.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633190.jpg",
-   "genres": [
-    "Adventure",
-    "Travel"
-   ],
-   "season": 1,
-   "latest": "2026-12-22",
-   "next": "2026-12-29",
-   "premiere": false,
-   "isNew": true,
-   "summary": "Prue Leith and Sandi Toksvig take in South Africa's vibrant culture and history, as they enjoy an unforgettable adventure around the country Prue was born and brought up in.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Prue%20and%20Sandi%27s%20South%20African%20Adventure",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Channel 4",
-    "imdb": null,
-    "seasons": null,
-    "genre": "Documentary"
-   },
-   "votes": 0
-  },
-  {
    "title": "Unaccustomed Earth",
    "tvmaze_id": 84274,
    "imdb_id": "tt36634761",
@@ -846,7 +790,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
    "ext": {
     "kind": "series",
-    "tvm": 6.9,
+    "tvm": 7,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -875,7 +819,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
    "ext": {
     "kind": "series",
-    "tvm": 5.8,
+    "tvm": 5.9,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -1011,6 +955,34 @@
    "votes": 0
   },
   {
+   "title": "Prue and Sandi's South African Adventure",
+   "tvmaze_id": 95768,
+   "imdb_id": "tt51672930",
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1633190.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633190.jpg",
+   "genres": [
+    "Adventure",
+    "Travel"
+   ],
+   "season": 1,
+   "latest": "2026-12-22",
+   "next": "2026-12-29",
+   "premiere": false,
+   "isNew": true,
+   "summary": "Prue Leith and Sandi Toksvig take in South Africa's vibrant culture and history, as they enjoy an unforgettable adventure around the country Prue was born and brought up in.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Prue%20and%20Sandi%27s%20South%20African%20Adventure",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Channel 4",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Documentary"
+   },
+   "votes": 0
+  },
+  {
    "title": "Harry Potter",
    "tvmaze_id": 68803,
    "imdb_id": "tt13918446",
@@ -1030,7 +1002,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Harry%20Potter",
    "ext": {
     "kind": "series",
-    "tvm": null,
+    "tvm": 7.4,
     "platform": "HBO Max",
     "imdb": null,
     "seasons": "1",
@@ -1043,8 +1015,8 @@
    "tvmaze_id": 91075,
    "imdb_id": "tt37316163",
    "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1648157.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/659/1648157.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1648461.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/659/1648461.jpg",
    "genres": [
     "Drama",
     "Medical",
