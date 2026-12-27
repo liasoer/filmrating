@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:56+00:00",
+ "updated": "2026-12-27T11:07+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -295,8 +295,8 @@
    "tvmaze_id": 59249,
    "imdb_id": "tt15428778",
    "platform": "AMC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/548/1371382.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371382.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644586.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644586.jpg",
    "genres": [
     "Drama",
     "Fantasy",
@@ -304,7 +304,7 @@
    ],
    "season": 3,
    "latest": "2026-12-21",
-   "next": null,
+   "next": "2027-01-06",
    "premiere": true,
    "isNew": false,
    "summary": "Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
@@ -574,8 +574,8 @@
     "Nature"
    ],
    "season": 38,
-   "latest": "2026-12-20",
-   "next": "2026-12-27",
+   "latest": "2026-12-27",
+   "next": "2027-01-03",
    "premiere": true,
    "isNew": false,
    "summary": "The people, places and stories making news in the British countryside.",
@@ -848,7 +848,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Frisco%20King",
    "ext": {
     "kind": "series",
-    "tvm": 2.4,
+    "tvm": 2.2,
     "platform": "Paramount+",
     "imdb": null,
     "seasons": "1",
@@ -1002,7 +1002,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Harry%20Potter",
    "ext": {
     "kind": "series",
-    "tvm": 7.4,
+    "tvm": 7.3,
     "platform": "HBO Max",
     "imdb": null,
     "seasons": "1",
@@ -1086,6 +1086,34 @@
     "imdb": null,
     "seasons": "1",
     "genre": "Crime, Drama"
+   },
+   "votes": 0
+  },
+  {
+   "title": "The Wanted Man",
+   "tvmaze_id": 84521,
+   "imdb_id": "tt36842987",
+   "platform": "Apple TV+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1642325.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/656/1642325.jpg",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "season": 1,
+   "latest": null,
+   "next": "2027-01-06",
+   "premiere": true,
+   "isNew": true,
+   "summary": "The Wanted Man charts the rise and fall of Felix Carmichael, the elusive and powerful head of notorious British crime syndicate ‘The Capital.' Untouchable for twenty years, Carmichael is finally apprehended, but while he's held in the infamous Staplehurst prison, it becomes clear that he's been betrayed by one of his own. As the traitor moves to dismantle the empire he has built, Carmichael must risk everything in a daring escape. Willing to stop at nothing to take his revenge, if he succeeds, he'll be a wanted man once more.",
+   "url": "https://www.justwatch.com/ch/Suche?q=The%20Wanted%20Man",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Apple TV+",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Crime, Drama, Thriller"
    },
    "votes": 0
   }
