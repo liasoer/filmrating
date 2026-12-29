@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:59+00:00",
+ "updated": "2026-12-29T12:24+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -15,8 +15,8 @@
     "Mystery"
    ],
    "season": 6,
-   "latest": "2026-12-22",
-   "next": "2026-12-29",
+   "latest": "2026-12-29",
+   "next": "2027-01-05",
    "premiere": false,
    "isNew": false,
    "summary": "Only Murders in the Building follows three New Yorkers who find they have a mutual interest in solving true crime – but limit their amateur sleuthing to only murders in their building.",
@@ -87,35 +87,6 @@
     "genre": "Crime, Drama, Mystery"
    },
    "votes": 171222
-  },
-  {
-   "title": "Tulsa King",
-   "tvmaze_id": 59344,
-   "imdb_id": "tt16358384",
-   "platform": "Paramount+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615902.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/646/1615902.jpg",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Crime"
-   ],
-   "season": 4,
-   "latest": "2026-12-18",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Tulsa King follows New York mafia capo Dwight \"The General\" Manfredi, just after he is released from prison after 25 years and unceremoniously exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a \"crew\" from a group of unlikely characters, to help him establish a new criminal empire in a place that, to him, might as well be another planet.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Tulsa%20King",
-   "ext": {
-    "kind": "series",
-    "tvm": 7.6,
-    "platform": "Paramount+",
-    "imdb": "7.9",
-    "seasons": "4",
-    "genre": "Action, Crime, Drama"
-   },
-   "votes": 121614
   },
   {
    "title": "Yellowjackets",
@@ -195,7 +166,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Bad%20Monkey",
    "ext": {
     "kind": "series",
-    "tvm": 7.5,
+    "tvm": 7.6,
     "platform": "Apple TV+",
     "imdb": "7.4",
     "seasons": "2",
@@ -525,8 +496,8 @@
     "Drama"
    ],
    "season": 6,
-   "latest": "2026-12-22",
-   "next": "2026-12-29",
+   "latest": "2026-12-29",
+   "next": "2027-01-05",
    "premiere": false,
    "isNew": false,
    "summary": "The riveting story of a woman named Ruth who kidnaps her young daughter to join her in the dark underworld of a fanatical religious cult. Based on a character introduced in Tyler Perry's The Oval.",
@@ -550,8 +521,8 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/607/1517643.jpg",
    "genres": [],
    "season": 11,
-   "latest": null,
-   "next": "2026-12-29",
+   "latest": "2026-12-29",
+   "next": "2027-01-05",
    "premiere": false,
    "isNew": false,
    "summary": "Paddy McGuinness and Cherry Healey hit factory floors across Britain for a snoop around their supersized production lines. What are the secrets behind our supermarket staples?",
@@ -696,145 +667,6 @@
    "votes": 8
   },
   {
-   "title": "Nocturne",
-   "tvmaze_id": 66811,
-   "imdb_id": "tt26598805",
-   "platform": "Apple TV+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1609134.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609134.jpg",
-   "genres": [
-    "Drama",
-    "Crime",
-    "Thriller"
-   ],
-   "season": 1,
-   "latest": "2026-12-23",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Nocturne tells the story of Jonah Lynn, an ex-soldier turned homicide detective who, tired of working the tough streets of Philadelphia, moves to a small town in Western Pennsylvania for a quiet life. But, as the town and his family come under attack from the diabolically cunning serial killer Jurek Walter, Jonah must protect all that he holds dear. When the desperate search for Jurek's last missing victim forces Jonah to send his adopted daughter, FBI Agent Saga Bauer, up against Jurek, how far will Jonah go?",
-   "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
-   "ext": {
-    "kind": "series",
-    "tvm": 6.9,
-    "platform": "Apple TV+",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Crime, Drama, Thriller"
-   },
-   "votes": 0
-  },
-  {
-   "title": "12 12 12",
-   "tvmaze_id": 84261,
-   "imdb_id": "tt32375763",
-   "platform": "Apple TV+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628295.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628295.jpg",
-   "genres": [
-    "Drama",
-    "Action",
-    "Crime"
-   ],
-   "season": 1,
-   "latest": "2026-12-23",
-   "next": null,
-   "premiere": false,
-   "isNew": true,
-   "summary": "Each episode of 12 12 12 unfolds across three timelines of a heist: the 12 months of planning, the 12 hours of the heist and the 12 days following it. The series follows a disgraced FBI agent and an American career criminal as they play a zero-sum game of cat and mouse across Europe. At the center of it all is the daring, epic raid on a bank vault deep beneath the streets of Zurich.",
-   "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
-   "ext": {
-    "kind": "series",
-    "tvm": 6,
-    "platform": "Apple TV+",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Crime, Drama, Thriller"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Frisco King",
-   "tvmaze_id": 85216,
-   "imdb_id": "tt37196475",
-   "platform": "Paramount+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644215.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644215.jpg",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Crime"
-   ],
-   "season": 1,
-   "latest": "2026-12-25",
-   "next": "2027-01-01",
-   "premiere": true,
-   "isNew": true,
-   "summary": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia. Recruiting an ambitious protégé, a loyal driver, and a growing network of eccentric partners, Lee transforms small hustles into big business. But, every new score raises the stakes, and as his influence grows, so do the risks, forcing Lee to stay one grift ahead. Frisco may not know it yet, but its new king has arrived.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Frisco%20King",
-   "ext": {
-    "kind": "series",
-    "tvm": 3,
-    "platform": "Paramount+",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Crime, Drama"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Living the Dream",
-   "tvmaze_id": 95766,
-   "imdb_id": "tt38935871",
-   "platform": "Netflix",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644737.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644737.jpg",
-   "genres": [
-    "Comedy"
-   ],
-   "season": 1,
-   "latest": "2026-12-18",
-   "next": null,
-   "premiere": true,
-   "isNew": true,
-   "summary": "Following best friends Des and Ray, a pair of guys who think they should have made it by now, but are stuck working at a save-the-planet company called Ecofood. They must navigate awkward workplace romance, HR blunders, directives from the L.A. office and Ray's dad's disapproval.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Living%20the%20Dream",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Netflix",
-    "imdb": null,
-    "seasons": null,
-    "genre": "Animation, Comedy"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Timberlake",
-   "tvmaze_id": 95928,
-   "imdb_id": "tt52101992",
-   "platform": "Apple TV+",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1646354.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646354.jpg",
-   "genres": [],
-   "season": 1,
-   "latest": "2026-12-23",
-   "next": null,
-   "premiere": false,
-   "isNew": true,
-   "summary": "An expansive portrait of the life and career of multi-hyphenate artist and icon Justin Timberlake. Raw, reflective and revealing, Timberlake sits down to discuss the triumphs that made him a global success, his personal perspective beyond the headlines and the challenges he's faced behind the scenes.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Timberlake",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Apple TV+",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Documentary, Biography"
-   },
-   "votes": 0
-  },
-  {
    "title": "Europe's Secret Christmas Markets",
    "tvmaze_id": 96368,
    "imdb_id": null,
@@ -892,8 +724,8 @@
     "Travel"
    ],
    "season": 1,
-   "latest": "2026-12-22",
-   "next": "2026-12-29",
+   "latest": "2026-12-29",
+   "next": null,
    "premiere": false,
    "isNew": true,
    "summary": "Prue Leith and Sandi Toksvig take in South Africa's vibrant culture and history, as they enjoy an unforgettable adventure around the country Prue was born and brought up in.",
@@ -905,6 +737,89 @@
     "imdb": null,
     "seasons": null,
     "genre": "Documentary"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Nocturne",
+   "tvmaze_id": 66811,
+   "imdb_id": "tt26598805",
+   "platform": "Apple TV+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1609134.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609134.jpg",
+   "genres": [
+    "Drama",
+    "Crime",
+    "Thriller"
+   ],
+   "season": 1,
+   "latest": "2026-12-23",
+   "next": null,
+   "premiere": false,
+   "isNew": false,
+   "summary": "Nocturne tells the story of Jonah Lynn, an ex-soldier turned homicide detective who, tired of working the tough streets of Philadelphia, moves to a small town in Western Pennsylvania for a quiet life. But, as the town and his family come under attack from the diabolically cunning serial killer Jurek Walter, Jonah must protect all that he holds dear. When the desperate search for Jurek's last missing victim forces Jonah to send his adopted daughter, FBI Agent Saga Bauer, up against Jurek, how far will Jonah go?",
+   "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
+   "ext": {
+    "kind": "series",
+    "tvm": 6.9,
+    "platform": "Apple TV+",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Crime, Drama, Thriller"
+   },
+   "votes": 0
+  },
+  {
+   "title": "12 12 12",
+   "tvmaze_id": 84261,
+   "imdb_id": "tt32375763",
+   "platform": "Apple TV+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628295.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/651/1628295.jpg",
+   "genres": [
+    "Drama",
+    "Action",
+    "Crime"
+   ],
+   "season": 1,
+   "latest": "2026-12-23",
+   "next": null,
+   "premiere": false,
+   "isNew": false,
+   "summary": "Each episode of 12 12 12 unfolds across three timelines of a heist: the 12 months of planning, the 12 hours of the heist and the 12 days following it. The series follows a disgraced FBI agent and an American career criminal as they play a zero-sum game of cat and mouse across Europe. At the center of it all is the daring, epic raid on a bank vault deep beneath the streets of Zurich.",
+   "url": "https://www.justwatch.com/ch/Suche?q=12%2012%2012",
+   "ext": {
+    "kind": "series",
+    "tvm": 6,
+    "platform": "Apple TV+",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Crime, Drama, Thriller"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Timberlake",
+   "tvmaze_id": 95928,
+   "imdb_id": "tt52101992",
+   "platform": "Apple TV+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1646354.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646354.jpg",
+   "genres": [],
+   "season": 1,
+   "latest": "2026-12-23",
+   "next": null,
+   "premiere": false,
+   "isNew": true,
+   "summary": "An expansive portrait of the life and career of multi-hyphenate artist and icon Justin Timberlake. Raw, reflective and revealing, Timberlake sits down to discuss the triumphs that made him a global success, his personal perspective beyond the headlines and the challenges he's faced behind the scenes.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Timberlake",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Apple TV+",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Documentary, Biography"
    },
    "votes": 0
   },
@@ -961,6 +876,35 @@
    "votes": 0
   },
   {
+   "title": "Frisco King",
+   "tvmaze_id": 85216,
+   "imdb_id": "tt37196475",
+   "platform": "Paramount+",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1644215.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644215.jpg",
+   "genres": [
+    "Drama",
+    "Comedy",
+    "Crime"
+   ],
+   "season": 1,
+   "latest": "2026-12-25",
+   "next": "2027-01-01",
+   "premiere": false,
+   "isNew": true,
+   "summary": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia. Recruiting an ambitious protégé, a loyal driver, and a growing network of eccentric partners, Lee transforms small hustles into big business. But, every new score raises the stakes, and as his influence grows, so do the risks, forcing Lee to stay one grift ahead. Frisco may not know it yet, but its new king has arrived.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Frisco%20King",
+   "ext": {
+    "kind": "series",
+    "tvm": 3.9,
+    "platform": "Paramount+",
+    "imdb": null,
+    "seasons": "1",
+    "genre": "Crime, Drama"
+   },
+   "votes": 0
+  },
+  {
    "title": "Call the Midwife: Sisters in Arms",
    "tvmaze_id": 91075,
    "imdb_id": "tt37316163",
@@ -979,6 +923,28 @@
    "isNew": true,
    "summary": "In September 1939, Sister Monica Joan is in her prime, Sister Julienne and Sister Evangelina are young and zealous, and Nonnatus House is the beating heart of Poplar. Together with Sister Alice, and local GP Dr Kit, the nuns dedicate their lives to mothers, babies and the poor. But there is no gas and air, no penicillin, no cure for TB, and no welfare state. Then war is declared - and life gets even harder.The three young secular midwives who complete the team - Sybil, Olive and Marianne - receive a baptism of fire as the blackout and the Blitz take hold. While bombs rain from the sky, women g",
    "url": "https://www.justwatch.com/ch/Suche?q=Call%20the%20Midwife%3A%20Sisters%20in%20Arms",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "BBC"
+   },
+   "votes": 0
+  },
+  {
+   "title": "The Double Life of Charles Dickens",
+   "tvmaze_id": 96621,
+   "imdb_id": "tt53369143",
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1649133.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/659/1649133.jpg",
+   "genres": [],
+   "season": 1,
+   "latest": "2026-12-29",
+   "next": null,
+   "premiere": true,
+   "isNew": true,
+   "summary": "Charles Dickens - the toast of Victorian London. Behind the celebrated novelist was a man inspired by the teeming, scandal-ridden city surrounding him - and his own traumatic past.",
+   "url": "https://www.justwatch.com/ch/Suche?q=The%20Double%20Life%20of%20Charles%20Dickens",
    "ext": {
     "kind": "series",
     "tvm": null,
@@ -1040,6 +1006,31 @@
    "votes": 0
   },
   {
+   "title": "Rick Stein's Australia",
+   "tvmaze_id": 89551,
+   "imdb_id": null,
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/606/1517368.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/606/1517368.jpg",
+   "genres": [
+    "Food",
+    "Travel"
+   ],
+   "season": 2,
+   "latest": null,
+   "next": "2027-01-05",
+   "premiere": true,
+   "isNew": false,
+   "summary": "Rick revisits his Aussie home from home. Catching up with old friends and foodie favourites, he explores exciting new dishes, from the arid Outback to the dazzling Sapphire Coast.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Rick%20Stein%27s%20Australia",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "BBC"
+   },
+   "votes": 0
+  },
+  {
    "title": "The Wanted Man",
    "tvmaze_id": 84521,
    "imdb_id": "tt36842987",
@@ -1088,6 +1079,31 @@
     "kind": "series",
     "tvm": null,
     "platform": "Netflix"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Kaleb Off The Farm",
+   "tvmaze_id": 95427,
+   "imdb_id": "tt49932124",
+   "platform": "Prime Video",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/658/1645382.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645382.jpg",
+   "genres": [],
+   "season": 1,
+   "latest": null,
+   "next": "2027-01-08",
+   "premiere": true,
+   "isNew": true,
+   "summary": "Clarkson's Farm breakout star Kaleb Cooper is going solo in a brand-new series—swapping Chipping Norton for the Australian outback.Kaleb Off The Farm follows the farming contractor on his first-ever solo trip abroad, and his first time on a plane, as he heads Down Under with dreams of striking it rich in Australian farming. But first he'll need to conquer wheat fields the size of small countries, round up wild cattle on horseback, and learn the hard way that crocodiles aren't just oversized farm dogs.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Kaleb%20Off%20The%20Farm",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Prime Video",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Documentary, Reality-TV"
    },
    "votes": 0
   }
