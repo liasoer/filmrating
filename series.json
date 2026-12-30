@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:24+00:00",
+ "updated": "2026-12-30T11:48+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -158,8 +158,8 @@
     "Crime"
    ],
    "season": 2,
-   "latest": "2026-12-23",
-   "next": "2026-12-30",
+   "latest": "2026-12-30",
+   "next": "2027-01-06",
    "premiere": false,
    "isNew": false,
    "summary": "Bad Monkey tells the story of Andrew Yancy, a one-time detective demoted to restaurant inspector in Southern Florida. A severed arm found by a tourist out fishing pulls Yancy into the world of greed and corruption that decimates the land and environment in both Florida and the Bahamas. And yes, there's a monkey.",
@@ -244,15 +244,15 @@
     "Sports"
    ],
    "season": 2,
-   "latest": "2026-12-23",
-   "next": "2026-12-30",
+   "latest": "2026-12-30",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "Pryce Cahill is an over-the-hill, ex-pro golfer whose career was derailed prematurely 20 years ago. After the collapse of his marriage and getting fired from his job at an Indiana sporting goods store, Pryce hedges his bets, and future, entirely on a troubled 17-year-old golf phenom named Santi. Stick is a heartfelt, feel-good comedy about a found family and their relationships set within the world of golf as it's never been shown before.",
    "url": "https://www.justwatch.com/ch/Suche?q=Stick",
    "ext": {
     "kind": "series",
-    "tvm": 6.4,
+    "tvm": 6.3,
     "platform": "Apple TV+",
     "imdb": "7.2",
     "seasons": "2",
@@ -288,6 +288,34 @@
     "genre": "Drama, Fantasy"
    },
    "votes": 20226
+  },
+  {
+   "title": "Silent Witness",
+   "tvmaze_id": 938,
+   "imdb_id": "tt0115355",
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/614/1535083.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/614/1535083.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "season": 30,
+   "latest": null,
+   "next": "2027-01-04",
+   "premiere": true,
+   "isNew": false,
+   "summary": "Expert forensic pathologists speak on behalf of the voiceless in this compelling crime drama.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Silent%20Witness",
+   "ext": {
+    "kind": "series",
+    "tvm": 7.6,
+    "platform": "BBC",
+    "imdb": "7.9",
+    "seasons": "29",
+    "genre": "Crime, Drama, Mystery"
+   },
+   "votes": 15763
   },
   {
    "title": "Untold",
@@ -513,6 +541,34 @@
    "votes": 1555
   },
   {
+   "title": "24 Hours in Police Custody",
+   "tvmaze_id": 4156,
+   "imdb_id": "tt4116046",
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/20/50236.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/20/50236.jpg",
+   "genres": [
+    "Drama",
+    "Crime"
+   ],
+   "season": 15,
+   "latest": null,
+   "next": "2027-01-03",
+   "premiere": true,
+   "isNew": false,
+   "summary": "Bedfordshire Police allowed more than 80 cameras to follow their work for this landmark documentary series from the makers of 24 Hours in A&E.",
+   "url": "https://www.justwatch.com/ch/Suche?q=24%20Hours%20in%20Police%20Custody",
+   "ext": {
+    "kind": "series",
+    "tvm": 6.1,
+    "platform": "Channel 4",
+    "imdb": "8.4",
+    "seasons": "14",
+    "genre": "Documentary, Crime"
+   },
+   "votes": 1028
+  },
+  {
    "title": "Inside the Factory",
    "tvmaze_id": 19291,
    "imdb_id": "tt4903514",
@@ -615,6 +671,31 @@
    "votes": 59
   },
   {
+   "title": "Rip Off Britain",
+   "tvmaze_id": 3378,
+   "imdb_id": "tt1691390",
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/607/1517921.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/607/1517921.jpg",
+   "genres": [],
+   "season": 20,
+   "latest": null,
+   "next": "2027-01-04",
+   "premiere": true,
+   "isNew": false,
+   "summary": "The Rip Off Britain team is ready to tackle the issues that most matter to you - from bills and bad customer service, to holidays and food.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Rip%20Off%20Britain",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "BBC",
+    "imdb": "6.8",
+    "seasons": "17",
+    "genre": "Reality-TV"
+   },
+   "votes": 42
+  },
+  {
    "title": "Here Come the Irish",
    "tvmaze_id": 78966,
    "imdb_id": "tt33299244",
@@ -667,50 +748,29 @@
    "votes": 8
   },
   {
-   "title": "Europe's Secret Christmas Markets",
-   "tvmaze_id": 96368,
-   "imdb_id": null,
+   "title": "UNTOLD",
+   "tvmaze_id": 64961,
+   "imdb_id": "tt28234493",
    "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1643273.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/657/1643273.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/569/1422643.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/569/1422643.jpg",
    "genres": [],
-   "season": 1,
-   "latest": "2026-12-19",
+   "season": 7,
+   "latest": "2026-12-28",
    "next": null,
    "premiere": false,
-   "isNew": true,
-   "summary": "Beat the crowds. With wonderful seasonal food and drink, breathtaking scenery, local crafts and twinkling lights, these are the Christmas markets off the beaten path.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Europe%27s%20Secret%20Christmas%20Markets",
+   "isNew": false,
+   "summary": "UNTOLD pushes boundaries with unparalleled access, fearless storytelling, and raw honesty — featuring a fresh slate of compelling documentaries that reveal what's really happening behind closed doors.",
+   "url": "https://www.justwatch.com/ch/Suche?q=UNTOLD",
    "ext": {
     "kind": "series",
     "tvm": null,
-    "platform": "Channel 4"
+    "platform": "Channel 4",
+    "imdb": null,
+    "seasons": "6",
+    "genre": "Documentary"
    },
-   "votes": 0
-  },
-  {
-   "title": "Bettany Hughes' Lost Worlds: Gods & Myths",
-   "tvmaze_id": 96231,
-   "imdb_id": null,
-   "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/656/1641087.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641087.jpg",
-   "genres": [
-    "History"
-   ],
-   "season": 1,
-   "latest": "2026-12-19",
-   "next": null,
-   "premiere": false,
-   "isNew": true,
-   "summary": "On a sun-soaked, globe-trotting adventure, Bettany explores the meaning of the ancient deities Artemis and Apollo with all the latest archaeological discoveries.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Bettany%20Hughes%27%20Lost%20Worlds%3A%20Gods%20%26%20Myths",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Channel 4"
-   },
-   "votes": 0
+   "votes": 7
   },
   {
    "title": "Prue and Sandi's South African Adventure",
@@ -867,7 +927,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Harry%20Potter",
    "ext": {
     "kind": "series",
-    "tvm": 7.4,
+    "tvm": 7.5,
     "platform": "HBO Max",
     "imdb": null,
     "seasons": "1",
@@ -896,7 +956,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Frisco%20King",
    "ext": {
     "kind": "series",
-    "tvm": 3.9,
+    "tvm": 4.2,
     "platform": "Paramount+",
     "imdb": null,
     "seasons": "1",
@@ -1027,6 +1087,30 @@
     "kind": "series",
     "tvm": null,
     "platform": "BBC"
+   },
+   "votes": 0
+  },
+  {
+   "title": "What Not to Eat",
+   "tvmaze_id": 86815,
+   "imdb_id": null,
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/607/1517665.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/607/1517665.jpg",
+   "genres": [
+    "Food"
+   ],
+   "season": 2,
+   "latest": null,
+   "next": "2027-01-05",
+   "premiere": true,
+   "isNew": false,
+   "summary": "In What Not to Eat, award-winning scientist Professor Tim Spector will be helping the UK navigate the baffling world of ultra-processed foods (UPFs), thought to directly contribute to the UK's rising obesity rates.As well as the usual junk food and ready meal suspects, Professor Spector will highlight how seemingly healthy ‘low-fat', ‘low calorie' options are hiding some ultra processed health horrors. He'll then be offering nutritious alternatives and take us back to basics, showing us what to shop, cook and eat in a bid to transform the nation's health.",
+   "url": "https://www.justwatch.com/ch/Suche?q=What%20Not%20to%20Eat",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Channel 4"
    },
    "votes": 0
   },
