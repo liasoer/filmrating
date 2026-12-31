@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:48+00:00",
+ "updated": "2026-12-31T12:13+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -118,34 +118,6 @@
    "votes": 117471
   },
   {
-   "title": "The Gilded Age",
-   "tvmaze_id": 34685,
-   "imdb_id": "tt4406178",
-   "platform": "HBO Max",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/648/1622443.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/648/1622443.jpg",
-   "genres": [
-    "Drama",
-    "History"
-   ],
-   "season": 4,
-   "latest": "2026-12-20",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "The American Gilded Age was a period of immense economic change, of huge fortunes made and lost, and the rise of disparity between old money and new.Against this backdrop of change, the story begins in 1882 — introducing young Marian Brook, the orphaned daughter of a Union general, who moves into the New York City home of her thoroughly old money aunts Agnes van Rhijn and Ada Brook. Accompanied by Peggy Scott, an accomplished African-American woman, Marian inadvertently becomes enmeshed in a social war between one of her aunts, a scion of the old money set, and her stupendously rich neighbors,",
-   "url": "https://www.justwatch.com/ch/Suche?q=The%20Gilded%20Age",
-   "ext": {
-    "kind": "series",
-    "tvm": 7.5,
-    "platform": "HBO Max",
-    "imdb": "8.1",
-    "seasons": "4",
-    "genre": "Drama"
-   },
-   "votes": 54903
-  },
-  {
    "title": "Bad Monkey",
    "tvmaze_id": 56778,
    "imdb_id": "tt15203646",
@@ -252,7 +224,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Stick",
    "ext": {
     "kind": "series",
-    "tvm": 6.3,
+    "tvm": 6.4,
     "platform": "Apple TV+",
     "imdb": "7.2",
     "seasons": "2",
@@ -343,35 +315,6 @@
     "genre": "Documentary, Biography, Crime"
    },
    "votes": 10339
-  },
-  {
-   "title": "The Other Bennet Sister",
-   "tvmaze_id": 80059,
-   "imdb_id": "tt37022512",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/617/1544880.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/617/1544880.jpg",
-   "genres": [
-    "Drama",
-    "Romance",
-    "History"
-   ],
-   "season": 1,
-   "latest": "2026-12-20",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "The Other Bennet Sister is a fresh spin around the ballroom for one of Jane Austen's most unassuming characters: Mary Bennet – the seemingly unremarkable and overlooked middle sister in Jane Austen's Pride and Prejudice. The series takes as its premise that - when it comes to the Bennet sisters - while we dream of being Lizzy, in reality most us are more like Mary...Unlike her sisters, Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer… overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… ",
-   "url": "https://www.justwatch.com/ch/Suche?q=The%20Other%20Bennet%20Sister",
-   "ext": {
-    "kind": "series",
-    "tvm": 7.1,
-    "platform": "BBC",
-    "imdb": "8.3",
-    "seasons": "1",
-    "genre": "Drama, Romance"
-   },
-   "votes": 10090
   },
   {
    "title": "The Cleaner",
@@ -723,31 +666,6 @@
    "votes": 14
   },
   {
-   "title": "Oobah: Scams for a Better Tomorrow",
-   "tvmaze_id": 95410,
-   "imdb_id": "tt50688819",
-   "platform": "HBO Max",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/650/1626658.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626658.jpg",
-   "genres": [],
-   "season": 1,
-   "latest": "2026-12-20",
-   "next": null,
-   "premiere": false,
-   "isNew": true,
-   "summary": "Through elaborate schemes and pranks, Oobah Butler gets one over on the world's biggest industries and most powerful institutions.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Oobah%3A%20Scams%20for%20a%20Better%20Tomorrow",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "HBO Max",
-    "imdb": "6.9",
-    "seasons": "1",
-    "genre": "Comedy, Reality-TV"
-   },
-   "votes": 8
-  },
-  {
    "title": "UNTOLD",
    "tvmaze_id": 64961,
    "imdb_id": "tt28234493",
@@ -985,7 +903,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Call%20the%20Midwife%3A%20Sisters%20in%20Arms",
    "ext": {
     "kind": "series",
-    "tvm": null,
+    "tvm": 7.3,
     "platform": "BBC"
    },
    "votes": 0
@@ -1024,8 +942,8 @@
     "Thriller"
    ],
    "season": 1,
-   "latest": null,
-   "next": "2026-12-31",
+   "latest": "2026-12-31",
+   "next": "2027-01-07",
    "premiere": true,
    "isNew": true,
    "summary": "The Day is a propulsive edge-of-your-seat thriller unfolding across a single, gripping day. When police stumble across a bank robbery mid-heist, the criminals barricade themselves inside, and a terrifying siege begins.The series opens from the police perspective, led by hostage negotiator Sylvia \"Vox\" Voxley, as she battles time and rising pressure to save the hostages. But as the crisis hurtles towards breaking point, the story rewinds - pulling viewers inside the bank to relive the same events through the eyes of the robbers and their hostages. With each episode flipping perspective between ",
@@ -1062,31 +980,6 @@
     "imdb": null,
     "seasons": "1",
     "genre": "Crime, Drama"
-   },
-   "votes": 0
-  },
-  {
-   "title": "Rick Stein's Australia",
-   "tvmaze_id": 89551,
-   "imdb_id": null,
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/606/1517368.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/606/1517368.jpg",
-   "genres": [
-    "Food",
-    "Travel"
-   ],
-   "season": 2,
-   "latest": null,
-   "next": "2027-01-05",
-   "premiere": true,
-   "isNew": false,
-   "summary": "Rick revisits his Aussie home from home. Catching up with old friends and foodie favourites, he explores exciting new dishes, from the arid Outback to the dazzling Sapphire Coast.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Rick%20Stein%27s%20Australia",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "BBC"
    },
    "votes": 0
   },
