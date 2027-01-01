@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:13+00:00",
+ "updated": "2027-01-01T12:42+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -72,8 +72,8 @@
     "Mystery"
    ],
    "season": 2,
-   "latest": "2026-12-25",
-   "next": "2027-01-01",
+   "latest": "2027-01-01",
+   "next": null,
    "premiere": false,
    "isNew": false,
    "summary": "Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make things right. But when Miami Metro's Angel Batista arrives with questions, Dexter realizes his past is catching up to him fast.",
@@ -101,15 +101,15 @@
     "Supernatural"
    ],
    "season": 4,
-   "latest": "2026-12-25",
-   "next": "2027-01-01",
+   "latest": "2027-01-01",
+   "next": "2027-01-08",
    "premiere": false,
    "isNew": false,
    "summary": "Yellowjackets follows a girls' high school soccer team. In 1975, the Dearborn High Yellowjackets became the first team in state history to qualify for the Girls' U.S. Soccer Championship Series in Manchester, NH. They never got the chance to compete. Equal parts survival epic, horror story and pitch black coming of age, Yellowjackets tells the story of the (un)lucky survivors of a plane crash deep in the Ontario wilderness, chronicling their descent from a friendly, cooperative team to warring, cannibalistic clans. At the same time, it follows the lives they've attempted to piece back together",
    "url": "https://www.justwatch.com/ch/Suche?q=Yellowjackets",
    "ext": {
     "kind": "series",
-    "tvm": 6.9,
+    "tvm": 6.8,
     "platform": "Paramount+",
     "imdb": "7.7",
     "seasons": "4",
@@ -205,6 +205,34 @@
    "votes": 26176
   },
   {
+   "title": "Doctor Foster",
+   "tvmaze_id": 3142,
+   "imdb_id": "tt4602768",
+   "platform": "BBC",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/615/1538646.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/615/1538646.jpg",
+   "genres": [
+    "Drama",
+    "Medical"
+   ],
+   "season": 3,
+   "latest": "2027-01-01",
+   "next": "2027-01-10",
+   "premiere": true,
+   "isNew": false,
+   "summary": "Gemma appears to have it all - the job, the husband, the family. But can you ever really know someone, including yourself?",
+   "url": "https://www.justwatch.com/ch/Suche?q=Doctor%20Foster",
+   "ext": {
+    "kind": "series",
+    "tvm": 7.6,
+    "platform": "BBC",
+    "imdb": "7.6",
+    "seasons": "2",
+    "genre": "Drama, Mystery, Thriller"
+   },
+   "votes": 24156
+  },
+  {
    "title": "Stick",
    "tvmaze_id": 82227,
    "imdb_id": "tt31710249",
@@ -224,7 +252,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Stick",
    "ext": {
     "kind": "series",
-    "tvm": 6.4,
+    "tvm": 6.5,
     "platform": "Apple TV+",
     "imdb": "7.2",
     "seasons": "2",
@@ -245,9 +273,9 @@
     "Supernatural"
    ],
    "season": 3,
-   "latest": "2026-12-21",
+   "latest": null,
    "next": "2027-01-06",
-   "premiere": true,
+   "premiere": false,
    "isNew": false,
    "summary": "Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
    "url": "https://www.justwatch.com/ch/Suche?q=Anne%20Rice%27s%20Mayfair%20Witches",
@@ -288,33 +316,6 @@
     "genre": "Crime, Drama, Mystery"
    },
    "votes": 15763
-  },
-  {
-   "title": "Untold",
-   "tvmaze_id": 56741,
-   "imdb_id": "tt15402976",
-   "platform": "Netflix",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/598/1495720.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/598/1495720.jpg",
-   "genres": [
-    "Sports"
-   ],
-   "season": 8,
-   "latest": "2026-12-21",
-   "next": null,
-   "premiere": true,
-   "isNew": false,
-   "summary": "Untold is a sports docuseries that brings fresh eyes to some of the greatest stories in sports. From tennis to boxing to basketball, these stories aren't the ones you've heard before, even if you think you have.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Untold",
-   "ext": {
-    "kind": "series",
-    "tvm": 7.3,
-    "platform": "Netflix",
-    "imdb": "7.2",
-    "seasons": "6",
-    "genre": "Documentary, Biography, Crime"
-   },
-   "votes": 10339
   },
   {
    "title": "The Cleaner",
@@ -424,7 +425,7 @@
     "tvm": null,
     "platform": "Prime Video",
     "imdb": "7.0",
-    "seasons": "1",
+    "seasons": "2",
     "genre": "Documentary, Crime"
    },
    "votes": 2881
@@ -440,8 +441,8 @@
     "Comedy"
    ],
    "season": 3,
-   "latest": "2026-12-25",
-   "next": "2027-01-01",
+   "latest": "2027-01-01",
+   "next": "2027-01-08",
    "premiere": false,
    "isNew": false,
    "summary": "This irreverent late-night comedy series brings to life unbelievable ripped-from-the-headlines tales of the Sunshine State - straight from the people who live there. Featuring interviews from everyday Floridians and playful recreations starring a rotating cast of actors and comedians, including Anna Faris, Jake Johnson, Randall Park, Juliette Lewis, Sam Richardson, Ego Nwodim and more, this hilarious and outrageous series sheds light on the viral, wacky and weird. Covering diverse topics - from mermaids to witches, extreme fantasies and feral bunnies with equal parts humor and heart, IT'S FLOR",
@@ -589,31 +590,6 @@
    "votes": 173
   },
   {
-   "title": "Top Guns: Inside the RAF",
-   "tvmaze_id": 70623,
-   "imdb_id": "tt28742513",
-   "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/586/1467307.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/586/1467307.jpg",
-   "genres": [],
-   "season": 3,
-   "latest": "2026-12-21",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "At a time of increased global tension, this new series has unprecedented access to the fighter jets, war planes and service personnel at RAF Lossiemouth.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Top%20Guns%3A%20Inside%20the%20RAF",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Channel 4",
-    "imdb": null,
-    "seasons": "1",
-    "genre": "Documentary"
-   },
-   "votes": 59
-  },
-  {
    "title": "Rip Off Britain",
    "tvmaze_id": 3378,
    "imdb_id": "tt1691390",
@@ -674,7 +650,7 @@
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/569/1422643.jpg",
    "genres": [],
    "season": 7,
-   "latest": "2026-12-28",
+   "latest": "2026-12-31",
    "next": null,
    "premiere": false,
    "isNew": false,
@@ -866,15 +842,15 @@
     "Crime"
    ],
    "season": 1,
-   "latest": "2026-12-25",
-   "next": "2027-01-01",
+   "latest": "2027-01-01",
+   "next": "2027-01-08",
    "premiere": false,
    "isNew": true,
    "summary": "Frisco King follows seasoned New Orleans gangster Lee Washington as he lands in Frisco, Texas, and discovers a hustler's playground hidden beneath the polished surface of American suburbia. Recruiting an ambitious protégé, a loyal driver, and a growing network of eccentric partners, Lee transforms small hustles into big business. But, every new score raises the stakes, and as his influence grows, so do the risks, forcing Lee to stay one grift ahead. Frisco may not know it yet, but its new king has arrived.",
    "url": "https://www.justwatch.com/ch/Suche?q=Frisco%20King",
    "ext": {
     "kind": "series",
-    "tvm": 4.2,
+    "tvm": 4.5,
     "platform": "Paramount+",
     "imdb": null,
     "seasons": "1",
@@ -933,7 +909,7 @@
   {
    "title": "The Day",
    "tvmaze_id": 91281,
-   "imdb_id": null,
+   "imdb_id": "tt43630561",
    "platform": "Paramount+",
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1631199.jpg",
    "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/652/1631199.jpg",
@@ -950,8 +926,11 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Day",
    "ext": {
     "kind": "series",
-    "tvm": null,
-    "platform": "Paramount+"
+    "tvm": 4.5,
+    "platform": "Paramount+",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Crime, Drama, Thriller"
    },
    "votes": 0
   },
@@ -967,8 +946,8 @@
     "Thriller"
    ],
    "season": 1,
-   "latest": null,
-   "next": "2027-01-01",
+   "latest": "2027-01-01",
+   "next": null,
    "premiere": true,
    "isNew": true,
    "summary": "Suffocating in a loveless marriage to Adam, Nicola's life takes a dramatic turn when Adam's long-estranged identical twin brother Lee comes crashing back into her life, and their tangled romantic past threatens to destroy the present. A split-second decision and a terrible accident drives Nicola to protect her children, and over the course of one week, Lee and Nicola are forced together, struggling to maintain a web of secrets and lies. Though they can't ignore their feelings for each other, they both know they're living on borrowed time.",
