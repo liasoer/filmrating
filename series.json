@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:42+00:00",
+ "updated": "2027-01-02T11:23+00:00",
  "source": "TVmaze",
  "shows": [
   {
@@ -209,15 +209,15 @@
    "tvmaze_id": 3142,
    "imdb_id": "tt4602768",
    "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/615/1538646.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/615/1538646.jpg",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/660/1650235.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/660/1650235.jpg",
    "genres": [
     "Drama",
     "Medical"
    ],
    "season": 3,
    "latest": "2027-01-01",
-   "next": "2027-01-10",
+   "next": "2027-01-03",
    "premiere": true,
    "isNew": false,
    "summary": "Gemma appears to have it all - the job, the husband, the family. But can you ever really know someone, including yourself?",
@@ -316,35 +316,6 @@
     "genre": "Crime, Drama, Mystery"
    },
    "votes": 15763
-  },
-  {
-   "title": "The Cleaner",
-   "tvmaze_id": 49930,
-   "imdb_id": "tt12994356",
-   "platform": "BBC",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/479/1197557.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/479/1197557.jpg",
-   "genres": [
-    "Drama",
-    "Comedy",
-    "Crime"
-   ],
-   "season": 3,
-   "latest": "2026-12-22",
-   "next": null,
-   "premiere": false,
-   "isNew": false,
-   "summary": "Paul ‘Wicky' Wickstead, is a state-certified cleaning technician with a very special field of work: as a crime scene cleaner he is responsible for the removal of any signs of death.Wicky works for Shropshire-based cleaning contractors Lausen and is usually found, together with his baby-blue pickup truck, at crime scenes after the police have concluded their detective work.Armed with chemicals, scrubbing brushes and cleaning rags, Wicky removes the gruesome mess at the scene of the crime. When carrying out his duties, he stumbles across the strangest of people: from the victim's relatives, empl",
-   "url": "https://www.justwatch.com/ch/Suche?q=The%20Cleaner",
-   "ext": {
-    "kind": "series",
-    "tvm": 7.3,
-    "platform": "BBC",
-    "imdb": "7.1",
-    "seasons": "3",
-    "genre": "Comedy, Crime"
-   },
-   "votes": 8524
   },
   {
    "title": "Am I Being Unreasonable?",
@@ -667,34 +638,6 @@
    "votes": 7
   },
   {
-   "title": "Prue and Sandi's South African Adventure",
-   "tvmaze_id": 95768,
-   "imdb_id": "tt51672930",
-   "platform": "Channel 4",
-   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1633190.jpg",
-   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633190.jpg",
-   "genres": [
-    "Adventure",
-    "Travel"
-   ],
-   "season": 1,
-   "latest": "2026-12-29",
-   "next": null,
-   "premiere": false,
-   "isNew": true,
-   "summary": "Prue Leith and Sandi Toksvig take in South Africa's vibrant culture and history, as they enjoy an unforgettable adventure around the country Prue was born and brought up in.",
-   "url": "https://www.justwatch.com/ch/Suche?q=Prue%20and%20Sandi%27s%20South%20African%20Adventure",
-   "ext": {
-    "kind": "series",
-    "tvm": null,
-    "platform": "Channel 4",
-    "imdb": null,
-    "seasons": null,
-    "genre": "Documentary"
-   },
-   "votes": 0
-  },
-  {
    "title": "Nocturne",
    "tvmaze_id": 66811,
    "imdb_id": "tt26598805",
@@ -715,7 +658,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=Nocturne",
    "ext": {
     "kind": "series",
-    "tvm": 6.9,
+    "tvm": 7,
     "platform": "Apple TV+",
     "imdb": null,
     "seasons": "1",
@@ -902,7 +845,38 @@
    "ext": {
     "kind": "series",
     "tvm": null,
-    "platform": "BBC"
+    "platform": "BBC",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Documentary"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Prue and Sandi's South African Adventure",
+   "tvmaze_id": 95768,
+   "imdb_id": "tt51672930",
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/653/1633190.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633190.jpg",
+   "genres": [
+    "Adventure",
+    "Travel"
+   ],
+   "season": 1,
+   "latest": "2026-12-29",
+   "next": null,
+   "premiere": false,
+   "isNew": true,
+   "summary": "Prue Leith and Sandi Toksvig take in South Africa's vibrant culture and history, as they enjoy an unforgettable adventure around the country Prue was born and brought up in.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Prue%20and%20Sandi%27s%20South%20African%20Adventure",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Channel 4",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Documentary"
    },
    "votes": 0
   },
@@ -926,7 +900,7 @@
    "url": "https://www.justwatch.com/ch/Suche?q=The%20Day",
    "ext": {
     "kind": "series",
-    "tvm": 4.5,
+    "tvm": 5.6,
     "platform": "Paramount+",
     "imdb": null,
     "seasons": null,
@@ -1060,6 +1034,33 @@
     "imdb": null,
     "seasons": null,
     "genre": "Documentary, Reality-TV"
+   },
+   "votes": 0
+  },
+  {
+   "title": "Maya",
+   "tvmaze_id": 82576,
+   "imdb_id": "tt37511051",
+   "platform": "Channel 4",
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/659/1647677.jpg",
+   "poster_l": "https://static.tvmaze.com/uploads/images/original_untouched/659/1647677.jpg",
+   "genres": [
+    "Thriller"
+   ],
+   "season": 1,
+   "latest": null,
+   "next": "2027-01-12",
+   "premiere": true,
+   "isNew": true,
+   "summary": "Leaving their lives in London behind, Anna and her teenage daughter Maya must take on new identities and relocate to a small rural town. As they try to adjust to their new reality, the trauma of their past continues to haunt them and the sinister presence of two hitmen leaves a trail of unease as they search for the missing mother and daughter. As the walls close in on them it becomes clear that the dangerous figure from their past is still a looming threat.",
+   "url": "https://www.justwatch.com/ch/Suche?q=Maya",
+   "ext": {
+    "kind": "series",
+    "tvm": null,
+    "platform": "Channel 4",
+    "imdb": null,
+    "seasons": null,
+    "genre": "Thriller"
    },
    "votes": 0
   }
